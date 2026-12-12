@@ -1,0 +1,353 @@
+5483	Jonahex-2	elliptic-problems-on-nonsmooth-domains	Add EllipticProblemsOnNonsmoothDomains roadmap: convex domains, polygons, Kondratiev theory at conical points and at infinity, polyhedra, mixed problems and Lamé/Stokes corners
+5482	Jonahex-2	time-harmonic-scattering	Add TimeHarmonicScattering roadmap: Helmholtz and Maxwell scattering — radiating solutions, Rellich's lemma, combined-field integral equations at every wave number, Lipschitz obstacles, inhomogeneous media, far-field operators, the cavity problem and perfect conductors
+5481	CBirkbeck	roadmap/stefanich-rings	StefanichRings: roadmap
+5479	jcguu95	roadmap/matroid-intersection-cohomology-20261212	Add matroid intersection cohomology and Kazhdan–Lusztig positivity
+5478	jcguu95	roadmap/matroid-kl-polynomials-20261212	Add combinatorial matroid Kazhdan–Lusztig polynomials and generating functions
+5473	jcguu95	roadmap/jack-laplace-inversion-20261212	Add Dunkl–Laplace injectivity and inversion interfaces
+5472	jcguu95	roadmap/inverse-kl-combinatorics-20261212	Add inverse KL polynomial interfaces to combinatorial KazhdanLusztig
+5471	jcguu95	roadmap/matroid-independent-set-log-concavity-20261212	Add independent-set log-concavity to MatroidHodgeTheory
+5470	kim-em	rag-part2-cell-descriptions	RealAlgebraicGeometryPartII: cell descriptions by indexed roots
+5469	jcguu95	roadmap/finite-group-double-basis-20261212	Specify finite-group double modular data and rank-bounded finiteness
+5467	cameronfreer	doc/exchangeable-hypergraphs	Roadmap: exchangeable hypergraphs and the Aldous–Hoover–Kallenberg theorem in every arity
+5466	pjscruggs	roadmap/nexp-not-subset-ppoly	roadmap: target NEXP outside P/poly
+5464	CBirkbeck	roadmap/adjoint-functors-and-localizations	AdjointFunctorsAndLocalizations: roadmap
+5451	CBirkbeck	roadmap/presentable-n-categories	PresentableNCategories: roadmap
+5448	jcguu95	roadmap/complete-primepower-source-20261211	Complete prime-power model coverage and basis normalization roadmap
+5447	CBirkbeck	chore/bump-tauceti-20261211	chore: bump the Tau Ceti pin to 9843f4fa61c9 and adapt the roadmap files
+5444	djalilchafai	markov-diffusion-tauceti-profile	MarkovDiffusionOperators: use Tau Ceti's Gaussian profile, name prekopa_secondOrder
+5442	CBirkbeck	roadmap/order-needs-remaining	Order sections whose stated needs formed a cycle: eleven remaining groups
+5441	brettkoonce	lame-classical-elastic-solutions	Add ClassicalSolutionsOfLinearElasticity roadmap: Lamé shells, rotating disc, Kirsch, dislocations, torsion
+5440	robin-carlier	mct/total-4661-4667	Roadmap: Model Category Theory, combining #4661 through #4667
+5439	brettkoonce	real-zeros-random-polynomials	Add RealZerosOfRandomPolynomials roadmap: Kac, Edelman–Kostlan, Kostlan and Shub–Smale counts via Kac–Rice
+5438	brettkoonce	random-mappings-functional-graphs	Add RandomMappingsAndFunctionalGraphs roadmap: counts and asymptotics of random maps
+5437	brettkoonce	factorization-statistics-random-polynomials	Add FactorizationStatisticsOfRandomPolynomials roadmap: exact factor statistics of random polynomials over finite fields
+5421	dicipler-pixel	roadmap/finite-graph-connection-energies	Roadmap: finite graph connection energies
+5420	djalilchafai	coulomb-and-riesz-gases	Add CoulombAndRieszGases roadmap and its supplier statements
+5419	djalilchafai	riesz-potential-theory	Add RieszPotentialTheory roadmap (after Landkof)
+5418	dicipler-pixel	roadmap/hidden-state-elimination	Roadmap: Hidden-state elimination and memory kernels
+5417	roed-math	meta/core-roadmaps	meta: mark the core roadmaps
+5416	roed-math	ci/zulip-summaries	ci: post Zulip summaries of progress reports by arXiv topic
+5395	jcguu95	roadmap/maintained-voa-scope-20261211	Roadmap: maintained VOA source and canonical comparison interfaces
+5392	dicipler-pixel	roadmap/projector-geometry-qgt	Roadmap: Projector geometry and the quantum geometric tensor
+5373	jcguu95	roadmap/restore-generic-quantum-source-contracts-20261211	Roadmap: restore generic quantum-group source hypotheses
+5372	jcguu95	roadmap/restore-quasihopf-source-contracts-20261211	Specify quasi-Hopf twists and twisted finite-group enumeration interfaces
+5360	jcguu95	roadmap/maintained-voa-hkl-suppliers-20261211	Roadmap: tensor equivariantization, Hopf actions, normal extensions and VOA interfaces
+5349	jcguu95	roadmap/quantum-group-modular-data-20261211	Roadmap: quantum-group modular data, transparent centres and root phases
+5348	jcguu95	roadmap/macdonald-parking-functions-20261211	Roadmap: Macdonald operators and parking-function shuffle identities
+5342	igor-kortchemski	add-uniform-infinite-planar-triangulation	Add UniformInfinitePlanarTriangulation roadmap: peeling and the type I uniform infinite planar triangulation
+5337	loefflerd	codex/kato-explicit-reciprocity	Give Kato’s explicit reciprocity law its own roadmap layer
+5319	CBirkbeck	roadmap/fill-gaps-algebra	Close 15 declared supplier gaps of the algebra roadmaps
+5317	CBirkbeck	roadmap/fill-gaps-representation-theory	Close 11 declared supplier gaps of the representation theory and Lie theory roadmaps and of PDE
+5316	CBirkbeck	roadmap/fill-gaps-analysis	Close 8 declared supplier gaps of the analysis roadmaps
+5314	CBirkbeck	roadmap/fill-gaps-topology	Close 15 declared supplier gaps, chiefly of the algebraic and geometric topology roadmaps
+5305	igor-kortchemski	add-stable-levy-trees	Add StableLevyTrees roadmap: the stable tree along an ancestral line and its dimension, and Duquesne's theorem for conditioned BGW trees with span
+5291	t4v1	dgfloer-layers-0-2-sync	DGFloer: sync Layers 0–2 with Tau Ceti
+5289	CBirkbeck	roadmap/fill-gaps-nt-padic	Close 41 declared supplier gaps of the p-adic Hodge theory roadmaps
+5288	dicipler-pixel	roadmap/golomb-rulers-planar-gap-certificates	Roadmap: Golomb rulers and planar gap certificates
+5277	CBirkbeck	roadmap/fill-gaps-nt-iwasawa	Close 34 declared supplier gaps, mostly of the Iwasawa theory, Euler system, complex multiplication and local–global compatibility roadmaps
+5273	robin-carlier	ict/01-foundations-fibrations	Roadmap: foundations of ∞-category theory
+5259	naype888-cloud	roadmap/tight-binding-coherence-constant	Roadmap: The dimensionless coherence constant C_N(d) and the lattice mass gap
+5005	jcguu95	roadmap/certified-modular-collocation-20261209	Roadmap: Certified Fourier collocation for modular functions
+5004	jcguu95	roadmap/vector-principal-parts-20261209	Roadmap: Principal-part obstructions and vector-valued reconstruction
+4989	Yonoha	codex/small-copresheaf-roadmaps	Roadmap: small copresheaves, restriction, and Kan extension
+4859	brettkoonce	combinatorial-convex-polytopes	Add CombinatorialConvexPolytopes roadmap
+4858	brettkoonce	metastability-capacities-markov-chains	Add MetastabilityAndCapacitiesOfMarkovChains roadmap: capacities between sets and metastable exit times
+4857	brettkoonce	delaunay-triangulations-art-galleries	Add DelaunayTriangulations roadmap: Delaunay lemma, Lawson flips, existence, uniqueness, angle optimality
+4856	CBirkbeck	roadmap/fill-gaps-nt-automorphic	Close 111 declared supplier gaps of the automorphic forms and representations roadmaps and their neighbours
+4838	brettkoonce	lagrange-markov-spectra	LagrangeAndMarkovSpectra: new roadmap (Perron's formula, L ⊆ M, closedness, Markov's theorem)
+4809	CBirkbeck	roadmap/weak-factorization-of-birational-maps	WeakFactorizationOfBirationalMaps: roadmap
+4799	brettkoonce	elementary-product-inequalities	Add ElementaryProductInequalities roadmap: Weierstrass, Bonferroni and AM–GM product bounds
+4798	brettkoonce	explicit-exp-log-bounds	Add ExplicitExpLogBounds roadmap: explicit exp, log and normed-algebra exp bounds
+4797	CBirkbeck	roadmap/weighted-resolution-characteristic-zero	WeightedResolutionCharacteristicZero: roadmap
+4796	CBirkbeck	roadmap/normalized-links-and-model-functions	NormalizedLinksAndModelFunctions: roadmap
+4790	brettkoonce	planar-linkages-polygon-spaces	Add PlanarLinkagesAndPolygonSpaces roadmap: reach of planar arms, generic smoothness, Grashof's theorem, four-bar components, Peaucellier and Hart linkages
+4789	brettkoonce	robust-stability-polynomial-families	Add RobustStabilityOfPolynomialFamilies roadmap: boundary crossing, segment lemma, Kharitonov's theorems
+4788	CBirkbeck	tools/section-tags	Section tags: a permanent tag for each section and layer of a README (tool and check; tags nothing)
+4787	CBirkbeck	roadmap/weighted-blow-ups	WeightedBlowUps: roadmap
+4786	brettkoonce	half-space-elasticity-hertz-contact	Add HalfSpaceElasticityAndHertzContact roadmap: Kelvin, Boussinesq, Cerruti, Flamant, Hertz contact and impact
+4784	brettkoonce	metzler-matrices-positive-systems	Add MetzlerMatricesAndPositiveSystems roadmap: Metzler–Hurwitz theorem, positive systems, Kamke–Müller, compartmental traps
+4783	brettkoonce	scalar-diffraction-fourier-optics	Add ScalarDiffractionAndFourierOptics roadmap: Helmholtz–Kirchhoff, Rayleigh–Sommerfeld, angular spectrum, Fresnel/Fraunhofer bounds, Airy pattern
+4782	brettkoonce	axiomatic-characterizations-of-entropy	Add AxiomaticCharacterizationsOfEntropy roadmap: Faddeev, information loss, relative entropy, Tsallis entropies and Hill numbers
+4779	brettkoonce	ageing-classes-coherent-systems	Add AgeingClassesAndCoherentSystems roadmap: coherent systems and ageing classes
+4777	bjbraams	solving-polynomial-equations-radicals	Roadmap: SolvingPolynomialEquationsByRadicals (Algebra: Solving Polynomial Equations by Radicals)
+4776	bjbraams	positivstellensatz-hilbert-seventeenth	Roadmap: PositivstellensatzAndHilbertSeventeenth (Real Algebraic Geometry: The Positivstellensatz and Hilbert's Seventeenth Problem)
+4774	bjbraams	groebner-elimination-bezout	Roadmap: GroebnerEliminationAndBezout (Commutative Algebra: Gröbner Bases, Elimination and Bézout's Theorem)
+4773	bjbraams	factorization-of-polynomials	Roadmap: FactorizationOfPolynomials (Number Theory: Factorization of Polynomials)
+4772	brettkoonce	stable-population-theory	Add StablePopulationTheory roadmap: Euler–Lotka, discrete Lotka theorem, Leslie matrices
+4771	brettkoonce	domination-in-graphs	Add DominationInGraphs roadmap: domination chain, claw-free graphs, domination and total domination bounds
+4769	brettkoonce	identifiability-of-finite-mixtures	Add IdentifiabilityOfFiniteMixtures roadmap: Yakowitz–Spragins, Teicher's criterion, binomial threshold, mixed Poisson and variance mixtures, products
+4767	loefflerd	codex/cache-roadmap-builds	CI: cache compiled roadmaps for incremental builds
+4765	brettkoonce	tournament-scores-kings-kernels	Add TournamentScoresKingsAndKernels roadmap: Landau scores, kings, Gallai–Milgram, Richardson, Chvátal–Lovász
+4759	bjbraams	uniform-quantifier-elimination-rcf	Roadmap: UniformQuantifierEliminationForRealClosedFields (Logic: Uniform Quantifier Elimination for Real Closed Fields)
+4756	brettkoonce	pareto-efficiency-scalarization	Add ParetoEfficiencyAndScalarization roadmap: Geoffrion, Benson, ε-constraint, Chebyshev, Isermann, Fritz John
+4746	CBirkbeck	roadmap/toric-weak-factorization	ToricWeakFactorization: roadmap
+4723	roed-math	goals/15-section-material	gen_goals: export what one section asks for, as JSON
+4719	kim-em	roadmap-singular-ricci-flows	feat: add the SingularRicciFlows roadmap
+4690	CBirkbeck	roadmap/algebraic-foliations	AlgebraicFoliations: roadmap
+4689	brettkoonce	linear-economic-models	Add VonNeumannExpandingEconomy roadmap: von Neumann growth model under KMT conditions
+4688	brettkoonce	routh-hurwitz-stable-polynomials	Add RouthHurwitzAndStablePolynomials roadmap: Routh–Hurwitz, Hermite–Biehler, Schur–Cohn
+4685	brettkoonce	integer-hulls-chvatal-gomory	Add IntegerHullsAndChvatalGomoryCuts roadmap: integer hulls, integer Farkas, Chvátal closures and TDI integrality
+4684	brettkoonce	geometrical-optics-perfect-imaging	Add GeometricalOpticsAndPerfectImaging roadmap: rays, Malus–Dupin, stigmatic interfaces, fish-eye
+4682	brettkoonce	circular-data-inference	Add CircularDataInference roadmap: von Mises–Fisher inference, Rayleigh, Kuiper and Watson tests
+4679	brettkoonce	generalized-inverses-of-matrices	Add GeneralizedInversesOfMatrices roadmap: Penrose classes, Moore–Penrose, group and Drazin inverses
+4677	brettkoonce	plane-potential-flow-lift	Add PlanePotentialFlowAndLift roadmap: Blasius, Kutta–Joukowski and Joukowski aerofoils
+4675	brettkoonce	elementary-catastrophe-theory	Add RightEquivalenceOfFormalPowerSeries roadmap: determinacy, splitting, unfoldings for formal germs
+4673	brettkoonce	map-projections-cartography	Add MapProjections roadmap: no perfect map, Mercator, Lambert, Tissot and Milnor
+4671	brettkoonce	reducible-nonnegative-matrices	Add ReducibleNonnegativeMatrices roadmap: Frobenius normal form, Frobenius–Victory, Rothblum index
+4670	brettkoonce	variational-inequalities-stampacchia	Add VariationalInequalities roadmap: Minty, projection method, Lions–Stampacchia, Rosen
+4669	brettkoonce	hausdorff-summability	Add HausdorffSummability roadmap: Hausdorff's theorems, inclusion, Mercer, Knopp–Schnee, Cesàro orders
+4668	brettkoonce	chernoff-hanson-wright-tail-bounds	Add ChernoffBoundsForBoundedSums roadmap: multiplicative Chernoff, relative-entropy and without-replacement bounds, set balancing
+4657	brettkoonce	lambert-w-function	Add LambertWFunction roadmap: real branches, series, bounds and the power tower
+4640	tobiasdiez	banach-normal-form-theorem	Add NormalFormOfSmoothMaps roadmap: Banach normal form and corollaries
+4632	naype888-cloud	roadmap/tight-binding-alpha-model	Roadmap: Tight-Binding Alpha Model (boundary bit threshold, curvature, and soft-coupling transfer)
+4629	roed-math	fix/section-remaining-layers	Divide the remaining large layers into sections
+4628	roed-math	fix/unresolved-citations-tree	Roadmaps: cite sections by the ids their headings carry, tree-wide
+4619	roed-math	goals/14-fingerprint-changes	goals: classify each changed fingerprint as editorial or strengthened
+4618	roed-math	goals/13-reader-needs-forms	goals: read labelled Needs, slugs, own labels, ids past a capitalised word, hyphenated ids and range headings
+4565	weiwensangsang	feat/psh-algebras-roadmap	Add PSHAlgebras roadmap: Zelevinsky's decomposition, universal PSH rigidity, and wreath-product characters
+4396	roed-math	fix/section-large-layers	Divide the goals' large layers into sections
+4392	roed-math	goals/11-section-check	check_sections: hold a README change to what work lists need
+4389	brettkoonce	nested-split-plot-designs	Add NestedAndSplitPlotDesigns roadmap: nested and split-plot ANOVA
+4388	brettkoonce	pps-sampling-hansen-hurwitz-midzuno	Add PPSSamplingHansenHurwitzMidzuno roadmap: Hansen-Hurwitz, Des Raj, Murthy and the Midzuno-Sen design
+4387	brettkoonce	jonckheere-terpstra-trend-tests	Add JonckheereTerpstraAndTrendTests roadmap: Terpstra's decomposition, exact null and tied moments, Mann–Kendall, Hájek projection, normal limit, consistency
+4386	brettkoonce	capture-recapture-estimation	Add CaptureRecaptureEstimation roadmap: Seber's exactly unbiased variance estimator, Petersen and Darroch maximum-likelihood estimates
+4385	bjbraams	finite-operator-calculus	Roadmap: FiniteOperatorCalculus (Combinatorics: The Finite Operator Calculus)
+4384	naype888-cloud	roadmap/horizon-thermodynamics-unruh	Roadmap: Horizon thermodynamics, boundary bits, and Unruh temperature
+4382	brettkoonce	block-design-analysis-optimality	Add BlockDesignAnalysisAndOptimality roadmap: information matrix, intrablock F test, BIBD and variance balance, Kiefer A/D/E optimality
+4378	brettkoonce	pattern-races-penneys-game	Add PatternRacesAndPenneysGame roadmap: Li's system, Conway's odds, Penney nontransitivity
+4373	brettkoonce	cluster-systematic-sampling	Add ClusterAndSystematicSampling roadmap: intracluster correlation, exact design effect, stratified moments and systematic sampling
+4370	brettkoonce	random-effects-variance-components	Add RandomEffectsAndVarianceComponents roadmap: strata lemma, exact one-way random-model laws and intervals, Williams' interval, two-way random and mixed models, random blocks
+4367	brettkoonce	noncentral-quadratic-forms-generalized-cochran	Add NoncentralQuadraticFormsAndGeneralizedCochran roadmap: noncentral chi-squared criterion for singular covariance, noncentral independence, Styan's generalized Cochran theorem
+4361	brettkoonce	friedman-blocked-rank-tests	Add FriedmanAndBlockedRankTests roadmap: midranks, null moments of Friedman's and Page's statistics, chi-squared and normal limits, Kendall's W, ties
+4359	bjbraams	euler-norlund-polynomials	Roadmap: EulerAndNorlundPolynomials (Number Theory: Euler and Nörlund Polynomials)
+4358	bjbraams	bell-polynomials-riordan-arrays	Roadmap: BellPolynomialsAndRiordanArrays (Combinatorics: Bell Polynomials and Riordan Arrays)
+4355	roed-math	fix/unresolved-citations	Cite sections by ids that resolve
+4354	brettkoonce	analysis-of-covariance	Add AnalysisOfCovariance roadmap: parallel-lines model, adjusted means and exact F tests
+4352	tobiasdiez	momentum-map	Use "momentum map" instead of "moment map" in symplectic geometry
+4351	brettkoonce	wilks-lambda-manova	Add WilksLambdaAndMANOVA roadmap: Wilks' law as a beta product, exact F cases, MANOVA
+4350	brettkoonce	ratio-regression-estimators	Add RatioAndRegressionEstimators roadmap: exact bias, variance and MSE bounds for ratio, difference, regression and Hartley-Ross estimators under simple random sampling
+4349	roed-math	goals/10-lists-branch	Publish the generated lists, current with main, on the branch `lists`
+4347	brettkoonce	two-way-anova-balanced-designs	Add TwoWayAnovaAndBalancedDesigns roadmap: proportional-frequency orthogonality, interaction F laws, exact Tukey test, Latin squares
+4189	roed-math	goals/09-lmfdb-goal	LMFDB, a second published goal
+4186	roed-math	goals/08-grh-goal	GRH, the first published goal
+4184	roed-math	goals/06-assignable	Goals a worker can be pointed at
+4182	roed-math	goals/05-fingerprints	Section fingerprints
+4180	roed-math	goals/04-cross-goal	One state and one key per section across goals
+4175	roed-math	goals/02-goal-files	Goal files: several roots, section selection
+4174	roed-math	goals/01-identities	Roadmap ids that survive archival
+4043	kim-em	roadmap-two-kac-moody-algebras	feat: add the TwoKacMoodyAlgebras roadmap
+4041	kim-em	roadmap-tensor-product-algebras-and-knot-homology	feat: add the TensorProductAlgebrasAndKnotHomology roadmap
+4036	kim-em	roadmap-spiders-and-webs	feat: add the SpidersAndWebs roadmap
+4019	kim-em	roadmap-diffeomorphism-groups-of-three-manifolds	feat: add the DiffeomorphismGroupsOfThreeManifolds roadmap
+3924	kim-em	roadmap-equivariant-gl-n-link-homology	feat: add the EquivariantGlNLinkHomology roadmap
+3923	kim-em	roadmap-ext-counit-bar-resolution	feat: add bar and cobar resolutions of an adjunction to EnhancedDerivedSheaves
+3922	kim-em	roadmap-tannakian-categories	feat: add the TannakianCategories roadmap
+3921	kim-em	roadmap-knotted-surface-movies	feat: add the KnottedSurfaceMovies roadmap
+3913	ahmedwaqar	roadmap/queueing-theory	Queueing theory: FIFO foundations and Little's law
+3911	brettkoonce	injective-metric-spaces-tight-spans	Add InjectiveMetricSpacesAndTightSpans roadmap: hyperconvex spaces and Isbell's tight span
+3909	brettkoonce	self-affine-carpets	SelfAffineCarpets: roadmap for Bedford–McMullen carpets
+3908	brettkoonce	graph-directed-systems-schief	Add GraphDirectedSystemsAndSchiefsTheorem roadmap: Schief's theorem and Mauldin–Williams graph-directed systems
+3907	brettkoonce	periodic-orbits-poincare-map	Add PeriodicOrbitsAndThePoincareMap roadmap: monodromy, Poincaré map, orbital stability, persistence
+3905	brettkoonce	dimension-of-brownian-paths	Add DimensionOfBrownianPaths roadmap: range, graph, level sets and record times of Brownian paths
+3904	brettkoonce	transfer-matrix-method	Add TransferMatrixMethod roadmap: factor-avoiding words, cyclic traces, the Goulden–Jackson cluster method, free and very pure submonoids
+3788	kim-em	roadmap-localization-of-dg-categories	feat: add the LocalizationOfDGCategories roadmap
+3787	kim-em	roadmap-realization-and-simple-minded-collections	feat: add the RealizationAndSimpleMindedCollections roadmap
+3786	kim-em	roadmap-nonsymmetric-tannaka-reconstruction	feat: add the NonsymmetricTannakaReconstruction roadmap
+3784	kim-em	roadmap-geometric-topology-part-ii	feat: add the GeometricTopologyPartII roadmap
+3781	kim-em	roadmap-surfaces-in-four-manifolds	feat: add the SurfacesInFourManifolds roadmap
+3780	kim-em	roadmap-four-dimensional-torus-surgery	feat: add the FourDimensionalTorusSurgery roadmap
+3779	kim-em	roadmap-tangles-long-knots-satellites	feat: add the TanglesLongKnotsAndSatellites roadmap
+3778	kim-em	roadmap-annular-khovanov-homology	feat: add the AnnularKhovanovHomology roadmap
+3777	kim-em	roadmap-skein-lasagna-modules	feat: add the SkeinLasagnaModules roadmap
+3776	kim-em	roadmap-khovanov-arc-algebras	feat: add the KhovanovArcAlgebras roadmap
+3775	kim-em	roadmap-surface-bundles-and-sphere-mcg	feat: add the SurfaceBundlesAndMappingClassGroupsOfSpheres roadmap
+3774	kim-em	roadmap-equivariant-khovanov-homology	feat: add the EquivariantKhovanovHomology roadmap
+3772	kim-em	roadmap-graph-manifolds	feat: add the GraphManifolds roadmap
+3771	kim-em	roadmap-gl2-link-homology-functoriality	feat: add the GlNLinkHomologyFunctoriality roadmap
+3577	joshsmith	roadmap/double-categorical-quantification	feat: roadmap for quantification and modality in double categories of relations
+3576	joshsmith	roadmap/logic-fibrations	feat: roadmap for fibrations for predicate logic
+3575	joshsmith	roadmap/double-categories-of-relations	feat: roadmap for double categories of relations
+3574	joshsmith	roadmap/bicategories-of-relations	feat: roadmap for bicategories of relations
+3565	brettkoonce	steiner-triple-systems-quasigroups	Add SteinerTripleSystemsAndQuasigroups roadmap: Kirkman's theorem, Bose and Skolem constructions, Steiner quasigroups
+3557	brettkoonce	classical-calculus-of-variations	Add ClassicalCalculusOfVariations roadmap: Euler–Lagrange, Legendre, Jacobi, Weierstrass conditions
+3555	brettkoonce	hartman-grobman-theorem	Add HartmanGrobmanTheorem roadmap: hyperbolic linearization of flows and maps
+3554	brettkoonce	lienard-systems-van-der-pol	Add LienardSystemsAndTheVanDerPolOscillator roadmap: half-return map, Liénard's theorem, van der Pol limit cycle and its amplitude
+3550	brettkoonce	differential-posets	Add DifferentialPosets roadmap: r-differential posets, DU - UD = rI, Hasse walks, chain counts, two-level spectra, Young's lattice
+3542	brettkoonce	engineered-spin-chains-perfect-state-transfer	Add EngineeredSpinChainsAndPerfectStateTransfer roadmap: mirror symmetry, the PST criterion for Jacobi chains, design by spectrum, the Krawtchouk chain and the coupling bound
+3541	brettkoonce	borsuk-partition-problem	Add BorsukPartitionProblem roadmap: Borsuk number, the plane, Kahn–Kalai
+3540	CBirkbeck	tooling/umbrella-validate-roadmap-prs	Umbrellas: an advisory check for pull requests that change roadmap READMEs
+3535	bjbraams	spheroidal-roadmap	Special Functions: spheroidal wave functions
+3530	brettkoonce	regular-sturm-liouville-problems	Add RegularSturmLiouvilleProblems roadmap: Prüfer angles, Sturm comparison, oscillation, Weyl asymptotics and eigenfunction expansion
+3529	brettkoonce	weyls-law-dirichlet-eigenvalues	Add WeylsLawForDirichletEigenvalues roadmap: Weyl's law and Pólya's inequality by bracketing
+3522	roed-math	fix/intention-claim-on-open	intentions: claim an intention when its issue is opened
+3515	utkuokur	roadmap/nowhere-zero-flows-and-cycle-double-covers	Roadmap: NowhereZeroFlowsAndCycleDoubleCovers (Nowhere-zero flows and cycle double covers)
+3514	roed-math	ci/scope-recorded-pins	ci: skip README-only pushes by the pins the previous build used
+3513	roed-math	docs/building-lazy-cache	docs: fetch Tau Ceti's cache in the local build instructions
+3510	bjbraams	orthogonal-polynomials-christoffel-uvarov-geronimus	SpecialFunctionsOrthogonalPolynomialsGeneral: Christoffel, Uvarov and Geronimus modifications
+3509	bjbraams	infinitely-divisible-laws-karamata-tauberian	Infinitely divisible laws and triangular arrays: Karamata's Tauberian theorem (§6.4)
+3508	bjbraams	asymptotic-expansions-lerch-and-multivariate-laplace	AsymptoticExpansions: Lerch's theorem (§4.4a), and Laplace's method and stationary phase in several variables (§§5.6–5.9, 6.3–6.5)
+3502	bjbraams	orthogonal-polynomials-on-the-unit-circle	Analysis roadmap: Orthogonal polynomials on the unit circle
+3500	bjbraams	widths-of-function-classes	Analysis roadmap: Widths of function classes
+3499	bjbraams	spline-approximation-and-total-positivity	Analysis roadmap: Spline approximation and total positivity
+3498	bjbraams	degree-of-rational-approximation	Analysis roadmap: Degree of rational approximation
+3491	bjbraams	irregular-singularities-of-linear-systems	Analysis roadmap: Irregular singularities of linear systems
+3488	bjbraams	asymptotics-and-potential-theory-of-orthogonal-polynomials	Analysis roadmap: Asymptotics and potential theory of orthogonal polynomials
+3487	bjbraams	jacobi-operators-and-indeterminate-moment-problems	Analysis roadmap: Jacobi operators and indeterminate moment problems
+3471	bjbraams	turning-points-and-uniform-airy-expansions	Analysis roadmap: Turning points and uniform Airy expansions
+3470	bjbraams	fractional-calculus-and-mittag-leffler	Analysis roadmap: Fractional calculus and Mittag-Leffler functions
+3468	bjbraams	positive-operators-and-muntz-theorems	Analysis roadmap: Positive operators and Müntz theorems
+3461	brettkoonce	tree-packing-switching-games-rigidity	Add SwitchingGamesForestCountsAndBracedGrids roadmap: forest counts after adding an edge, Edmonds' cospanning theorem, Lehman's switching-game theorem, braced grids
+3456	brettkoonce	maximally-even-sets-well-formed-scales	Add MaximallyEvenSetsAndWellFormedScales roadmap: maximally even sets, balanced words, Fourier and two-gap scales
+3455	brettkoonce	ellipsoidal-figures-equilibrium	Add EllipsoidalFiguresOfEquilibrium roadmap: interior potential of a homogeneous ellipsoid, Maclaurin spheroids, Jacobi ellipsoids and the bifurcation
+3451	bjbraams	spatial-point-pattern-statistics	Roadmap: SpatialPointPatternStatistics (Spatial Statistics: Point Pattern Statistics)
+3449	brettkoonce	squared-rectangles-electrical-networks	Add SquaredRectanglesAndElectricalNetworks roadmap: Smith networks of tilings, aspect ratio as resistance, Dehn's theorem, BSST integrality, Kirchhoff's count
+3425	brettkoonce	signal-detection-gaussian-noise	Add SignalDetectionInGaussianNoise roadmap: matched filter, ROC area, Marcum Q
+3424	brettkoonce	zero-sum-stochastic-games	Add ZeroSumStochasticGames roadmap: Shapley operator, finite and discounted values over behavioural strategies, turn-based games, minimax Q-learning and the Big Match
+3418	brettkoonce	normalization-layers-scale-invariance	Add NormalizationLayersAndScaleInvariance roadmap: standardization and RMS Jacobians as projections, exact Lipschitz constants, scale-invariant gradient descent
+3407	brettkoonce	ordinal-notations-goodstein	Add OrdinalNotationsAndGoodstein roadmap: hereditary notation on ONote, Hardy hierarchy, Goodstein and Cichoń
+3404	brettkoonce	indecomposable-continua	Add IndecomposableContinua roadmap: composants, Mazurkiewicz's count, Knaster continua
+3403	Deicyde	roadmap/rational-two-torsion-two-converse	RationalTwoTorsionTwoConverse: roadmap
+3402	brettkoonce	bertrand-kepler	Add BertrandsTheoremAndTheKeplerProblem roadmap: Bertrand's theorem, near-circular apsidal angles, hodograph, Lambert, Euler, Bessel's series
+3400	brettkoonce	helly-type-theorems	Add HellyTypeTheoremsAndPiercing roadmap: colorful, integer and fractional Helly, selection lemma, weak nets and the (p, q) theorem
+3399	brettkoonce	stone-duality	Add BooleanAlgebrasAndStoneDuality roadmap: Stone duality, Sikorski, free and countable atomless algebras
+3397	Mar5bar	roadmap/planar-deforming-swimmers	Roadmap: planar deforming swimmers in shear flow
+3396	Mar5bar	roadmap/planar-orientation	Roadmap: planar orientation dynamics
+3389	bjbraams	spatial-cox-and-cluster-processes	Roadmap: SpatialCoxAndClusterProcesses (Spatial Statistics: Cox and Cluster Processes)
+3381	brettkoonce	hkz-slide-reduced-bases	Add HKZAndSlideReducedBases roadmap: HKZ bases, Lagarias–Lenstra–Schnorr and Schnorr bounds, slide reduction
+3380	brettkoonce	barnes-wall-lattices	Add BarnesWallLattices roadmap: squaring construction, determinant, minimum, dual, affine symmetries, E8, list-decoding bounds
+3379	brettkoonce	context-free-normal-forms	Add ContextFreeNormalFormsAndRepresentations roadmap: Greibach normal form, Chomsky–Schützenberger and the hardest context-free language
+3378	brettkoonce	exponential-riesz-bases-kadec	Add ExponentialRieszBasesAndKadec roadmap: Riesz bases, Paley–Wiener stability, Ingham, Kadec's 1/4 theorem and sampling on Kadec sequences
+3377	brettkoonce	term-rewriting-completion	Add TermRewritingAndCompletion roadmap: Birkhoff in rewriting form, critical pairs, Knuth-Bendix criterion, lexicographic path order, the group rules
+3376	brettkoonce	odds-theorem-secretary-variants	Add OddsTheoremAndSecretaryVariants roadmap: odds theorem, postdoc and best-or-worst problems, full-information bound
+3375	brettkoonce	incidence-geometry-crossing-lemma	Add IncidenceGeometryAndTheCrossingLemma roadmap: straight-line drawings, crossing lemma, Szemerédi–Trotter, Beck, Elekes
+3374	brettkoonce	impartial-games-wythoff-octal	Add ImpartialGamesWythoffAndOctalPeriodicity roadmap: Grundy functions, misère and Moore Nim, Lasker's Nim, Wythoff's theorem and row periodicity, Guy–Smith periodicity, Kayles and Dawson's Kayles
+3373	brettkoonce	fractional-covers-join-size-bounds	Add FractionalCoversAndJoinSizeBounds roadmap: fractional Shearer, Friedgut and AGM bounds, tightness, join trees
+3372	brettkoonce	weisfeiler-leman-fractional-isomorphism	Add WeisfeilerLemanAndFractionalIsomorphism roadmap: Tinhofer, tree and path homomorphism counts, Lovász, identified graphs
+3371	brettkoonce	omega-automata-parity-games	Add OmegaAutomataAndParityGames roadmap: positional determinacy, finite memory and parity automata
+3368	brettkoonce	entropy-counting-in-graphs	Add EntropyCountingInGraphs roadmap: Brégman, Kahn–Lovász, Galvin–Tetali and Kahn–Zhao bounds
+3367	brettkoonce	garden-of-eden-sofic-shifts	Add GardenOfEdenTheorem roadmap: Curtis–Hedlund–Lyndon over groups, Moore and Myhill over amenable groups, balance, free-group counterexamples
+3365	brettkoonce	minimal-realizations-linear-systems	Add MinimalRealizationsOfLinearSystems roadmap: realizability, Hankel rank and McMillan degree, Ho's construction, partial realization, Kronecker's theorem
+3364	julianAI-bot	roadmap/dga-koszul-duality-functors	Extend DGAInfinity Layer 11 with quadratic duality for graded categories
+3360	brettkoonce	bodies-of-constant-width	Add BodiesOfConstantWidth roadmap: characterizations, completion, Reuleaux polygons, Blaschke–Lebesgue
+3359	brettkoonce	group-testing-disjunct-matrices	Add GroupTestingAndDisjunctMatrices roadmap: disjunct designs, Bassalygo and Sperner bounds, Kautz–Singleton and random constructions, Dorfman pooling
+3358	brettkoonce	network-coding-multicast	Add NetworkCodingAndMulticast roadmap: cut-set bound, linear and random multicast codes, butterfly and combination networks
+3356	brettkoonce	channel-polarization	Add ChannelPolarization roadmap: Arıkan's channel polarization, its rate and polar codes
+3355	brettkoonce	scattered-spaces-cantor-bendixson	Add ScatteredSpacesAndCantorBendixsonRank roadmap: scattered spaces, countable rank, Mazurkiewicz–Sierpiński, maps onto the interval and atomic measures
+3354	brettkoonce	pseudo-frobenius-kunz	Add PseudoFrobeniusNumbersAndKunzsTheorem roadmap: pseudo-Frobenius numbers, irreducible semigroups and Kunz's theorem
+3353	brettkoonce	oscillation-matrices-small-vibrations	Add OscillationMatricesAndSmallVibrations roadmap: Gantmacher–Krein criterion, simple spectra, sign changes of eigenvectors, interlacing, Jacobi matrices and the beaded string
+3350	brettkoonce	l1-metrics-cut-cone	Add L1MetricsAndTheCutCone roadmap: cut cone, hypermetric and negative type, five points, cycles, Euclidean distances
+3349	brettkoonce	finite-jacobi-inverse-spectral	Add FiniteJacobiMatricesAndInverseSpectralProblems roadmap: spectral weights, two spectra, mixed data, persymmetry and the Toda flow
+3348	brettkoonce	cardinal-invariants-topological-spaces	Add CardinalInvariantsOfTopologicalSpaces roadmap: Arhangel'skii, Čech–Pospíšil, Hajnal–Juhász and density bounds
+3347	brettkoonce	commuting-matrices-schur-bound	Add CommutingMatricesAndSchursBound roadmap: Frobenius formula, double commutant, Schur's bound, Gerstenhaber and McCoy
+3346	brettkoonce	deletion-correcting-codes	Add DeletionCorrectingCodes roadmap: deletion and insertion balls, Levenshtein's equivalence, Varshamov–Tenengolts and Tenengolts codes
+3345	brettkoonce	rings-of-continuous-functions	Add RingsOfContinuousFunctions roadmap: z-ultrafilters, maximal ideals and βX, real ideals, realcompact and P-spaces
+3344	brettkoonce	hall-algebra-abelian-p-groups	Add HallAlgebraOfFiniteAbelianPGroups roadmap: Hall numbers, Steinitz's theorem and Hall polynomials
+3342	brettkoonce	equational-logic-birkhoff-hsp	Add VarietiesOfAlgebrasAndMalcevConditions roadmap: class operators, free algebras, Birkhoff's HSP and subdirect theorems, Mal'cev, Jónsson and Pixley
+3340	brettkoonce	disc-self-maps-denjoy-wolff	Add DiscSelfMapsAndDenjoyWolff roadmap: Julia's lemma, Julia–Wolff–Carathéodory, Wolff's lemma and the Denjoy–Wolff theorem
+3339	brettkoonce	rigid-body-euler-top	Add RigidBodyAndTheEulerTop roadmap: Euler–Poisson integrals, stability of steady rotations, Jacobi's solution, Maievski's criterion
+3338	brettkoonce	circle-homeomorphisms-denjoy	Add CircleHomeomorphismsAndDenjoy roadmap: Poincaré semiconjugacy, minimal sets, unique ergodicity, Denjoy–Koksma, mode locking, Denjoy's theorem and counterexamples
+3336	brettkoonce	total-curvature-fary-milnor	Add TotalCurvatureAndFaryMilnor roadmap: Milnor's total curvature, Fenchel and Fáry–Milnor
+3335	brettkoonce	bloch-landau-schottky	Add BlochLandauAndSchottky roadmap: Ahlfors' lemma, Bloch, Landau, Schottky and Montel
+3333	brettkoonce	markov-chain-ergodic-clt	Add CountableMarkovChainErgodicTheoremAndCLT roadmap: ratio limit theorem, strong law, Poisson equation, regenerative variance and CLT for countable chains
+3332	brettkoonce	perfect-sampling-mixing	Add PerfectSamplingAndMixingTimes roadmap: optimal strong stationary times, exact separation, coalescence and mixing, read-once CFTP
+3330	brettkoonce	boolean-complexity-measures	Add DecisionTreeComplexityPartII roadmap: full degree, composition, monotone and symmetric sensitivity, Gotsman–Linial, separations
+3328	brettkoonce	hermite-tempered-distributions	Add HermiteExpansionsOfTemperedDistributions roadmap: oscillator seminorms, N-representation, Hermite series and regularity of tempered distributions
+3303	brettkoonce	lqg-separation	Add KalmanLQGAndSeparation roadmap: Kalman filter with inputs, LQG cost decomposition and separation theorem, stationary LQG closed loop
+3301	brettkoonce	minimax-lower-bounds	Add RefinedMinimaxLowerBounds roadmap: Le Cam mixtures, distance-based and chi-squared Fano, sharp Assouad, global Fano, three models
+3292	tauceti-ai-for-science	roadmap/uwkb-class-level	doc: state the first Selmer count of UniformWildKernelBounds 3.15 for cohomology classes
+3283	brettkoonce	fractional-fourier	Add FractionalFourierTransform roadmap: spectral definition, kernel, phase-space rotation and Wigner rotation
+3282	brettkoonce	segal-bargmann	Add SegalBargmannSpaceAndCoherentStates roadmap: reproducing kernel, ladder operators, Bargmann transform and coherent states
+3278	brettkoonce	stein-dependent-sums	Add NormalAndPoissonApproximationForDependentSums roadmap: dependency graphs, Stein couplings, b₃, G(n, p) and head runs
+3277	brettkoonce	lindley-queue-ruin	Add LindleyRecursionAndQueueRuinDuality roadmap: Lindley's identity, queue–ruin duality and the stationary waiting time
+3276	brettkoonce	uniform-spanning-trees	Add UniformSpanningTreesAndTransferCurrents roadmap: transfer currents, Kirchhoff, Burton–Pemantle, Aldous–Broder
+3273	YaelDillies	gowers-inverse-theorem	Add GowersInverseTheorem roadmap: quasi-polynomial inverse theorem on [N] and ℤ/N, its converse, nilcharacter symbols and bracket-linear approximate homomorphisms
+3272	YaelDillies	nilsequence-equidistribution	Add NilsequenceEquidistribution roadmap: Leng's efficient equidistribution, the quantitative Leibman theorem, and the Green–Tao and Leng–Sah–Sawhney factorisation theorems
+3271	YaelDillies	polynomial-orbits-and-cube-groups	Add PolynomialOrbitsAndCubeGroups roadmap: Leibman's equidistribution and orbit-closure theorems, cube nilmanifolds and their Haar measures, PET induction and polynomial recurrence
+3270	YaelDillies	nilmanifolds-and-nilsequences	Add NilmanifoldsAndNilsequences roadmap: Lazard–Leibman, rational filtered nilmanifolds and Mal'cev bases, Green–Tao metrics, polynomial sequences, nilsequences and nilcharacters
+3222	brettkoonce	blahut-arimoto	Add BlahutArimotoAndAlternatingMinimization roadmap: I-projections, alternating minimization, capacity and the Blahut–Arimoto sequence
+3220	brettkoonce	faber-krahn	Add FirstDirichletEigenvalueAndFaberKrahn roadmap: principal frequency, Faber–Krahn, Cheeger and Hersch–Protter
+3217	brettkoonce	metrization-theorems	Add MetrizationTheorems roadmap: Stone, Michael, Nagata–Smirnov, Bing and Smirnov
+3213	brettkoonce	peano-continua	Add PeanoContinuaAndHahnMazurkiewicz roadmap: Hahn–Mazurkiewicz, small paths, property S
+3212	brettkoonce	gaussian-channel	Add GaussianChannelsAndWaterFilling roadmap: Gaussian channel extremal theorems and water-filling
+3209	brettkoonce	topology-counterexamples	Add SorgenfreyLineAndClassicalCounterexamples roadmap: Sorgenfrey line and plane, Niemytzki plane, closure–complement theorem
+3207	brettkoonce	power-spectra	Add PowerSpectraAndWienerKhinchin roadmap: spectral measures, periodograms, filters and sampling of continuous-time stationary processes
+3206	brettkoonce	random-telegraph	Add RandomTelegraphProcess roadmap: two-state chains, telegraph moments and law, Kac's equation, diffusive limit
+3204	brettkoonce	shot-noise	Add ShotNoiseAndCampbellTheorem roadmap: Campbell's theorem, characteristic functional, cumulants, stationarity, Gaussian limit and the infinite-server queue
+3200	brettkoonce	copulas-dependence	Add CopulasAndDependenceBounds roadmap: Fréchet–Hoeffding bounds, Sklar's theorem, comonotonicity and Hoeffding's covariance identity
+3199	brettkoonce	quadratic-forms-multivariate	Add QuadraticFormsAndMultivariateTests roadmap: Craig's theorem, Hotelling's T², Fieller's sets
+3198	brettkoonce	time-series-prediction	Add StationaryTimeSeriesAndLinearPrediction roadmap: Yule–Walker, Durbin–Levinson, partial autocorrelations, causal autoregressions and the Wold decomposition
+3197	brettkoonce	normal-characterizations	Add CharacterizationsOfTheNormalLaw roadmap: Cramér, Marcinkiewicz, Pólya, Herschel–Maxwell, Kac–Bernstein, Darmois–Skitovich, mean/variance and Lukacs
+3194	brettkoonce	gaussian-tails	Add GaussianTailsAndOrthantProbabilities roadmap: Mills ratio and hazard on the line, Plackett, Sheppard and orthant formulas
+3190	brettkoonce	illumination-covering	Add IlluminationAndCoveringByHomothets roadmap: Boltyanski's equivalence, the d + 1 and 2^d bounds, Levi's planar theorem, semicontinuity
+3133	brettkoonce	fictitious-play	Add FictitiousPlay roadmap: Robinson's theorem, Shapley's game and convergence classes
+3129	brettkoonce	group-theoretic-mm	Add GroupTheoreticMatrixMultiplication roadmap: triple product property, group-algebra embedding, Cohn–Umans bound
+3126	brettkoonce	permutation-routing	Add PermutationRoutingAndRearrangeableNetworks roadmap: Clos, Slepian–Duguid, Beneš–Waksman, butterflies, sorting networks as permutation networks
+3122	brettkoonce	cover-time-bounds	Add CoverTimeBoundsByEffectiveResistance roadmap: Tetali's formula, spanning tree and 3n² cover time bounds
+3042	brettkoonce	hartree-fock	Add HartreeFockTheory roadmap: finite-dimensional Hartree–Fock theory and Slater determinants
+3033	brettkoonce	quantum-harmonic-oscillator	Add QuantumHarmonicOscillator roadmap: ladder theorem, Rellich–Dixmier, Mehler kernels and the Heisenberg rotation
+3027	CBirkbeck	roadmap/grh-origin-and-method	RiemannHypothesisForDirichletLFunctions: published theory to the general roadmaps, origin and method labels, and the roadmap of consequences
+3017	brettkoonce	expander-walks-codes	Add ExpanderWalksAndCodes roadmap: hitting and Chernoff bounds for expander walks, Tanner code distance and decoding, Ramanujan constants
+3016	brettkoonce	rl-convergence	Add ReinforcementLearningConvergence roadmap: linear TD, exploration and softmax policy-gradient rates
+3007	brettkoonce	hopfield-thermodynamics	Add HopfieldModelThermodynamics roadmap: Hubbard–Stratonovich, free energy and Mattis states, overlap large deviations, Glauber mixing
+3005	brettkoonce	mean-field-bp	Add MeanFieldAndBeliefPropagation roadmap: naive mean field, belief propagation on trees, the Bethe free entropy
+3004	brettkoonce	gan-objectives	Add GenerativeAdversarialObjectives roadmap: GAN value and Jensen–Shannon divergence, f-divergence variational representation, Wasserstein GAN objective
+3003	brettkoonce	score-matching	Add ScoreMatchingAndContrastiveEstimation roadmap: Hyvärinen's identity, ratio matching, noise-contrastive estimation
+3001	brettkoonce	sequential-analysis	Add SequentialAnalysis roadmap: Wald's identities, exit times and the sequential probability ratio test
+2996	brettkoonce	paging-list-update	Add CompetitiveAnalysisOfPagingAndListUpdate roadmap: move-to-front, LRU and FIFO ratios, Belady, randomized marking and the H_k lower bound
+2993	brettkoonce	hypothesis-testing-exponents	Add HypothesisTestingExponents roadmap: Stein's lemma and Chernoff information
+2990	brettkoonce	echo-states	Add EchoStatesAndRandomFeatures roadmap: echo state property, fading memory, linear reservoirs, coding maps and random features
+2988	brettkoonce	evidence-lower-bound	Add EvidenceLowerBound roadmap: importance-weighted bounds, augmented proposals, greedy deep belief networks, the free-energy view of EM
+2982	brettkoonce	ea-runtime	Add RuntimeAnalysisOfEvolutionaryAlgorithms roadmap: drift theorems, fitness levels, OneMax and LeadingOnes hitting times
+2959	brettkoonce	sturmian-words	Add SturmianWordsAndThreeDistances roadmap: mechanical words, complexity n + 1, factor frequencies as gaps, balanced words
+2957	brettkoonce	kmeans-clustering	Add KMeansAndHierarchicalClustering roadmap: Lloyd's map, D² seeding, Kleinberg's axioms, dendrograms and single linkage
+2955	brettkoonce	hopfield-networks	Add HopfieldNetworks roadmap: energy descent, synchronous period two, Hebbian storage and modern Hopfield networks
+2953	brettkoonce	gravitational-lensing	Add GravitationalLensing roadmap: lens maps, image counts and the odd-number theorem
+2948	brettkoonce	spherical-equilibria	Add SelfGravitatingSphericalEquilibria roadmap: Lane–Emden equation, polytropes, virial identity and Buchdahl's inequality
+2939	brettkoonce	repeated-games	Add RepeatedGamesAndBargaining roadmap: Nash bargaining, Rubinstein's alternating offers and folk theorems
+2937	brettkoonce	dimension-of-measures	Add DimensionOfMeasuresAndDigitSets roadmap: Billingsley's lemma, dimension of measures, digit frequencies and Jarník's theorem
+2932	brettkoonce	inventory-theory	Add InventoryTheory roadmap: EOQ, base-stock and Scarf (s, S) optimality, zero-inventory ordering
+2928	brettkoonce	evolutionary-games	Add EvolutionaryGameTheory roadmap: evolutionarily stable strategies and replicator dynamics
+2927	brettkoonce	general-equilibrium	Add GeneralEquilibriumTheory roadmap: existence, welfare theorems and Debreu–Scarf core convergence
+2926	brettkoonce	revealed-preference	Add RevealedPreference roadmap: Richter, Houthakker, Afriat and Samuelson's weak axiom
+2917	brettkoonce	sequencing-scheduling	Add SequencingAndScheduling roadmap: Smith, Jackson, Lawler, on-time unit-job matroid, Moore–Hodgson exchange, McNaughton, Johnson
+2912	brettkoonce	housing-assignment	Add HousingMarketsAndAssignmentGames roadmap: top trading cycles and the Shapley–Shubik core
+2886	brettkoonce	extensive-form-games	Add ExtensiveFormGames roadmap: game trees, Kuhn's theorem, subgame perfection and the one-shot deviation principle
+2875	brettkoonce	infinite-games	Add InfiniteGamesAndDeterminacy roadmap: Gale–Stewart, Wolfe and Banach–Mazur games
+2870	brettkoonce	utility-representation	Add UtilityRepresentationTheorems roadmap: Debreu, Herstein–Milnor, von Neumann–Morgenstern and Pratt
+2867	0stellensatz	local-anabelian-geometry-part-ii	Roadmap: local anabelian geometry, Part II (Abrashkin 2000, 2010)
+2865	ad-he-nx	prime-product-intervals	Roadmap for prime products in short intervals
+2862	brettkoonce	rate-distortion	Add RateDistortionTheory roadmap: rate-distortion function, converse and achievability for discrete memoryless sources
+2856	brettkoonce	mechanism-design	Add MechanismDesign roadmap: Myerson's lemma, second-price and VCG mechanisms, revenue equivalence and optimal auctions
+2855	brettkoonce	social-choice	Add SocialChoice roadmap: Arrow, May, Sen, Gibbard–Satterthwaite and the median voter theorem
+2772	CBirkbeck	chore/readme-links-to-third-party-copies	chore: references cite the work, not a third party's copy of it
+2727	brettkoonce	simply-typed-lambda	Add SimplyTypedLambdaCalculus roadmap: the simply typed lambda calculus
+2712	brettkoonce	formal-languages	Add FormalLanguagesAndAutomata roadmap: formal languages and automata
+2696	CBirkbeck	template/symplectic-geometry	Template update: SymplecticGeometry
+2450	CBirkbeck	roadmap/quasicoherent-sheaves-on-prestacks	QuasicoherentSheavesOnPrestacks: roadmap
+2270	hwilliams2718	infinity-category-theory	InfinityCategoryTheory: roadmap family
+2221	CBirkbeck	tarski/freegroups-errata-2	FreeGroupsAndLimitGroups: corrections to Layers 2, 6, 7 and 10 from formalisation, and `Suggested.lean` restated on Tau Ceti's carriers
+2215	bernalde	bounded-conic-hulls	Roadmap: finite boxed conic-union hulls
+2193	bernalde	exact-penalties-unit-gap	Add exact penalties with a unit violation gap
+1998	Paul-Lez	codex/gromov-witten-quantum-cohomology-roadmap	roadmap: develop algebraic Gromov-Witten theory and quantum cohomology
+1813	0stellensatz	higher-local-class-field-theory	Roadmap: higher local class field theory
+1791	mccorvie	surface-roadmap-cross-references	Connect neighbouring roadmaps to elementary surface topology
+1506	ocramz	manifold-optimization	Manifold optimization : roadmap
+1339	kim-em	codex/course-notes-gon-regulator-orders-20261021	GlobalNumberFields: all-rank regulator bounds and order Picard functoriality
+1330	tdupu	codex/enhanced-derived-sheaves-ownership	EnhancedDerivedSheaves E1.6: consume §0.3 regularity criterion
+1325	kim-em	roadmap/oneparameter-general-growth-bochner-20261021	Correct general-growth semigroups and specify representation interfaces
+1181	kim-em	roadmap/orthogonal-spin-native-joint-image-20261019	Orthogonal and spin groups: native interfaces and compatible adelic comparisons
+1146	kim-em	roadmap/representation-smooth-banach-scope	Include smooth Banach theory in the representation family
+545	RoktimMascharak	codex/abundance-conjecture-roadmap	Add roadmap for stating abundance for projective klt varieties
+480	KevorkianPhilippe	hamiltonian-systems	Add roadmap: Hamiltonian systems and moment maps
+453	JakobScholbach	roadmap-commring-factorization	feat: add the CommRingFactorizationSystems roadmap
+417	mccorvie	add-point-processes-roadmap	feat: roadmap for point processes and random measures
+341	JakobScholbach	roadmap-orthogonal-factorization	feat: add the OrthogonalFactorization roadmap
+334	idontgetoutmuch	TauCetiRoadmap	 Differential Forms & Smooth Flows
+323	abderrahim-lectures	roadmap/gorenstein-homological-algebra	roadmap: Gorenstein homological algebra
+271	mccorvie	add-planar-surface-topology-roadmaps	Add roadmap: planar and surface topology
+260	emberian	ember/structured-block-operators-roadmap	Add roadmap: structured block operators and certified fast application
+259	emberian	ember/discrete-quantum-walks-roadmap	Add roadmap: finite discrete-time quantum walks
+258	emberian	ember/spectral-quantum-walks-roadmap	Add roadmap: finite spectral graph theory and continuous-time quantum walks
+257	emberian	ember/equitable-operator-reduction-roadmap	Add roadmap: equitable partitions and finite operator reduction
+237	emberian	ember/incompressible-flows-roadmap	Add incompressible flows and Navier–Stokes roadmap
+151	gersh	roadmap/restricted-three-body-nonintegrability	Roadmap: Poincaré’s classical nonintegrability theorem for the planar CR3BP

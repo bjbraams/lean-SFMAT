@@ -1,0 +1,46 @@
+d=1 m=1 congruence  0.67505637  |det g|^(2h) = 0.67505637
+d=1 m=1 inversion   0.79800816  Δ^(-2h) = 0.79800816
+d=1 m=1 triangular  2.1160609  formula = 2.1160609
+      genPow congruence |diff| = 2.22e-16; genPow(TT*) vs prod t^(2s) |diff| = 2.22e-16
+      det(PQP) - det(P)^2 det(Q) = 0.00e+00
+      spectra of P^1/2 Q P^1/2 and Q^1/2 P Q^1/2 differ by 6.66e-16
+d=1 m=2 congruence  0.14025524  |det g|^(2h) = 0.14025524
+d=1 m=2 inversion   0.0076517836  Δ^(-2h) = 0.0076517836
+d=1 m=2 triangular  13.424145  formula = 13.424145
+      genPow congruence |diff| = 1.39e-16; genPow(TT*) vs prod t^(2s) |diff| = 2.48e-16
+      negative control upper: |diff| = 4.768e-03
+      det(PQP) - det(P)^2 det(Q) = 5.46e-12
+      spectra of P^1/2 Q P^1/2 and Q^1/2 P Q^1/2 differ by 3.55e-15
+d=1 m=3 congruence  0.18176838  |det g|^(2h) = 0.18176838
+d=1 m=3 inversion   1.5640974e-08  Δ^(-2h) = 1.5640974e-08
+d=1 m=3 triangular  954.95587  formula = 954.95587
+      genPow congruence |diff| = 1.67e-14; genPow(TT*) vs prod t^(2s) |diff| = 5.81e-15
+      negative control upper: |diff| = 8.567e-01
+      det(PQP) - det(P)^2 det(Q) = 0.00e+00
+      spectra of P^1/2 Q P^1/2 and Q^1/2 P Q^1/2 differ by 6.75e-14
+d=2 m=1 congruence  2.1423846  |det g|^(2h) = 2.1423846
+d=2 m=1 inversion   0.9605767  Δ^(-2h) = 0.9605767
+d=2 m=1 triangular  2.0202122  formula = 2.0202122
+      genPow congruence |diff| = 7.85e-17; genPow(TT*) vs prod t^(2s) |diff| = 6.59e-17
+      det(PQP) - det(P)^2 det(Q) = 1.42e-14
+      spectra of P^1/2 Q P^1/2 and Q^1/2 P Q^1/2 differ by 0.00e+00
+d=2 m=2 congruence  22.760773  |det g|^(2h) = 22.760773
+d=2 m=2 inversion   0.00020491645  Δ^(-2h) = 0.00020491645
+d=2 m=2 triangular  28.867208  formula = 28.867208
+      negative control (real exponents) 18.270854
+      genPow congruence |diff| = 7.85e-17; genPow(TT*) vs prod t^(2s) |diff| = 2.29e-16
+      negative control upper: |diff| = 1.503e-01
+      det(PQP) - det(P)^2 det(Q) = 6.91e-12
+      spectra of P^1/2 Q P^1/2 and Q^1/2 P Q^1/2 differ by 2.84e-14
+d=2 m=3 congruence  127977.84  |det g|^(2h) = 127977.84
+d=2 m=3 inversion   3.2421598e-15  Δ^(-2h) = 3.2421598e-15
+d=2 m=3 triangular  22555.789  formula = 22555.789
+      negative control (real exponents) 1705.6473
+      genPow congruence |diff| = 9.07e-14; genPow(TT*) vs prod t^(2s) |diff| = 1.01e-14
+      negative control upper: |diff| = 3.216e+00
+      det(PQP) - det(P)^2 det(Q) = 2.61e-08
+      spectra of P^1/2 Q P^1/2 and Q^1/2 P Q^1/2 differ by 1.14e-13
+log coords d=1 m=2: 0.931742278 vs 0.931742278
+log coords d=1 m=3: 2.404676013 vs 2.404676013
+log coords d=2 m=2: 0.02840734169 vs 0.02840734169
+log coords d=2 m=3: 0.01089140328 vs 0.01089140328

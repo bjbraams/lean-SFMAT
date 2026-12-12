@@ -1,0 +1,172 @@
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:263:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:271:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:290:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:298:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:303:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:310:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:343:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:350:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:357:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:363:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:371:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:387:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:400:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:406:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:433:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:444:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:455:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:463:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:475:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:488:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:494:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:499:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:505:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:512:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:523:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:530:8: warning: declaration uses `sorry`
+/ufs/braams/lean-SFMAT/Roadmaps/GammaBetaAndLaplaceIntegralsOnMatrixCones/Suggested.lean:537:8: warning: declaration uses `sorry`
+@charpoly_mul_comm : ∀ {R : Type u_1} [inst : CommRing R] {n : Type u_2} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+  (A B : Matrix n n R), (A * B).charpoly = (B * A).charpoly
+@CFC.sqrt_mul_sqrt_self : ∀ {A : Type u_1} [inst : PartialOrder A] [inst_1 : NonUnitalRing A]
+  [inst_2 : TopologicalSpace A] [inst_3 : StarRing A] [inst_4 : Module ℝ A] [inst_5 : SMulCommClass ℝ A A]
+  [inst_6 : IsScalarTower ℝ A A] [inst_7 : StarOrderedRing A]
+  [inst_8 : NonUnitalContinuousFunctionalCalculus ℝ A IsSelfAdjoint] [IsSemitopologicalRing A] [T2Space A] (a : A),
+  autoParam (0 ≤ a) CFC.sqrt_mul_sqrt_self._auto_1 → CFC.sqrt a * CFC.sqrt a = a
+@CFC.sqrt : {A : Type u_1} →
+  [inst : PartialOrder A] →
+    [inst_1 : NonUnitalRing A] →
+      [inst_2 : TopologicalSpace A] →
+        [inst_3 : StarRing A] →
+          [inst_4 : Module ℝ A] →
+            [inst_5 : SMulCommClass ℝ A A] →
+              [inst_6 : IsScalarTower ℝ A A] →
+                [StarOrderedRing A] → [NonUnitalContinuousFunctionalCalculus ℝ A IsSelfAdjoint] → A → A
+@MvPolynomial.eval : {R : Type u_1} → {σ : Type u_2} → [inst : CommSemiring R] → (σ → R) → MvPolynomial σ R →+* R
+@Polynomial.eq_zero_of_infinite_isRoot : ∀ {R : Type u_1} [inst : CommRing R] [IsDomain R] (p : Polynomial R),
+  {x | p.IsRoot x}.Infinite → p = 0
+@LDL.lower : {𝕜 : Type u_1} →
+  [inst : RCLike 𝕜] →
+    {n : Type u_2} →
+      [inst_1 : LinearOrder n] → [LocallyFiniteOrderBot n] → {S : Matrix n n 𝕜} → [Fintype n] → S.PosDef → Matrix n n 𝕜
+@LDL.diag : {𝕜 : Type u_1} →
+  [inst : RCLike 𝕜] →
+    {n : Type u_2} →
+      [inst_1 : LinearOrder n] → [LocallyFiniteOrderBot n] → {S : Matrix n n 𝕜} → [Fintype n] → S.PosDef → Matrix n n 𝕜
+@LDL.lower_conj_diag : ∀ {𝕜 : Type u_1} [inst : RCLike 𝕜] {n : Type u_2} [inst_1 : LinearOrder n]
+  [inst_2 : LocallyFiniteOrderBot n] {S : Matrix n n 𝕜} [inst_3 : Fintype n] (hS : S.PosDef),
+  LDL.lower hS * LDL.diag hS * (LDL.lower hS)ᴴ = S
+@det_mul : ∀ {n : Type u_2} [inst : DecidableEq n] [inst_1 : Fintype n] {R : Type u_1} [inst_2 : CommRing R]
+  (M N : Matrix n n R), (M * N).det = M.det * N.det
+@Measure.map_linearMap_addHaar_eq_smul_addHaar : ∀ {E : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] [inst_2 : MeasurableSpace E] [BorelSpace E] [FiniteDimensional ℝ E] (μ : Measure E)
+  [μ.IsAddHaarMeasure] {f : E →ₗ[ℝ] E},
+  LinearMap.det f ≠ 0 → Measure.map (⇑f) μ = ENNReal.ofReal |(LinearMap.det f)⁻¹| • μ
+@lintegral_image_eq_lintegral_abs_det_fderiv_mul : ∀ {E : Type u_1} [inst : NormedAddCommGroup E]
+  [inst_1 : NormedSpace ℝ E] [FiniteDimensional ℝ E] {s : Set E} {f : E → E} {f' : E → E →L[ℝ] E}
+  [inst_3 : MeasurableSpace E] [BorelSpace E] (μ : Measure E) [μ.IsAddHaarMeasure],
+  MeasurableSet s →
+    (∀ x ∈ s, HasFDerivWithinAt f (f' x) s x) →
+      Set.InjOn f s →
+        ∀ (g : E → ℝ≥0∞), ∫⁻ (x : E) in f '' s, g x ∂μ = ∫⁻ (x : E) in s, ENNReal.ofReal |(f' x).det| * g (f x) ∂μ
+@Gamma_eq_integral : ∀ {s : ℂ}, 0 < s.re → Gamma s = s.GammaIntegral
+Gamma_add_one : ∀ (s : ℂ), s ≠ 0 → Gamma (s + 1) = s * Gamma s
+Gamma_ofReal : ∀ (s : ℝ), Gamma ↑s = ↑(Real.Gamma s)
+integral_gaussian : ∀ (b : ℝ), ∫ (x : ℝ), Real.exp (-b * x ^ 2) = √(Real.pi / b)
+Real.sinh : ℝ → ℝ
+@charpoly : {R : Type u_1} →
+  [inst : CommRing R] → {n : Type u_2} → [DecidableEq n] → [Fintype n] → Matrix n n R → Polynomial R
+@Polynomial.roots : {R : Type u_1} → [inst : CommRing R] → [IsDomain R] → Polynomial R → Multiset R
+log : ℂ → ℂ
+AnalyticOnNhd : (𝕜 : Type u_1) →
+  {E : Type u_2} →
+    {F : Type u_3} →
+      [inst : NontriviallyNormedField 𝕜] →
+        [inst_1 : NormedAddCommGroup E] →
+          [NormedSpace 𝕜 E] → [inst_3 : NormedAddCommGroup F] → [NormedSpace 𝕜 F] → (E → F) → Set E → Prop
+@hasDerivAt_integral_of_dominated_loc_of_deriv_le : ∀ {α : Type u_1} [inst : MeasurableSpace α] {μ : Measure α}
+  {𝕜 : Type u_2} [inst_1 : RCLike 𝕜] {E : Type u_3} [inst_2 : NormedAddCommGroup E] [inst_3 : NormedSpace ℝ E]
+  [inst_4 : NormedSpace 𝕜 E] {bound : α → ℝ} {F : 𝕜 → α → E} {x₀ : 𝕜} {s : Set 𝕜},
+  s ∈ nhds x₀ →
+    (∀ᶠ (x : 𝕜) in nhds x₀, AEStronglyMeasurable (F x) μ) →
+      Integrable (F x₀) μ →
+        ∀ {F' : 𝕜 → α → E},
+          AEStronglyMeasurable (F' x₀) μ →
+            (∀ᵐ (a : α) ∂μ, ∀ x ∈ s, ‖F' x a‖ ≤ bound a) →
+              Integrable bound μ →
+                (∀ᵐ (a : α) ∂μ, ∀ x ∈ s, HasDerivAt (fun x => F x a) (F' x a) x) →
+                  Integrable (F' x₀) μ ∧ HasDerivAt (fun n => ∫ (a : α), F n a ∂μ) (∫ (a : α), F' x₀ a ∂μ) x₀
+@Integrable.fourierInv_fourier_eq : ∀ {V : Type u_1} {E : Type u_2} [inst : NormedAddCommGroup V]
+  [inst_1 : InnerProductSpace ℝ V] [inst_2 : MeasurableSpace V] [inst_3 : BorelSpace V] [inst_4 : FiniteDimensional ℝ V]
+  [inst_5 : NormedAddCommGroup E] [inst_6 : NormedSpace ℂ E] {f : V → E} [CompleteSpace E],
+  Integrable f volume →
+    Integrable (FourierTransform.fourier f) volume →
+      ∀ {v : V}, ContinuousAt f v → FourierTransformInv.fourierInv (FourierTransform.fourier f) v = f v
+@lintegral_prod : ∀ {α : Type u_1} {β : Type u_2} [inst : MeasurableSpace α] [inst_1 : MeasurableSpace β]
+  {μ : Measure α} {ν : Measure β} [SFinite ν] (f : α × β → ℝ≥0∞),
+  AEMeasurable f (μ.prod ν) → ∫⁻ (z : α × β), f z ∂μ.prod ν = ∫⁻ (x : α), ∫⁻ (y : β), f (x, y) ∂ν ∂μ
+@integral_prod : ∀ {α : Type u_1} {β : Type u_2} {E : Type u_3} [inst : MeasurableSpace α] [inst_1 : MeasurableSpace β]
+  {μ : Measure α} {ν : Measure β} [inst_2 : NormedAddCommGroup E] [SFinite ν] [inst_4 : NormedSpace ℝ E] [SFinite μ]
+  (f : α × β → E), Integrable f (μ.prod ν) → ∫ (z : α × β), f z ∂μ.prod ν = ∫ (x : α), ∫ (y : β), f (x, y) ∂ν ∂μ
+@lintegral_add_right_eq_self : ∀ {G : Type u_1} [inst : MeasurableSpace G] {μ : Measure G} [inst_1 : AddGroup G]
+  [MeasurableAdd G] [μ.IsAddRightInvariant] (f : G → ℝ≥0∞) (g : G), ∫⁻ (x : G), f (x + g) ∂μ = ∫⁻ (x : G), f x ∂μ
+@integral_add_right_eq_self : ∀ {G : Type u_1} {E : Type u_2} [inst : MeasurableSpace G] [inst_1 : NormedAddCommGroup E]
+  [inst_2 : NormedSpace ℝ E] {μ : Measure G} [inst_3 : AddGroup G] [MeasurableAdd G] [μ.IsAddRightInvariant] (f : G → E)
+  (g : G), ∫ (x : G), f (x + g) ∂μ = ∫ (x : G), f x ∂μ
+TauCeti.symmetricLebesgue : (p : ℕ) → Measure ↥(selfAdjoint.submodule ℝ (Matrix (Fin p) (Fin p) ℝ))
+TauCeti.hermitianLebesgue : (p : ℕ) → Measure ↥(selfAdjoint.submodule ℝ (Matrix (Fin p) (Fin p) ℂ))
+TauCeti.volume_symmetricMatrix_eq_smul_symmetricLebesgue : ∀ (p : ℕ),
+  volume = ENNReal.ofReal (2 ^ (↑p * (↑p - 1) / 4)) • TauCeti.symmetricLebesgue p
+TauCeti.volume_hermitianMatrix_eq_smul_hermitianLebesgue : ∀ (p : ℕ),
+  volume = ENNReal.ofReal (2 ^ (↑p * (↑p - 1) / 2)) • TauCeti.hermitianLebesgue p
+selfAdjointConjugate : (F : Type u_1) →
+  {E : Type u_2} →
+    [inst : Field F] →
+      [inst_1 : StarMul F] →
+        [inst_2 : TrivialStar F] →
+          [inst_3 : CommRing E] →
+            [inst_4 : StarRing E] →
+              [inst_5 : Algebra F E] →
+                [inst_6 : StarModule F E] →
+                  {n : Type u_3} →
+                    [Fintype n] →
+                      Matrix n n E →
+                        ↥(selfAdjoint.submodule F (Matrix n n E)) →ₗ[F] ↥(selfAdjoint.submodule F (Matrix n n E))
+@det_selfAdjointConjugate : ∀ {F : Type u_1} {E : Type u_2} [inst : Field F] [inst_1 : StarMul F]
+  [inst_2 : TrivialStar F] [inst_3 : CommRing E] [inst_4 : StarRing E] [inst_5 : Algebra F E] [inst_6 : StarModule F E]
+  {n : Type u_3} [inst_7 : Fintype n] [inst_8 : DecidableEq n] [Invertible 2] {t : Eˣ},
+  (∀ (c : E), IsSelfAdjoint c → c ∈ Set.range ⇑(algebraMap F E)) →
+    ↑t ∈ skewAdjoint E →
+      ∀ (C : Matrix n n E), LinearMap.det (selfAdjointConjugate F C) = (Algebra.norm F) C.det ^ Fintype.card n
+@det_selfAdjointConjugate_complex : ∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] (C : Matrix n n ℂ),
+  LinearMap.det (selfAdjointConjugate ℝ C) = normSq C.det ^ Fintype.card n
+@TauCeti.exists_lintegral_selfAdjoint_spectral : ∀ {n : ℕ} {𝕜 : Type u_1} [inst : RCLike 𝕜] [inst_1 : MeasurableSpace 𝕜]
+  [inst_2 : BorelSpace 𝕜],
+  ∃ c ∈ Set.Ioo 0 ∞,
+    ∀ (f : ↥(selfAdjoint.submodule ℝ (Matrix (Fin n) (Fin n) 𝕜)) → ℝ≥0∞),
+      AEMeasurable f volume →
+        ∫⁻ (A : ↥(selfAdjoint.submodule ℝ (Matrix (Fin n) (Fin n) 𝕜))), f A =
+          c *
+            ∫⁻ (d : Fin n → ℝ) in {d | StrictAnti d},
+              ENNReal.ofReal (|(vandermonde d).det| ^ Module.finrank ℝ 𝕜) *
+                ∫⁻ (U : ↥(unitaryGroup (Fin n) 𝕜)),
+                  f
+                    ((UnitaryGroup.selfAdjointConj U)
+                      (TauCeti.selfAdjointDiagonal d)) ∂TauCeti.haarProb ↥(unitaryGroup (Fin n) 𝕜)
+@UnitaryGroup.selfAdjointConj : {𝕜 : Type u_1} →
+  {ι : Type u_2} →
+    [inst : RCLike 𝕜] →
+      [inst_1 : Fintype ι] →
+        [inst_2 : DecidableEq ι] →
+          ↥(unitaryGroup ι 𝕜) →
+            ↥(selfAdjoint.submodule ℝ (Matrix ι ι 𝕜)) ≃ₗᵢ[ℝ] ↥(selfAdjoint.submodule ℝ (Matrix ι ι 𝕜))
+@TauCeti.selfAdjointDiagonal : {n : ℕ} →
+  {𝕜 : Type u_1} → [inst : RCLike 𝕜] → (Fin n → ℝ) →L[ℝ] ↥(selfAdjoint.submodule ℝ (Matrix (Fin n) (Fin n) 𝕜))
+TauCeti.haarProb : (G : Type u_1) →
+  [inst : Group G] →
+    [inst_1 : TopologicalSpace G] →
+      [IsTopologicalGroup G] → [CompactSpace G] → [inst : MeasurableSpace G] → [BorelSpace G] → Measure G
+TauCeti.multivariateGamma : ℕ → ℝ → ℝ
+
+real	0m17.726s
+user	0m8.061s
+sys	0m1.912s

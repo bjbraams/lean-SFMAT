@@ -1,0 +1,15 @@
+3.1 d=1 s=(2.3, 1.9): integral 1.834811009  coord formula 1.834811009  FK formula 2.594814613 (ratio 1.414214)
+3.1 d=1 s=(1.7, 2.6): integral 1.685386617  coord formula 1.685386617  FK formula 2.383496612 (ratio 1.414214)
+3.1 d=1 s=(3.0, 3.0): integral 4.71238898  coord formula 4.71238898  FK formula 6.664324407 (ratio 1.414214)
+3.1 d=2 s=(2.3, 1.9): integral 3.916880635  coord formula 3.916880635  FK formula 7.833761269 (ratio 2.000000)
+3.1 d=2 s=(1.7, 2.6): integral 2.550604584  coord formula 2.550604584  FK formula 5.101209168 (ratio 2.000000)
+3.1 d=2 s=(3.0, 3.0): integral 6.283185307  coord formula 6.283185307  FK formula 12.56637061 (ratio 2.000000)
+multivariateGamma p=1 a=1.3: 0.8974706963 vs coord real 0.8974706963
+multivariateGamma p=2 a=2.2: 1.774475191 vs coord real 1.774475191
+multivariateGamma p=3 a=4.1: 309.8754416 vs coord real 309.8754416
+recurrence d=1 m=1: 3.7 vs 3.7
+recurrence d=1 m=2: 11.84 vs 11.84
+recurrence d=1 m=3: 31.968 vs 31.968
+recurrence d=2 m=1: 3.7 vs 3.7
+recurrence d=2 m=2: 9.99 vs 9.99
+recurrence d=2 m=3: 16.983 vs 16.983

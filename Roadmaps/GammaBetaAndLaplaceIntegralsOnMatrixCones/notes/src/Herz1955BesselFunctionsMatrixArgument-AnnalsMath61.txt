@@ -1,0 +1,2746 @@
+Mathematics Department, Princeton University
+
+
+
+Bessel Functions of Matrix Argument
+Author(s): Carl S. Herz
+Source: Annals of Mathematics, Vol. 61, No. 3 (May, 1955), pp. 474-523
+Published by: Mathematics Department, Princeton University
+Stable URL: https://www.jstor.org/stable/1969810
+Accessed: 05-12-2026 13:28 UTC
+
+
+JSTOR is a not-for-profit service that helps scholars, researchers, and students discover, use, and build upon a wide
+range of content in a trusted digital archive. We use information technology and tools to increase productivity and
+facilitate new forms of scholarship. For more information about JSTOR, please contact support@jstor.org.
+
+
+Your use of the JSTOR archive indicates your acceptance of the Terms & Conditions of Use, available at
+https://about.jstor.org/terms
+
+
+
+
+                 Mathematics Department, Princeton University is collaborating with JSTOR to digitize,
+                 preserve and extend access to Annals of Mathematics
+
+
+
+
+                                This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                                                 All use subject to https://about.jstor.org/terms
+ANNALS OF MATHEMATICS
+Vol. 61, No. 3, May, 1955
+    Printed in U.S.A.
+
+
+                      BESSEL FUNCTIONS OF MATRIX ARGUMENT
+                                           BY CARL S. HERZ
+
+                                         (Received July 13, 1954)
+
+                                              Introduction
+   In this work we generalize the classical special functions of hypergeometric
+type to matrix variables and study some of their properties. Particular stress is
+laid on a generalized Bessel function A( ) (A) which is a complex-valued function
+having for argument a complex mn X m symmetric matrix A; it is defined for all
+complex orders 3. In the scalar case, m = 1, Ja(t) = Aa(et2) (1t)6, where Ja is
+the ordinary Bessel function. (This annoying change of notation seems to be
+nearly unavoidable.)
+  Our principal results fall into three main classes. First, a large number of
+formulae from the classical theory of special functions are given appropriate
+generalizations. Some of these turn out to have applications to lattice-point
+problems and to the theory of non-central Wishart distributions in statistics.
+Secondly, the L2-theory of the Hankel transform is established with the general-
+ized Bessel functions furnishing the kernel, i.e. the transformation g(A) =
+JM>oA y(AM)f(M) (det M)7 dM is a self-reciprocal unitary correspondence of the
+Hilbert space of functions for which f A>O I f(A) 12 (det A)7 dA < c* onto itself.
+Here Py is a real number greater than -1 and A and M are positive definite ma-
+trices. In this connection there are two results we wish to emphasize. (1) A com-
+plete set of eigenfunctions for the Hankel transform is given in the form'
+etr(- A)L(') (2A), t running over a certain index class, with the L() (A) as poly-
+nomials in the entries of the matrix A. These polynomials enjoy generalized
+versions of nearly all the properties of the Laguerre polynomials to which they
+reduce in the scalar case. (2) The ordinary multi-dimensional Fourier transform
+of a function of mk variables satisfying a certain generalized radiality condition
+reduces to a Hankel transform. More precisely, arrange the mk variables in a
+k X m matrix T; then if the function depends only on R = T'T, T' being the
+transposed matrix, the Fourier transform may be computed in terms of the
+Hankel transform of order -y = 2 (k - m - 1) defined for functions of positive
+semidefinite m X m matrices R. The third class of results concerns the properties
+of harmonic polynomials in several variables having a certain matrix homogeneity.
+We call a polynomial, P(T), in the entries of the k X m matrix T, an H-poly-
+nomial if (1) P(T) is a harmonic function of mk variables and (2) P(TZ) =
+(det Z)VP(T) for some integer v and all m X m symmetric matrices Z. These
+H-polynomials behave like "Stieffel-manifold" (in contrast to "spherical")
+harmonics. They are related in a natural way to generalized Gegenbauer poly-
+nomials which are in turn defined as hypergeometric functions.
+
+    1 Throughout this work we use the following conventions: for a matrix X, det (X) is
+the determinant, tr (X) is the trace, and etr (X) is e to the power trace of X.
+                                                    474
+
+
+
+
+                This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                                 All use subject to https://about.jstor.org/terms
+                     BESSEL FUNCTIONS OF MATRIX ARGUMENT 475
+
+   In some respects the overall program undertaken in this work is analogous to
+that of Appell and Kamp6 de Feriet in their book [A3] (see the bibliography at
+the end), but there is hardly any overlap.
+   Our point of departure was a paper of Bochner, [Bi], where the Bessel func-
+tions of matrix argument considered here were first introduced. The motivating
+interest in such objects was a lattice-point problem which we shall describe
+briefly. Let Q be an integral quadratic form in k variables, i.e. a k X k symmetric
+matrix having integers on the main diagonal and half-integers elsewhere, and
+A one in m _ k variables. One may ask about the number of representations of
+A in the form A = T'QT where T is a k X m matrix having integral entries.
+This problem has been attacked by Siegel [S2]; as long as A is held fixed it is a
+purely arithmetical question, but one is next led to ask about the asymptotic
+behavior of the number of T's such that A = T'QT lies inside some region of
+prescribed shape as the volume of the region tends to infinity. More concretely,
+take Q = E, the unit matrix. Siegel investigates what we denote by rk(A), the
+number of representations of positive semi-definite A in the form A = T'T. Next
+one might discuss Rk(A), the number of k X m matrices T with integral entries
+such that T'T < A in the sense that the m X m symmetric matrix A - T'T is
+positive definite. In the case m = 1 this is the number of lattice points inside a
+sphere; in case m > 1 it is the number of lattice points inside a region bounded
+by a Stieffel manifold. The connection with Bessel functions in the classical situa-
+tion was brought out by Voronoi, cf. [V1] and [V2]. Voronoi used the Mellin
+transform in his development, but Bochner, [B5], has shown that the Laplace
+transform will serve as well, and he points out the formal connection between
+modular relations and summation formulae based on the Hankel transform.
+The formal results may be generalized. Indeed the Bessel function is defined to
+do this. Consider a modular relation, i.e. a relation of the form '(Z) = (det Z)-e
+4(Z-') where 4 and ' are Dirichlet series converging absolutely in the generalized
+half-plane of complex symmetric m X m matrices Z with positive definite real
+part. Written out the modular relation appears as
+
+               EAaA (det Z)> etr (-AZ') = EM bM etr (-MZ).
+
+The Bessel functions are defined by the property
+
+
+         (det ZY- etr (-AZ-1) = f A7(AM) etr (- MZ) (det M) Y dM
+                                           M>0
+
+
+
+
+where e = y + A (m + 1). Accordingly, the above modular relation may be ex-
+tended formally to the Voronoi summation formula
+
+                                  EaAg(A) = Zb,;f(M)
+
+where g is the Hankel transform of order y of f. Using the fact that the theta
+function, Ok(Z) = ET etr (-irTZT') = EA rk(A) etr (-rAZ), converging
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+476 CARL S. HERZ
+for Re Z > 0, has the functional equation Ok(Z) = (det Zk2 Ok(Z-), it is easy
+to establish the rigorous formulae:
+
+
+     1 . ( AR rk(A) det (R - irA) 6 = Zrk(M)A(k/2)+a(IrMR) (det R) (k/2) +a
+
+     rm(6() A rk(A) det (R + irA) = M rk(M)B(k/2)-a(rMR)(det R) (k/2)-6
+with all summations, running over integral positive semi-definite m X m ma-
+trices, being absolutely convergent for Re 6 > I(k + m - 1). Here HIm and rm
+are certain products of gamma-functions while B(m) is another kind of Bessel
+function-in case m = 1, K5(t) = 'Ba(Qt2)(1t)8 where Ka is what Watson, [Wi],
+calls "the Bessel function of the third kind and imaginary argument." With
+sufficiently accurate information about the asymptotic behavior of the Bessel
+functions one could estimate
+
+                            Rk (A) - k12-HmIIm() (det A)k/2.
+                                             llm(k/2)
+
+Unfortunately, even the most trivial estimates, such as that A7(A) (det A) `2'
+is uniformly bounded for -y > - 2, A > 0 (a result which may be proved when
+m = 1 or m = 2), are beyond the methods of this paper. The best we can do is
+the correct mean square estimate; otherwise we have such fragmentary informa-
+tion as A(')(A) (det A)v/2 is bounded for A > 0 and vanishes at oo provided
+Re 3 > 1(m - 2) and v is a non-negative integer. These results do not lead to
+satisfactory arithmetical estimates.
+   As might be expected, the characteristic function of the uniform distribution
+on a set bounded by a Stieffel manifold is expressible in terms of Bessel functions;
+that is to, say, the Poisson integral generalizes. Moreover if V is a k X m random
+matrix uniformly distributed on the Stieffel manifold Vk, m and S is a fixed k X m
+matrix then the expected value
+
+        ({etr (iS'V)} = Hm(S)A(m) (4S'S) where 3 = A(k - m - 1).
+After most of our work on generalized Bessel functions had been completed, we
+learned that such expected values had arisen in the work of Anderson, Girshick,
+and James, [Al], [A2], and [J], in connection with the non-central Wishart dis-
+tributions, and a number of our results are implicitly contained in their work.
+(Naturally these authors did not use the Bessel function terminology, and they
+restricted themselves to what would be Bessel functions of half-integral order.
+However this restriction is a trivial one as far as the formulae in question are
+concerned.) We have very little to contribute to the theory of non-central Wishart
+distributions. From the prejudiced view of this author the theory seems to be
+clarified by putting it in the context of generalized Bessel functions. Our only
+significant contribution is that the moments of the generalized variance turn out
+to be Laguerre polynomials. This does represent a considerable simplification
+of a result of Anderson.
+
+
+
+
+          This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                           All use subject to https://about.jstor.org/terms
+                     BESSEL FUNCTIONS OF MATRIX ARGUMENT 477
+
+  A derivation of the non-central Wishart distribution is given in Section 8 along
+with an enumeration of what results are due to the above-mentioned authors.
+The whole work is divided into eight sections. The first part of Section 1 sum-
+marizes certain basic known facts and illustrates the techniques used here. The
+latter part of Section 1 introduces the H-polynomials. In Section 2 the hypergeo-
+metric functions are taken up. Classically, the Bessel functions are substantially
+the hypergeometric series oF, . By means of the Laplace transform we are able
+to give a recursive definition of generalized hypergeometric functions pFq having
+matrix argument. Besides oF,, 1Fj and 2F1 are of particular importance. These
+include as special cases the Laguerre and Jacobi polynomials. The third section
+develops the properties of the Hankel transform, and its relationship to Fourier
+transforms and H-polynomials is shown. Section 4 treats the Laguerre and Her-
+mite polynomials. In Section 5, hypergeometric functions of the second kind are
+introduced as formal Stieltjes transforms of functions of the first kind. We
+restrict ourselves to a discussion of the Bessel function Ba . Whereas our gener-
+alization of functions of the first kind is, we think, the appropriate one, the func-
+tions of the second kind, as generalized to matrix variables here, are, perhaps
+not. In Section 6, the Gaussian hypergeometric functions, Jacobi polynomials,
+and Gegenbauer polynomials are discussed, and, after a few contortions, the
+connection between H-polynomials and Gegenbauer polynomials is established.
+It might be well to point out here what sort of problems we are up against. All
+ourdefinitions are given in terms of integrals extending over the n = 2(m(m + 1))-
+dimensional space of m X m symmetric matrices. On the other hand it is easily
+shown that the various functions are symmetric, that is they are analytic func-
+tions of m variables, those variables being, say the m elementary symmetric
+functions of the matrix. However, no one has yet succeeded in giving an explicit
+form for any of these functions in terms of the elementary symmetric functions
+of the matrix except for low values of m. Hence for example, the "obvious" fact
+that 2F1(a, f3; ey; Z) is symmetric in a and d requires a fairly complicated proof.
+The next section was to have been a compilation of miscellaneous integral for-
+mulae. However, it has been impressed upon the author that such a list is even
+more boring to read than it is to write. The reader who has had the patience to
+go this far will easily discern what formulae generalize, and we have in the course
+of the text illustrated all our techniques for establishing such formulae. As an
+overall guide in these matters, integrals related to the classical Lipschitz-Hankel
+integrals do not seem to generalize whereas most of the others do. In Section 7
+we work out concrete forms for special functions of 2 X 2 matrices.
+   The main device used in this work is the Laplace transform in several variables,
+and the derivations are often of a routine nature. Most of the ideas come from
+the works of Kummer, [K], Heine [HI], and Sonine [S1], especially the latter.
+We have referenced the classical versions of our results to Watson's standard
+treatise [Wi], but our proofs will usually be rather closer to those given in the
+original papers than to Watson's rendition.
+   A large portion of the material contained therein may be found in the writer's
+
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+478 CARL S. HERZ
+Princeton University Dissertation (May 1953), written while he was a National
+Science Foundation Pre-Doctoral Fellow. Many details omitted here are given
+there.
+
+                                      1. Matrix spaces
+   We have to do primarily with the space of m X m symmetric matrices. This
+is a Euclidean space of n = 1 m(m + 1) dimensions. The letters m, n, and p =
+(m + 1) will be used consistently throughout this work. When the space of real
+m X m symmetric matrices is parameterized by A = (Xij); i, j = 1, *- m,
+we shall refer to the space as em . When it is parameterized by Z = (fltzij), tij
+being 1 if i = j, 2 otherwise, the symbol e* is used. For A E e, Z Ee* we have
+the inner product (A, Z) = trace AZ = X11Z11 + X12z12 + .+ ?XmmZmm . This
+sets up a natural duality between 25,m and 25* .
+   In 25,m there is a natural cone consisting of the positive definite matrices. We
+express the notion "A is positive definite" by the symbol A > 0. A > M means
+A - M > 0; "c> " provides a partial ordering of 25m . The set of positive definite
+matrices is topologically an open set whose closure consists precisely of the posi-
+tive semi-definite matrices. The cone of positive definite matrices is self-dual in
+the sense that for X e 5* , (A, X) > 0 for all A > 0 in 25m is equivalent to X > 0.
+   The measure on em is written dA = dXjjdX12 ... damm; on 251 it is dZ =
+dzlldzl2 ... dzmm.
+   There is a natural group of automorphisms of the space of m X m symmetric
+matrices described as follows: let T be any non-singular m X m matrix and T'
+its transpose; we map the symmetric matrices, Q, onto themselves by Q
+TQT' = QT. The two important facts about this automorphism are that Q > 0
+implies QT > 0 and the measure is changed according to dQT = (det T)2pdQ.
+  One further preliminary to be mentioned is the so-called "unitary trick". We
+regret having to labor the point, but it is so consistently overlooked in the liter-
+ature it might as well be made explicit. Let f(Z) be a complex analytic function
+of complex m X m symmetric matrices Z-meaning that in some region f(Z)
+is a complex analytic function of the n complex variables (Z)ij . If f(Z) = f(OZO')
+for all 0 e Om, the group of m X m orthogonal matrices we shall say "f is a
+symmetric function". The statement is: if f(Z) is a symmetric function it is then
+a complex analytic function of the m elementary symmetric functions of Z, al =
+trace Z. a2, * * *,m = det Z. It follows that we may extend f to all complex
+m X m matrices, symmetric or not, and even more generally, to all matrices
+whatever of rank m. The particular application we have most often to make is
+the following. Suppose W > 0 so that W has a unique positive definite square
+root W1. Then for any f(Z) it makes sense to write f(WIZW*) whenever WIZW1
+is in the domain of f. On the other hand if f is symmetric, f(WiZW*) = f(WZ) =
+f(ZW) and it is no longer necessary to assume W > 0; we may take any complex
+value of W so long as the function continues to be defined.
+   Finally some convention of notation. E denotes the unit matrix of whatever
+rank is appropriate to the context etr (Q) stands for etra, 'Q and D is the (hyper-
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                     BESSEL FUNCTIONS OF MATRIX ARGUMENT 479
+
+bolic) differential operator given by DA = det (tqij &/aXij) for A e . DZm = det
+(a/azij) for Z e (5i . Thus DA etr (AZ) = (det Z) etr (AZ), DZ etr (AZ) =
+(det A) etr (AZ).
+   A radiated cone like the set of positive definite matrices can be used to generate
+a tube. The tubes which concern us are the generalized right half-planes
+Re Z > X0 consisting of all complex symmetric matrices Z = X + iY with X,
+Y e 5 and X > Xo for some fixed Xo . If the integral fA>o etr (- AZ)f(A)dA-
+meaning the integral with respect to the measure dA on (5m extended over the
+set of all positive definite matrices-is absolutely convergent in some right half-
+plane Re Z > X0, it represents a complex analytic function, g(Z), there. g(Z) is
+the Laplace transform of f(A). If fe * I g(X + iY) I dY < co for some X > Xo
+the same is true for all X > Xo and we have the Cauchy inversion formula
+
+
+                     1 f etr (AZ)g(Z) dZ = |f(A) A >0
+                  (2ir)n ReZ=X 0, otherwise.
+Here the integration is taken over Z = X + iY with X fixed > Xo and Y ranging
+over (25* . The result is independent of the choice of X > Xo. Moreover, if we
+are given g(Z) analytic in Re Z > Xo with fe* I g(X + iY) dY < oo for all
+X> X0 and limo-+. f I g(X + iY) I dY = 0, then the Cauchy integral given
+above defines a function f(A) in A > 0 which has g(Z) for its Laplace transform.
+All that is used in these results is the general Fourier transform theory for
+Euclidean spaces and the weakest form of Cauchy's theorem in one variable.
+For details see [B2] and [B3].
+  A particular Laplace transform which is quite well known is
+
+
+(1.1) fA>O etr (-AZ) (det A)'-P dA = rm(3) (det Z)X
+                     A>
+
+
+the integral being absolutely convergent for Re Z > 0, Re a > p - 1. For the
+moment we shall not give rP(m) explicitly but merely not that it is analytic in
+the half-plane of absolute convergence of (1.1). To test the absolute convergence
+note that a real symmetric matrix A can be diagonalized by orthogonal matrices
+and that for almost all A we may write
+
+
+
+                                  A=01212.
+with 0 E Om uniquely specified. The volume element is dA oo 1/m! i i-
+Ij I d1jd12 * * dlmdO where dO is the volume element on the orthogonal group
+Om . Om being compact, only the integration over the roots 1i will affect the ab-
+solute convergence. It is now obvious that (1.1) is absolutely convergent for
+Re Z > 0 and Re (6 - p) > -1. Thus the integral is an analytic function of Z
+
+
+
+          This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                           All use subject to https://about.jstor.org/terms
+480 CARL S. HERZ
+in the right half-plane; however for real Z > 0 we have a positive definite square
+root Z1 so that on changing variables from A to Z-1AZ-1 we get
+
+
+
+         A>0 A>0
+               etr (-AZ) (det A)"- dA = I etr (-A) (det A)-P -(det Z)6.
+
+Now let J'mQ) stand for the integral fA>O etr (-A) (det A)'-'dA when Re a >
+p - 1; then rPm() is the generalization to matrix variables of the Eulerian in-
+tegral of the second kind. We have now proved (1.1) for real Z; it follows for
+complex Z by analytic continuation. Since Re Z > 0, det Z # 0 and (det Z)5
+is well defined by continuation.
+  Since etr (- AZ) (det A)6-P is absolutely integrable for Re Z > 0 when
+Re (6 - p) > -1, it is square integrable when Re (6 - p) > - 2, i.e. when
+Re c > m/2. Therefore, det (X + iY)76 is square integrable in Y for fixed X > 0
+provided Re 5 > m/2, and hence absolutely integrable for Re c > m. This allows
+to invert (1. 1) by
+
+
+
+(12) 1(2ri) f Z=XO>O etr (AZ) (det Z)-'-p dZ = 1 (detA), A >0
+                                                                  0 otherwise
+
+where flm(6) = Fm(6 + p) and Re 5 > p - 1 is needed for absolute convergence.
+(1.2) is the generalization of the Laplace integral for the gamma function.
+   An important property of the Laplace transform is the convolution theorem.
+If gi and g2 are the respective Laplace transforms of fi and f2 then g1g2 is the
+Laplace transform of f, where f,3(A) = foAf1(A - R)f2(R) dR, the limits on the
+integral meaning that one integrates over all R e Sm with 0 < R < A. This nota-
+tion is convenient, but one must remember that fJA + fJ N f if n > 1. As an
+illustration of the convolution method, consider the Eulerian integral of the
+first kind,
+                                       E
+
+
+                      Bm(a, f) = f (det R)a-T det (E - R)'-P dR
+
+which is absolutely convergent for Re a, Re f > p - 1. Applying the trans-
+formation R -> A4RAM we get
+
+              Bm(a, g) det (A)a+-P = f (det R)a-P det (A - R)- P dR.
+
+Taking Laplace transforms of both sides the result is
+
+        Bm((a, f)J'm(a + ^3) (det Z)`-- = ?_(a) (det Z)-af- r,,() (det Z)-
+
+ so that Bm((a, f) = (I'm(a)rm(f))/r m(ai + f3).
+   Another thing we can do to Laplace integrals is commute the integration and
+
+
+
+
+              This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                               All use subject to https://about.jstor.org/terms
+                       BESSEL FUNCTIONS OF MATRIX ARGUMENT 481
+
+D-differentiation. For example, taking (1.2) with Re a > p we have that for
+  AO
+
+
+D (det A) }x {DA etr (AZ) I (det Z)X6-P dZ
+     HmQ5) If (2 iri)' JneZ=X0>O
+
+
+              = (2r)n J. etr (AZ) (det Z)- 6')-p dZ H( )(det A)
+Having established the basic formula we forget about the Laplace integral and
+observe two things: (a) the formula holds for any A region in which (det A)6 is
+holomorphic, e.g. Re A > 0, and (b) llm(a) is an entire function of a and the
+formula holds for all c. The latter conclusion follows from the fact that D (det
+A)6 } is quite obviously of the form of a polynomial in the entries of A with co-
+efficients which are polynomials in a times (det A)6'-. Since D* 1 = 0 we even
+know that H(a) has poles at the negative integers.
+  Although we shall be concerned primarily with the space em5, we shall also
+deal with the space Skim of k X m matrices. T eE km is parameterized by T =
+(0), a = 1, * , k denoting the row and i = 1, , m the column, with volume
+element d T = ldt. T -* TZ with Z a real non-singular m X m matrix
+is an automorphism of PClkm changing the measure by dT -+ det Z I kdT. A
+very important Fourier transform which we can calculate is for Re Z > 0;
+S. TE km
+
+(1.3) etr {-7rSZlSI}(detZ)k/2 = f etr {-27riS'T} etr {-7rTZT'} dT
+                                                 91?k,m
+
+
+or in an equivalent form
+
+   etr {-SZ 'S'} (det Z)-kI2 = -mk/2 etr -iS'T} exp -TZT'} dT.
+                                                   9Jlk,m
+
+
+To prove this formula it is sufficient to take Z > 0 and apply analytic continu-
+ation; but then we may replace T by TZ-1 and S by SZ1 so that we have only
+to prove
+
+etr (-irS'S) = f etr (-2riS'T) etr (-irT'T) dT
+                      ffk,in
+
+
+
+                  a=ki=m exp (-2_risttI) exp { -r(t)2} dtI - H exp {-7r(sa)2}.
+             -H~a=l,i~iIep(' ep ZId x
+  We shall now consider 91km with k > m. For T E MCkm we have T'T = R > 0,
+and thus we may write almost all T uniquely in the form T = VR4 where R is
+a positive definite m X m symmetric matrix and V is a k X m matrix with
+V'V = E, i.e. V is an element of the Stieffel manifold VkmX the collection of all
+m-tuples of orthonormal k-vectors. We recall that Vkm _ Ok/Ok-r where Qj is
+the full orthogonal group. The splitting of the volume element is given by the
+important
+
+
+
+
+            This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                             All use subject to https://about.jstor.org/terms
+482 CARL S. HERZ
+  LEMMA 1.4. Corresponding to the decomposition of almost all T 9km into
+T = VR', R > 0, V E Vkm we have for the volumeelementsdT = 1/2' (detR)*(k-ml1)
+dRdV.
+  The proof of this lemma is rather lengthy and disagreeable although not es-
+pecially difficult. It will be omitted here.
+   Vkm being compact, it is desirable to calculate the constant Ckm = fVkm,. dV
+for the volume element in the preceding lemma. This follows simply by calculat-
+ing lk,,m. etr (- T'T) dT in two ways. From (1.3) we have the value r (mk) but
+by the lemma
+
+
+  ffk,in R> O
+f etr (-T'T) dt = 2-m etr (-R)(det R)i(km) dR
+
+                                                                 L dV- 2 mm(rjk)Ck ,.
+                                                                   Vktm
+
+
+
+Consequently Ckm = 2?n,(m-k)/Pr(l k)
+  Save for the explicit statement of (1.4), none of the foregoing results is new.
+However, the arguments used are representative of those needed later so that
+in the future, whenever there is occasion to use similar reasoning, only an in-
+dication of what is to be done will be given and the explicit details will be sup-
+pressed.
+  Some historical remarks are in order. rm(jk) was first calculated for all m
+and k > m by Wishart, [W2]. His procedure amounted to a direct calculation
+of Ckm from which Fm(ik) can be gotten by the formula above. Five years
+later, Ingham, [I], computed (1.2) in all generality. He showed that the integral
+is convergent in a certain sense for Re a > 0, and absolutely convergent for
+Re(6 + p) > n, the latter result being much too strong as Re (6 + p) > m is
+the correct one. Apparently independently, Siegel, [S2], duplicated Ingham's
+procedure to obtain (1.1). Still another method of evaluating (1.1) directly is
+contained in Garding's paper, [G]. The results are
+               Fm(6) = ri(m(m-l))()(- 1 ... r( - 2 (m -1))
+   At this point we have to push a little further. Let us define an H-polynomial
+of degree v to be a polynomial P(T) in the entries of the k X m matrix T with
+the properties:
+
+   (a) P(T) is harmonic, i.e. Z:. a.2P/(at1)2 = 0, and
+   (b) P(T) is determinantally homogeneous of degree v, i.e. P(TZ) =
+(det Z)VP(T) for all m X m matrices Z. The property of H-polynomials which
+concerns us is the following generalization of (1.3).
+   THEOREM 1.3'. Let Z be a complex m X m symmetric matrix with Re Z > 0
+and P(T) an H-polynomial of degree v. Then
+
+ J etr (-27riS'T) etr (-7rT'ZT)P(T) dT
+    k*m = (det Z)-Yv-k/2 etr (-7rS'Z-1S)P(-iS).
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                     BESSEL FUNCTIONS OF MATRIX ARGUMENT 483
+
+   PROOF. It is clearly sufficient to prove the formula for Z = E; but in this
+case the theorem has nothing to do with T being a kc X m matrix, we might
+just as well consider T to be an 1 = mk-vector. P(T) is then an ordinary
+harmonic polynomial homogeneous of degree mv. Thus it is sufficient to prove
+
+
+        f etr (-27riS'T) etr (-7rT'T)P(T) dt = etr (-7rS'S)P(-iS)
+
+with S and T vectors in Euclidean i-space, 9T1, and P(T) harmonic and homo-
+geneous. The theorem in this case is already well known, but Bochner, [B61,
+gave a proof using results from the theory of Bessel functions of scalar argu-
+ment and as will be seen later, these results follow from (1.3'). To avoid any
+appeal to the ordinary theory of Bessel functions, we shall give a simple algebraic
+proof which grew out of a conversation with Dr. A. T. James. We write Q(-iS) =
+etr (7rS'S)hfm, etr (-27riS'T) exp (-rT'T)P(T) dT; our object is to show
+Q = P. Q is obviously a polynomial of the same degree ,i as P. Changing S to
+iS we have quite simply Q(S) = fon exp (-rT'T)P(T + S) dT. This shows
+that Q is again a harmonic polynomial, and Q = P + Q,-2 + Q_4 + * * * +
+Q,-2[1i,] the subscripts denoting the degrees of the homogeneous polynomials
+into which Q is decomposed. ([x] denotes the greatest integer in x). Denote by
+Zx the set of all harmonic polynomials homogeneous of degree X. The mapping
+P-* Q defined above carries with it linear transformations Z, - Z ,-2 y
+          _4* *,~ by _2[t&] given by P -*) QM-2, P Q- , * * *, P Q_ 2[2
+Now let 0 be an element of the full orthogonal group Oz. Since the measure
+dT is invariant under orthogonal transformations
+
+
+                QO(S) = Q(OS) = etr (-T'T)P(T + OS) dT
+
+                                         = SL (-7}T'T)P(OT + OS) dT
+
+
+                                    = LI etr (-7rT'T)P0(T + S) dT,
+
+i.e. the maps ZS, -* ,2j defined above commute with the representation of the
+full orthogonal group induced on the Zx by QX (T) = Qx(OT). These representa-
+tions are however absolutely irreducible, and D\ is equivalent to D, if and only
+if X = li. Hence by Schur's lemma, Q_2j = 0 for all 1 < j < [',] so that Q = P.
+   The question remains, do there exist H-polynomials of a given degree v? It
+is clear that if k' > kI every H-polynomial of degree v in k X m matrices gives
+rise to H-polynomials of degree v in k' X m matrices. Now for k = m we have
+exactly two H-polynomials: Po(T) _ 1 and P1(T) = det T. For k = 2m we
+
+get something new. A 2m X m matrix T may be written as T = (T) where
+ T1 and T2 are m X m matrices. For every non-negative integer v, the real and
+
+
+
+
+            This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                             All use subject to https://about.jstor.org/terms
+484 CARL S. HERZ
+imaginary parts of det (T1 + iT2)1 are H-polynomials of degree v. In summary
+we have
+   THEOREM 1.5. For k ? m there exist non-trivial H-polynomials of degrees 0 and
+1. For k > 2m there exist non-trivial H-polynomials of every degree.
+   The H-polynomials, being determinantally homogeneous, have the property
+that not only are they harmonic, but they are annihilated by each of the operators
+Aft= k a2l/ataat7, individually. One might ask for a "fundamental" solu-
+tion of the system of n-equations Aijf(T) = 0. The answer is provided in the
+following lemma whose straightforward proof is omitted.
+   LEMMA 1.6. The function det (T7T)-1(k-m-1) is annihilated by each of the ij.
+(If k = m + 1 one is to take log det (T'T).)
+   This last result will not have a place in the line of development we choose to
+follow.
+
+                              2. Hypergeometric functions
+
+   In 1-dimension, the Bessel function has the series expansion As(X) =
+(1/11(a)) oF1(6 + 1; -X), where pFq is Pochhammer's notation for the series
+
+pFq(ai, * ,ap; 1 I, *, q a; X)
+
+                                 = Z_=o((ai)i, * , (ap) jX j)/((fl) j, * * , (aq) jXj!)
+where
+               (a)i = a (a + 1), , (a + j-1) = (F(a + j))/F(a).
+These series converge under suitable restrictions on the ranges of the a's, d's,
+and X, but they may be continuable to analytic functions in a larger domain.
+The functions thus obtained are called hypergeometric functions, although
+sometimes this name is restricted to 2F1 alone.
+  The Laplace transform allows us to build up the whole array of hypergeometric
+functions inductively starting from oFo(Z) = e', provided we note p _ q + 1 is
+necessary to define a convergent series. Formal term-by-term integration of
+series gives
+
+    1Z
+IF (a) JA e A~pFq(a, , ... ap; f1 ... , ; _)\aP+1-1 dX
+
+                                  = Z aP+1 p+iFq(al, * , ap , a(p+; z1, * , fq; _ 1)
+
+Similarly the Laplace inversion allows us to form pFq+l from pFq, this result
+also being a formal consequence of
+
+pjFq+i(ai, ,ap ,*y; * fli,; . * ,yY,;X) = pFq(ai , *,ap;1, * , 3 . ;X).
+   This method of building up the hypergeometric functions inductively allows
+us to generalize them to spaces of symmetric matrices since we have a convenient
+
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                        BESSEL FUNCTIONS OF MATRIX ARGUMENT 485
+
+Laplace transform at our disposal. We start off from oFo(A) = etr (A). The
+inductive definitions are
+
+          p+lF,(aj X* atp ya; #1 I .. I *,qi Z-1) (det Z) -7
+(2.1) 1
+          (2.1 A J'm~y) etr (-AZ)pFq(i(a, * p ; f, * * -A)(det A)7 P dA
+            IPM(I) t~oo
+
+and
+
+          PFq+i(1a, (a ; 13k, * *, dq, 'y; -A) (det A) Y P
+
+(2.2) = -Pm('y)         (21) etr (AZ) pFq(al, qap; -Z')
+          (27ri)' n eZ=X' ,> ?
+
+                                                                                   (det Z)-Y dZ.
+
+In the first integral it is assumed that Re Z > 0 and in the second A > 0. The
+convergence of the integrals requires at least Re y > p - 1 and possibly some
+assumptions about Z in (2.1) and A and Xo in (2.2). However for our purposes
+it is sufficient that (2.1) be absolutely convergent in some half plane Re Z >
+Xo and Re y > p - 1 and that (2.2) converge absolutely for all A > 0 under
+suitable assumptions about Xo and Re y > yo .
+   From the definitions it is obvious that the hypergeometric functions are
+symmetric functions. By a change of variables one has
+
+          P+lFq (al , amp My; 0 , s Z)
+
+          (2.1' 1 I~m) L etr (-A) pFq,(ai, * , asp fBE, 0 * 3q ; AZ) (det A)" P dA
+
+          pFq+l (atl , amp; #,***, iyA
+
+(2.2') = r"'7) J etr (Z) pFq(ai, , ap ; 1), * *, i3q; AZ1)
+               (27ri)7 nRZ=X > ?
+
+                                                                                   (det Z)-f dZ.
+
+(2.1') may only converge for Z < 0; however if (2.2) converges for all A > 0,
+(2.2') will converge in some region of the complex A-plane. Consequently the
+definitions show that the hypergeometric functions, besides being defined for all
+negative definite matrices are actually complex analytic in some region of the
+space of complex symmetric matrices.
+      We now proceed to examine some of the particular functions. jFo is rather
+trivial; (2.1') gives
+
+                jFo (a; Z) = ) f etr (-A) etr (AZ)(det A)aP dA
+                            (at) ( >o
+                            = det (E -Z)--
+
+
+
+             This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                              All use subject to https://about.jstor.org/terms
+486 CARL S. HERZ
+the integral being absolutely convergent for Re Z < E and Re al > p - 1.
+However iFo(a; Z) is easily seen to be analytic for all a and Re Z < E.
+  The next function oFi(fl; Z) brings us to the main concern of the present
+paper. It is desirable to set A5(Z) = 1/(llm(6)) oF1(6 + p; -Z). (2.2) reads
+
+       As(A)(det A)' = 1 f etr (AZ) etr (-Z-1)(det Z)-'-p dZ
+                               (27ri>) nRZ=X o> ?
+
+which holds for A > 0 as an absolutely convergent integral for Re 6 > p- 1
+(2.2') gives
+
+           Aa(M) (2 ri)n fReZ=xo>0 etr (Z) etr (-MZ-')(det Z)-5-P dZ
+
+which again converges absolutely for Re 6 > p- 1. However taking Xo = E
+we see that etr (-M1Z-1) is bounded in Z for each M and uniformly so in every
+compact M-domain. Hence Aa(M) is simultaneously entire in M and analytic
+in 6 for Re 6 > p - 1. In addition, for Re 6 > p - 1 and M > 0, A6(M) is
+bounded and vanishes at infinity.
+  Assuming Re S sufficiently large we may apply the D operator inside the
+integral sign to obtain the differential recurrence formulae:
+
+(2.3) D{(det A)'Aa(A)} = (det A)'-'A a,(A)
+(2.4) D{Aa(M)} = (-1)'Aa+1(M).
+These relations are found in [B1] equations (52) and (53). Equation (54), loc.
+cit., has a misprint of m + 1 - 26 for 1(m + 1) -6.
+   Equation (2.3) allows us to continue Aa(A) analytically in 6. The operator
+(det A)'-D { (det A) } when expanded will contain combinations of polynomials
+in 6, functions of A, and differential operators. Since the operator applied to
+Ab(A) for Re 6 > p yields the entire function Aa-1(A) and since all derivatives
+of A5(A) are entire it follows that the functions of A in the expansion of the
+operator are actually polynomials. Hence if Aa(A) is defined for a given 6,
+As-1(A) = (det A)-'6D{(det A)'As(A)j is also entire in A. Hence As(A) is an
+entire function of 6 and A simultaneously.
+  For Re 6 > p - 1, the absolutely convergent integral representation of
+As(M) shows that As(M) = O(etr I M I ) with the same estimate holding for
+all derivatives. Hence the same estimate will hold for
+
+                          Aa-1(M) = (det M)1DID{(det M)'A6(M)}
+which is simply a linear combination of polynomials in M times derivatives of
+A6(M). Therefore As(M) = O(etr I M I ) for all 6 and we have
+
+(2.5) 1 etr (-AZ)Aa(AM)(det A)6 dA = etr (MZ'1)(det Z)-X6-
+                 A>0
+
+with absolute convergence for all M, Re Z > 0, and Re 6 > -1. This formula
+expresses the basic property of the Bessel functions. The previous definition
+
+
+
+               This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                                All use subject to https://about.jstor.org/terms
+                       BESSEL FUNCTIONS OF MATRIX ARGUMENT 487
+
+loses its usefulness once it is established that the right-hand side of (2.5) is a
+Laplace transform.
+  Using the convolution theorem for Laplace transforms (2.5) gives immediately
+
+       Ay+3+p[(M1 + M2)A(det A) '+'+p
+(2.6)A                     (2.6)= |A(M1R)(det R)7A6[M2(A -R)] det (A -R) dR
+
+holding for Re y > -1, Re 6 > -1; A > 0; arbitrary complex M1, 112 . An
+important special case of this transcendental addition theorem is gotten by
+putting M1 = M, M2 = 0, A E and observing that A5(0) = 1/Hm(6). Then
+replacing 6 by 8 - p we have
+
+(2.6') AY6(M) = f A (MR)(det R)ft det (E - Rf)`P dR;
+                             Re'y > -1, Re 6 > p-1.
+In case m = 1 these formulae are due to Sonine, cf. Watson 12.13(1) and 12.11(1).
+  Another formula of interest may be obtained by putting M1 = E, M2 = 0,
+and 8 = 8 - p. Then
+(2.3') A.6+a(A) (det A) = r 1 f A, (R)(det R)Y det (A - R)-P dR
+
+which may be viewed as a Riemann-Liouville integral extending (2.3). The
+general situation is
+
+                     (f)(A) ( I f(R) det (A - R)YP dR,
+
+IP being the fractional integral of order 8. Garding in [G] has shown that 1il *. 162
+I11+52 and DI' = ID = I'-' under suitable conditions on the function f.
+   We have two ways of obtaining the next hypergeometric function 1F, . Using
+(2.2') we have
+
+      IF (a; 3; M) (13) fRez etr (Z) det (E - MZ-l)-a(det Z)- dZ
+
+where the integral is absolutely convergent for arbitrary complex M and a
+provided we take Xe > 0, X0 > Re M and Re 1 > m. One may easily see that
+IFl(a; #; M) is simultaneously entire in M, entire in a, and holomorphic in
+Re , > p - 1, and one has the Laplace transform
+
+(2.7) r 13) | etr (-AZ)1Fl(a; 13; MA)(det A)#-p dA = det (E -MZ-)-
+                                                                                         (det Z)-
+with absolute convergence for Re Z > 0, Re Z > Re 1II, and Re 1 > p - 1. In
+particular, the Laplace transform of
+
+                             etr (-A)1Fl(a; 1; A) (re A)
+
+
+
+          This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                           All use subject to https://about.jstor.org/terms
+488 CARL S. HERZ
+is det [E - (E + Z)-1]-V det (E + Z)- = det (E + Z-l)-(-a)(det Z)-, but
+this is just the right-hand side of (2.7) with a replaced by : - a. Hence, by the
+uniqueness of Laplace transforms we have Kummer's formula
+
+(2.8) etr (-A)iFl(a; 3; A) = 1F1(3 - a; 3; -A).
+This holds for all complex A by analytic continuation.
+  The most important property of 1F1 is the representation
+
+
+(2.9) 1F1(a; /; Z) = r-(a)r.( ) t etr (RZ)(det R)a-P det (E - R) -P dR
+
+holding for all Z, Re a > p - 1, Re A > p - 1, and Re (3 - a) > p - 1. We
+shall establish this formula in a moment, but first an observation is in order.
+It is easy to see from (2.7) that the Laplace transform of
+
+            (1/IHm(26)) etr (-iA)iFi(b + 1p; 28 + p; 2iA)(det A)26
+is det (E + Z2)-1-p'2. Now if Z is a scalar multiple of the identity, the Laplace
+transform of (Hm(8)/Hm(28))A A2)(det A)26 may be shown to reduce to det (E
++ -2)-6-PI2. Thus, in case m = 1, we may conclude that for Re a > -2, A6(X42)
+ - (etX/II(6))1F1(6 + 2; 28 + 1; 2iA). The asymptotic behavior of 1F, may easily
+be determined from (2.9), and a posteriori we have the asymptotic behavior of
+the Bessel functions. The appropriate generalization of the above relation
+between YFi and Aa is as yet unknown; it does not follow from the Poisson
+integral which will be generalized later.
+   To demonstrate (2.9) we observe that the Laplace transform of
+
+                           (i/r,.(o))1F1(a; 0; -A)(det A)"-
+is det (E + Z-')-a(det Z)- = det (E + Z)-a(det Z)"-a. Under our assump-
+tions this last is simply the product of the Laplace transforms of (1/L.m(a))
+etr (-A)(det A)a-P and (1/rm( - a))(det A) -a-p. Hence, by the convolution
+theorem
+
+
+   1 1F1(a; /3;-A)(det A)O-P
+
+
+                  ='rn~a)L'rnG - a) Joetr (-M) det M'-P(det (A - M)-a-P dM,
+
+holding for A > 0. Changing variables by writing M = A1RA1 the integral
+becomes (det A)O-P fE etr (-RA)(det R)a-P det (E - R)O-a-P dR so that (2.9)
+holds for real, negative definite Z. The formula follows for all complex symmetric
+Z by analytic continuation, both sides of the equation being entire functions
+of Z. The type of argument used here occurs over and over again in the present
+work and will not be repeated in detail.
+   It will be convenient to replace the confluent hypergeometric function 1F1 by
+the Laguerre function defined by L(')(Z) = (Hlm(y + v)/IIm(T))Fi(- v; y + p; Z)
+
+
+
+          This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                           All use subject to https://about.jstor.org/terms
+                      BESSEL FUNCTIONS OF MATRIX ARGUMENT 489
+
+where we require not only Re y > -1 but also Re (Qy + v) > -1. We shall
+give a detailed account of a much larger class of Laguerre functions later; how-
+ever, a special property of the present functions is of considerable interest.
+According to Kummer's formula (2.8), L'-t(Z) - (Ilm(y + v)/H1m(y)) etr(Z)i
+  F(i& + v + p; y + p; -Z). Assuming Z > 0 and -Re v > p - 1 (which
+implies the temporary restriction Re y > p) we may use the convolution formula
+given above in the demonstration of (2.9) to obtain
+
+L'7)(Z) = etr (Z)(det Z)Y Pm(l) 4 etr (-R)(det R)Ytv det (Z - R)f P dR.
+
+By Garding's theory, [GI, we have a fractional derivative of order v so that as
+long as Re (ey + v) > -1 and Re Z > O we may write
+(2.10) L(Y-"(Z) - etr (Z) (det Z)'Dv { etr (-Z) (det Z)Y'+v}.
+When v is a non-negative integer this generalizes the classical Rodrigues' formula
+for the Laguerre polynomials.
+  We have yet to consider the formula (2.1) for 1F1 . Had we used this for the
+definition we should have obtained Hankel's generalization of (2.5), cf. Watson
+13.3(2), namely
+
+
+        ( etr (-RZ)At(AR)(det R)Yt+v dR
+(2.11) R>0
+                                                =etr (-AZ ')L(_)(AZ'1)(det Z)-T-"-p.
+This is simply the determination of 1Fj from oF, given in (2.1) with
+etr(- AZ ')LY( ) (AZ-') written in place of
+
+                  (H-im(-y + v)/llm(7y))iFi(y + v + p; y + p; -AZ-')
+and A,(AR) instead of (1/H[my())oF(-y + p; -AR). However, we have not
+proven the consistency of (2.1) with (2.2); this will follow from a general theorem
+given later which will show that (2.11) implies (2.7). We note in passing that
+since iFi(0; ,3; Z) -1 from the definition, Kummer's relation gives iF(-y;'y; Z) =
+
+
+
+
+(2.12)
+etr Z = oFo(Z) and this could be used to verify the consistency directly.
+  The Gaussian hypergeometric function 2F1 is defined by (2.1'). Using the
+representation (2.9) for 1F1 and interchanging the order of integration one has
+
+
+         2F1(a, d; -y; Z) =
+
+
+            (2.12) Frrm((y)_ ) tdet (E - RZ)-(det R)a-Pdet (E -R)t--P dR.
+            IFr(a)Pm(,y - a)4de
+The integral is absolutely convergent for Re a > p - 1, Re (e-a) > p-1,
+and all f3 when Re Z < E. The extension of the function to other values of the
+arguments and even the fact that we have symmetry in a and f3 require rather
+involved analysis. However, the great importance of the special functions which
+
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+490 CARL S. HERZ
+can be written in the form 2F1 prompts us to devote an entire section to this
+function later on.
+   oFo and YFo are elementary functions. oFj, YF1, and 2F1 can be expressed as
+integrals of elementary functions; but beyond these we should have to resort to
+iterated integrals of elementary functions. None of the remaining hypergeo-
+metric functions of the first kind will be discussed.
+  A final remark which has nothing to do with what is to follow is that the
+confluence of hypergeometric functions is simply a special case of the Post-
+Widder inversion formula. One may easily establish directly the confluences
+
+(2.13) lim0-_-, 2F1 (a, 3; -y; 1 Z) = Y( y; -Z)
+
+(2.13') lima, 1Fo (a; isv! Z) = oF1(3; - Z).
+                                3. The Hankel Transform
+  Throughout this section y stands for a real number greater than -1. We
+define L2 to be the Hilbert space of functions f(A), defined for positive definite
+m X m matrices A, for which lf = R>O if(R) 12 (det R)7 dR is finite. A
+linear transformation of such a Hilbert space onto itself which is unitary and
+self-adjoint, and hence self-inversive, may be called a "Watson transform".
+Our principal result is
+  THEOREM 3.1.
+
+                          g(A) f A7(AR) (det R) `f(R) dR
+                                     R> O
+
+
+is a Watson transform on L 2 where " i"is to mean equality whenever the integral
+is absolutely convergent and a suitable limit in the L. mean otherwise.
+  We shall write g = U7f and call U. "the Hankel transform".
+  Our starting point for (3.1) is the formula (2.5). Writing ez(R) = etr (-RZ)
+we see that (2.5) says U7ez = (det Z)-7"-ez-i . We clearly have a real, linear,
+self-inversive transformation defined on the linear submanifold of LI spanned
+by the ez with Re Z > 0. We note with Bochner, [Bi], that U, is unitary on
+this submanifold for (ez2 , ez1),y = fR>o etr (-RZ1) etr (-RZ2) (det R)Y dR =
+H1m&() det (Z1 + Z2) P. On the other hand
+(Uzez,, Uzez2) = (det Z1)-t-p (det Z2)- P(e , ez2)
+       = (det ZiZ2) &-PIIm(y) det (Zj1 + l1F)-tP = Hm&() det (Z1 + Z-t-P.
+Now the submanifold of L spanned by the ez with Re Z > 0 is dense by the
+uniqueness of Laplace transforms, i.e. (ez , f) = 0 for all Z with Re Z > 0 means
+the Laplace transform of f is zero which implies f is a null function. Hence we
+may extend Uy to a unitary transformation on all of L 2, and it will be a Watson
+transform there. This still leaves us at a distance from the main theorem; for
+the next step we generalize Tricomi's theorem [T].
+
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                        BESSEL FUNCTIONS OF MATRIX ARGUMENT 491
+
+  THEOREM 3.2. Let f e L and set 1(Z) = fR>o etr (-RZ)f(R) (det R)' dR,
+Re Z > 0. Suppose '(Z) = h>o etr (- AZ)g(A) (det A)' dA exists as an absolutely
+convergent integral for Re Z > 0; then if g = Uf we have *I(Z) = (det Z) -7_`(Z-')
+and conversely, if ' is related to c1 in the manner specified then g E L2 and g = Uzf.
+  PROOF. Put gi = Uzf, I1(Z) = f A>o etr (-AZ)g1(A) (det A)' dA which exists
+as an absolutely convergent integral for Re Z > 0 since gi E L2 .
+
+           NY'1(Z) = (ez, gi) = (ez, Uyf) = (U#ez ,f) = (det Z)-'-'(ezi , f)
+                   = (det Z)`-P-1q(Z').
+One way, assuming g = gi we are through; the other way 1 = ti so that by
+the uniqueness of Laplace transforms g = g1 almost everywhere.
+  (It might be noted for the sake of generality that in all the foregoing the
+"half-plane" Re Z > 0 can be replaced by any set of analytic determination
+interior to it.)
+   (3.1) is proved by starting with the special case of functions vanishing outside
+a compact set. We shall even specialize our compact sets to 0 < R < {E for
+convenience. The statement is now that if f(R) is a bounded measurable func-
+tion which is zero unless R < {E for some { > 0 and if g is defined by the ab-
+solutely convergent integral gq(A) = IR>o A.(AR) (det R)8f(R) dR, then g =
+U.f. This follows readily from (3.2). We know that A (AR) I for fixed R cannot
+increase as A -X o more rapidly than some polynomial in A. Hence the double
+integral
+                  r tz
+              f dA f dR I A7(AR)(det R) 7 det A) ' etr (-AZ) f(R) I
+               ^>0
+converges for all Z with Re Z > 0. We may now apply Fubini's theorem to get
+
+           'if(Z) = f etr (-AZ)g(A)(det A)' dA
+                       >o
+
+                   - A dR f(R) (det R) ' f etr (- AZ) A7 (AR) (det A) Y dA
+
+
+                   - fR>O (det Z)-T-P f etr (-RZ-')f(R)(det R)7 dR
+
+                   - (det Z)-p-1(Z'-). Q. E. D.
+Now suppose that f E L2 and that gq(A) = IR>O A.,(AR) (det R)7f (R) dR is
+absolutely convergent. Let ft(R) be the truncation function equal to f(R) for
+R ? {E and zero otherwise. Setting
+
+                            gt(A) - Ay(AR) (det R)7Y f(R) dR
+
+we have g9 = U ft by what we have just shown. Now gt -- g pointwise, but also,
+since f = 13.m. eO.ft and U7 is unitary, gt -* Uf in the mean of L 2 . Both limits
+existing, they must coincide. Hence g = Uf and the proof of (3.1) is completed.
+
+
+
+
+             This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                              All use subject to https://about.jstor.org/terms
+492 CA RL S. HERZ
+  An important corollary to (3.1) follows from formula (2.6'). If Re a > p- _
+det (E - R)6- is in LI . Hence under this hypothesis (2.6') says that A,+a is
+the -y-Hankel transform of a function in L2 . We may conclude A -e+5 L2 or
+in other words
+       COROLLARY 3.3. The function Aa(A) (det A)o is square integrable over A > 0
+if and only if Re 2(a - p + 2) > Re f -2. In later sections the reader will
+encounter statements that certain integrals are absolutely convergent under
+sucth-and-such conditions. Ile will find that tacit use of (3.3) is behind many of
+these assertions and that similar deductions from (3.1) are employed implicitly.
+       We are now in a position to establish the connection between Hankel trans-
+forms and the Fourier transforms of "radial functions", generalizing Theorem
+56, p. 186 of [B4] (see also [C]). However, we go much further and generalize
+formula 5 of [B6].
+   THEOREM 3.4. Let F(T), defined over 9Mk, k > m, be a "radial function", i.e.
+F(T) = f(7rT'T) where f is defined for positive semi-definite m X m matrices; let
+P(T) be an H-polynomial of degree v. Then if F(T)P(T) is square integrable over
+        m X f e L2 with y = v + 1 (k - m - 1), and we have for the Plancherel transform
+
+                          etr (-2 7riS' T) F( T) P(T) d t -G (S) P(-iS)
+                      9Jlk,m
+
+
+
+
+where G is likewise radial, G(S) = g(rS'S), and g is the -y-Hankel transform of f,
+i.e.
+
+
+                                g(A) = L 0A(^)(SR) (det R)Y f(R) dlR.
+                                          R> 0
+
+
+
+       PROOF. Using the decomposition T = VR1 and Lemma 1.4 we see that
+
+kIm I F(T) 121 P(T) 2 d = f(rR (det R) P(V) 2 dV
+
+                               1r V r(2k) (i1m f 1km P(V) 2 dV) 1 i f(R) 12(det R) r dR.
+
+Consequently F(P) is square integrable over 9YNk,m if and only if f e L2 . Since the
+functions ez with Re Z > 0 are dense in L2 it follows that F(T)P(T) belongs
+to the closed linear manifold generated by the functions etr (- 7rTZT')P(T)
+with Re Z > 0. Now by (1.3')
+
+J etr (-2iriS'T) etr (-rTZT')P(T) dT
+  a k,m
+
+
+                                                    = (det Z)-,-kI2 etr (-7rSZ-1S')P(-iS).
+Therefore, since the Plancherel transform is unitary, the transform of F(T)P(T)
+must lie in the closed subspace generated by the functions
+
+                                        etr (-7rSZ-'S')P(-iS)
+
+
+
+               This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                                All use subject to https://about.jstor.org/terms
+                       BESSEL FUNCTIONS OF MATRIX ARGUMENT 493
+
+with Z ranging over the generalized right half-plane, i.e. the transform of
+F(T)P(T) must be of the form G(S)P(-iS) where G is "radial". Set G(S) =
+g(rS'S). The Plancherel theorem gives
+
+L etr (-7rTZT')F(T) I P(T) 12 dT
+  k,in
+
+
+                                   (det Z)-v-k/2 (etr (-7r(SZ-'))G(S) I P(S) 2 dS
+                                                         ;k,in
+
+which is the same thing as
+
+J etr (- RZ) f(R) (det R) ` dR = (det Z) `P
+ R> O
+
+
+
+                                                                 f| etr (-AZ-')g(A)(det A)" dA.
+                                                                  ^>
+The theorem now follows from (3.2).
+  It is often convenient to write the basic formula of (3.4) in the form
+                                                                  *mv j(mk)
+
+               L etr (iS'T)f(T'T)P(T) dT 2mP g(S'S)P(S).
+   Lemma (1.4) has some consequences which are of considerable interest. Let
+Ek,m denote the k X m matrix with l's on the leading diagonal and zeroes else-
+where. Assume P is an H-polynomial of degree v with P(Ekm) = 1. On putting
+S = Ek,m in the last formula we get fk,m etr (2iT)f(T'T)P(T) dt imv~rmkI2g(E).
+Now let f(R) = etr (-RZ), Re Z > 0, and use the decomposition T = VRI:
+                                                   I m(mZ)
+
+
+         A )dR etr (-RZ)(det R)I - 1 1 f etr (2iVR6)P(V) dV
+                                     R >jo jm(C k) Ck,m km
+                                                                   = mT(/; (det Z)^_/ etr (_-Z
+By the uniqueness of Laplace transforms this gives
+
+
+            A y (R) (det R) "'= r -)m kJ etr (2iVR1)P(V) dV
+
+where y as usual is v + 2(k- m - 1). Our result may be extended to all m X m
+matrices in the form
+
+(3.5) A(") (1S'S) (det 2 v _ ( f etr (iVS)P,(V) d V
+                                          Hm(t2) Ck,m Vk,m
+
+where 5 = 2(k - m 1).
+   In case k = m there are two candidates for P(T):Po(T) 1 and P1(T) =
+det T. It is natural to define the generalized cosine and generalized sine of an
+m X m matrix S as the average of complex exponentials over the full orthogonal
+group thus:
+
+ cosm S Cmn,m
+        =-| etr (iOS)mdO, sin,,,,
+                        jnn   Cm,mS = -fetr
+                                        JO eOS)r(det O) dO.
+
+            This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                             All use subject to https://about.jstor.org/terms
+494 CARL S. HERZ
+One then sees immediately that
+
+        A(-") (IS'S)IIm&4
+                     = 1 COSmS,  A +(S'S) 2 .det
+                           1) 4 ll[m(-d1)     smSS
+  For k _ 2m, (3.5) says a good deal. It will be put in its proper perspective
+shortly. First we shall extend the famous Poisson formula, (P), to the Bessel
+functions of matrix argument in a rather general form: for Re 5 > p - 1 we
+have
+
+
+         1 | etr (+iS'T) det (E - TT')'-PP(T) dT
+       Pm(S) Tf<1g
+(3.6) Te km
+                             *mv j (mlc)
+                             MY7r i(k
+                                 2mv ~A') (4S'S)P(S), 7 = v + 4(k - m - 1).
+
+In the case k = m, P(T) 1 this takes the usual form given by Poisson, Bessel,
+and Lommel, cf. Watson 2.3(3) and 3.3,
+
+         Aa('S'S) = 1 1 f etr (+iS'T) det (E - T'T)-Im' dT,
+   (3.6') 4 7r(m2)rm(5 + 1) ~<
+                                                                               Re a > p-
+To prove (3.6) we first observe that TT' < E, the k X k unit matrix, is equivalent
+to T'T < E, the m X m unit matrix, and that det (E - TT') = det (E - T'T).
+Furthermore it will suffice to prove the formula for Re 5 > p - 2 and extend
+by analytic continuation. However, we are now under the hypotheses of theorem
+(3.4); on interpreting (2.6') as a Hankel transform the result follows. Let us
+observe that had we used (2.6) we should have obtained for S1, m X m, and
+S2, k X m, any k,
+         A5{4(S'S, + S'S2)}
+(3.6") 2
+         (3.6")JTmT<E etr (iS' T)Aajm{ 4S2(E - T'T)S2} det (E - T'T)8-m dT.
+
+The last result should be compared with
+
+                              1 if
+(3.5') AaUS'S} = Ur(S) Cktm etr (iS'V) dV, 5 =1(k - m - 1)
+
+which holds for any k X m matrix S as may be seen by rechecking the derivation
+of (3.5). Now any V E Vkm with k > 2m may be written in the form
+V = (U(E T TT)') where T e 91mm, T'T < E and U e Vkm'm. This de-
+composition is unique as long as T'T < E, i.e. almost anywhere. We are led to
+express the volume element dV in terms of T and U, the result being summed
+up in the following
+
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                             BESSEL FUNCTIONS OF MATRIX ARGUMENT 495
+
+  LEMMA 3.7. Corresponding to the decomposition of V e Vk, , k > 2m, given by
+
+V= (u(E- TIT)') with T E 9lm,m, T'T _ E, (E - T'T)1 the non-negative
+square root, and U e Vk-m, we have dV = det (E - TIT)"'m dT dU where 5 =
+(k- m-1).
+  PROOF. The volume element is uniquely determined by its Fourier transform:
+
+
+(3.5') says f etr (iS'V) dV = rm (2) Ckm Ab {SS} .
+
+We have only to show that dV = det (E - T'T)'-m dT dU has the same Fou-
+
+rier transform. To do this write S = (S') with Si e 9)1m, S2 e ...k-mm . Then
+
+
+I etr (iS'V) dV
+ Vk,m
+
+
+
+
+   - L ~jj~etr (iS' T) det (E - T'T)-Im dT f exp (iS' U(E -T'T))' dU.
+        T' T< E
+
+Again applying (3.5'), the U-integral is
+
+                         rm( (k - m))Ckm,mA b- 2MJ S2(E- T'T)S1}.
+
+Now using (3.6") we get
+
+          J etr (iS'V) dV = r (m)r 2(k - m)Ck-m,m A6 {I (Si Si + S S2)}.
+            Vk,m
+
+
+
+Referring to the evaluation of Ckm after Lemma 1.4 we conclude dV = dV.
+  Now to return to (3.5). For k > 2m, an H-polynomial P, with P,(Ek.m) 1
+exists for every non-negative integer v. We may rewrite (3.5) as
+As+,('S'S) det (OS)
+
+
+                       71r(m2)Pr(a + 2) T< etr (iS'T) det (E - T'T)5-"m dT
+                                           Te9Mlm,m
+
+
+
+
+                                                                               Ok1m Lkm P,(V) dU
+                                                                            Ck-im,m Vk -m,m
+
+
+where V is written in terms of T and U. Now 1/Ck-mm f Vk-mm P,(V) dU is a
+function of T alone and is evidently independent of the choice of H-polynomial
+of degree v with P,(Ekm) = 1. We shall denote the resulting function of T by
+C"' (T). It will turn out later, theorem (6.9), that the functions C(6' are orthogonal
+polynomials, in fact just the generalizations of the ultraspherical polynomials.
+They will be given by an entirely different definition in section 6 and then shown
+to have the property recorded as a lemma below.
+
+
+
+
+                  This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                                   All use subject to https://about.jstor.org/terms
+496 CARL S. HERZ
+  LEMMA 3.8. Let P,(T) be an H-polynomial of degree v defined for k X m matrices
+T with k > 2m, with the property that P,(Ekm) = 1. Then writing V in terms of T
+and U as prescribed in Lemma 3.7, set C(^)(T) = 1/Ck-m,m f Vk-m,m ,P(V) dU.
+C") (T) is uniquely determined by the property, for S eE Ulk,m
+Aa+,('S'S) (det 'S)v
+
+
+                   1I(m2)Fm(8 + L) IT< E etr (iS'T)C ) (T) det (E - T/T)im dT
+                                        TE9f m,m
+
+
+
+where 8 =(k - m -1).
+  To illustrate (3.5) and (3.8) we take the most trivial example k = 2, m = 1.
+Here we shall have 8 = 0, and we can write Jr(S) for AQ S2)(IS)". V2.1 may be
+
+parameterized by V = (sin 50) with 0 < so < 27r. We may take P,(V) = i'e.
+                             Cos ~o
+
+Having done this, (3.5) becomes
+
+
+                             Jr(S) = 2 f ei(sin-v<) d~p
+
+which is just Bessel's formula for the Bessel coefficients. In (3.8) we are to set
+C(?)(t) - '{(t + i(1 - t2)*)v + (t-i(1 - t2)1)v} so that C(0) is evidently a
+multiple of the Tchebycheff polynomial T,(t).
+  A further connection between the Bessel functions of half-integral order and
+harmonic functions comes from applying the operators Aij to (3.5'). Let S be a
+k X m matrix; then if V e Vkm, i.e. V'V = E, we see that -Aij etr (iS'V) =
+3ij etr (iS'V) where Aij = EaZ=12/a as , as in Section 1, and 8ij is the Kro-
+necker delta. Hence we have
+
+(3.9) -AijA(m)n(IS'S) = 8,A(m)n(IS'S);
+S a k X< m matrix and 6 = (k - m - 1). A formula which is actually equivalent
+to (3.9) is obtained by considering the generalized cosine. By the same reasoning
+as above we get
+
+(3.9') Aij cos kS = ij cos kS.
+James, [J], has in essence shown that the only function F(S) defined for k X m
+matrices S enjoying the properties
+
+   (a) F(S) = F(OS) for 0 0Ok
+   (b) AiiF - -F. i = larm
+   (c) F(0) = 1
+
+is F(S) = COSk S. He studies the functions from this standpoint and obtains
+many results about Bessel functions of half-integral order, the connection being
+given just below.
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                       BESSEL FUNCTIONS OF MATRIX ARGUMENT 497
+
+   We observe that if S e 9)1km both A5k)U4SS') and A(m)(4S'S) are defined.
+It is natural to seek the relation between them. It is A(k)(ISS') = (fm(8 +
+  (k - m))/HIk(6))A(+*k-m)UnS'S). We may broaden this statement by making
+use of the fact that As is a symmetric function thus
+  THEOREM 3.10. Let A be a complex k X k symmetric matrix of rank n. Denote
+by al,*... am the non-vanishing elementary symmetric functions of A. Then
+A(k)(A) depends only on al, o .m and may be written as A(k)( **, am).
+This is the same function as
+
+                  (Hm(8 + 1(k - m))/Hk(8)).A+1 (k-m)(o0, I X m)
+
+With this meaning we write for k X k matrices of rank m, and all complex 6,
+
+                Aa (A) = (Hm(6 + 2 (k - m))/Hkk(6))-A +(k_ m)(A).
+
+  PROOF. The proof of (3.10) may be effected by the Poisson-Sonine method for
+proving the Poisson formula (3.6'). Since both sides of the equation Ask (.ISS) =
+(flm(8 + 1(k - m))/HIk(6))A(m)(k - m)(IS'S) are entire functions of 6 it will
+suffice to prove the formula for Re 6 > I(k + m - 1) and extend by analytic
+continuation. The proof starts from (1.3) with k and m interchanged. For k X k
+complex symmetric Z with Re Z > 0
+
+    etr (- S'Z- IS) (det Z)-,12 = 7r-*(mk) | etr (- iS'T) etr (- T'ZT) dT.
+                                                     mk,m
+
+
+
+
+Now multiply both sides by (2ri)A-k(k+?) etr (Z) (det Z)-f-A(k-m+l) and integrate
+dZ for Z = Xo + iY, Xc > 0 fixed, Y ranging over Sk. By (2.2') the left-hand
+side is A(k) ( SS'). On the right-hand side we interchange the order of integra-
+tion to get
+
+dT etr (-iS'T)
+                                                 0 etr { (E - TT')Z} (det Z)-b-j(k-m+l) dZ.
+                                       RZ=X0 >
+
+By (1.2) the inner integral is (1/l/k(8 - tm)) det (E - TT/)'-im when TT' < E
+and zero otherwise. Thus
+
+     A(k) ( SS 1 ) L etr (-iS'T) det (E - TT' )86-m dT.
+                                            Teflkm
+
+
+Comparison with (3.6) shows that
+
+                        A (k) SS) rM(a + 2) A (k-m) (I SS).
+                          3 (4 ) lk(8 - 2m) 4
+One may observe that Jm(8 + 2)/Hk(b - 2m) = ll(8 + 1(k - m))/llk(6) must
+hold identically as a consequence of putting S = 0. The result now follows.
+
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+498 CARL S. HERZ
+  A special case of (3.10) is that if S is a k X m matrix with k > m, COSk S =
+llm(8i)A(m)(S'SS) where 6 = (k - m - 1). This demonstrates the equivalence
+of the study of the generalized cosines with that of the Bessel functions of order
+Vv- 1) with v a non-negative integer.
+  We conclude this section on Hankel transforms with a generalization of Carl
+Neumann's integral theorem, cf. Watson 14.3. Heine, [Hi], pp. 442-444, had
+given an extension of the theorem which amounts to our formal result in case
+m = 1. The theorem now to be presented has stronger hypotheses than are neces-
+sary for the truth of the result.
+   THEOREM 3.11. Let F(S) be a continuous square integrable function defined on
+9)lk,m . Suppose in addition F has an absolutely integrable Fourier transform. Then
+
+2 1(mk) l dR (det R)7 ft Ay{j-(S - T)R(S - T)'}F(T) dT = F(S),
+
+                                                                         Y= (k- m-1).
+Here the inner integral converges for almost all R > 0 to an absolutely integrable
+function of R when multiplied by (det R)'.
+  PROOF. S is to be kept fixed throughout. First suppose F is absolutely inte-
+grable. The inner integral is then absolutely convergent and we may apply
+(1.4) to get
+
+L Ayl{!(S - T)R(S - T)'}F(T) dT
+  ffk,m
+
+
+
+
+                          Cm Q>o dQA,( RQ)(det Q) f F(S - VQ') dV.
+
+Setting s(S, Q) = 1/CkmSVkmF(S - VQ1) dV, peLI so that (3.1) applies.
+Let 4, (S, R) = Ckm/2mfQ>OAy(RQ)(p(S, Q)(det Q)Y dQ; it follows that
+n9RkmAyj1(S - T)R(S - T)'}F(T) dT = O(S, R). The transformation F
+   i,6 from L2I 29k,m to L' is unitary however, and we may drop the assumption
+that F is absolutely integrable. It remains to show that (1/2k~ri(mk)) I R>O1t(S, R)
+(det R) dR converges absolutely to F(S). By the Hankel inversion formula
+(p(S, A) ' 1/2mk-Ck,mfR>oAy(!AR)40(S, R)(det R)TdR. Now our assumption
+that F had an absolutely integrable Fourier transform tells us j/ e L' . Hence
+
+      F(S) = lim (p(S, A) = lim j | A ,( AR) t'(S, R) (det R) f dR
+               tA--o+ A--+o+ 2km2 Ckim R>0O
+
+                                   2=-Ci(m L>0 A (SR) (det R)7 dR. Q.E.D.
+
+                                 4. Laguerre Polynomials
+   Any Watson transform has a complete set of eigenfunctions corresponding
+to the eigenvalues - 1. We now seek to find the eigenfunctions for the Hankel
+transform U, . (Throughout this chapter y denotes a real number > -1 except
+where the contrary is explicitly stated.) In a certain sense the space L2 is too
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                         BESSEL FUNCTIONS OF MATRIX ARGUMENT 499
+
+large. Being primarily interested in symmetric functions, we shall consider at
+first the closed subspace L' consisting of the symmetric functions in L' . This
+subspace is invariant under the Hankel transform. (In all that follows the word
+"symmetric" may be deleted and everything will remain true.)
+  Suppose f e L 2 and f is an eigenfunction of U7, i.e. Uzf = If. Then if we
+write cL'(Z) fR>o etr (- RZ)f(R) (det R)' dR we will have, according to Theorem
+3.2, 4(Z) :1: (det Z)-"-p4(Z-'). Conversely, if f e L2 and 4 satisfies the func-
+tional equations, then f is an eigenfunction. Also f is symmetric if and only if
+4 is symmetric. Thus the problem of finding eigenfunctions in L 2 is reduced to an
+algebraic problem of determining the symmetric functions 4(Z) satisfying the
+functional equation and an analytic problem of characterizing those V's which
+arise from f's in L.2 The direct analytic problem is extremely recondite, but we
+can avoid it by an ad hoc construction of a complete set of eigenfunctions. We
+are guided by the case m= 1 in which the answer is, as is well known,
+the Laguerre polynomials. This result is implicit in the work of Sonine who first
+defined the general Laguerre polynomials, [Si], p. 41, and is explicitly stated in
+the language of integral equations by Myller-Lebedeff [M]. We are led to give
+a vast generalization essentially based on Sonine's ideas for the classical situation.
+  Let r(Z) be any homogeneous symmetric polynomial of degree d. We are
+going to construct a function in L 2 with the associated
+
+                         c(Z) = det (E + Z)-7T(Z - E/Z + E).
+We shall then have (det Z)-Tq(Z-1) = (-l)d"(Z) so that the given function
+will be an eigenfunction of U, with eigenvalue (_ 1)d. Moreover a complete
+set of eigenfunctions will be obtained in this fashion. We start in a roundabout
+way.
+  LEMMA 4.1. To each homogeneous symmetric polynomial a there corresponds a
+homogeneous symmetric polynomial 'a = T(") of the same degree such that
+
+
+                        etr (-RZ)a(R)(det R)7dR = a(Z')(det Z)f".
+                R>0
+
+
+
+Conversely, for each homogeneous symmetric polynomial r there is a homogeneous
+symmetric polynomial r - 7 of the same degree such that
+
+
+                         etr (- RZ) (R) (det R)7 dR = r(Z7') (det Z)Yt"1.
+                  R>0
+
+
+
+   PROOF. For the first part, define
+
+
+                 b(Z1) = (det Z)Y+ f etr (-RZ)u(R)(det R)' dR.
+                                              R>0
+
+
+
+Then for Z = X-, X > 0, on changing the variable of integration from R to RX
+we obtain
+
+
+                           a(X) = f etr (-R)a(RX) (det R)' dR.
+                                      R>0
+
+
+
+
+            This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                             All use subject to https://about.jstor.org/terms
+500 CARL S. HERZ
+This shows that 'a has the properties stated. Moreover we have
+
+
+       A (Z-) =(det Z)) - -'+ (det Z)-T-p where a* (a* is the
+
+differential operator conjugate to a(A), i.e. o*(&/&Z) etr (AZ) = (A) etr (AZ).
+To establish the second part we first assume or > p - 1 and have for A > 0
+
+           r(A) (det A) =- . etr (AZ)r(Z1) (det Z)<7 dZ
+                              (27ri)Y JReZ=X: >O
+
+or
+
+
+
+                 -7(A) - Ietr (Z),r(AZ-') (det Z) -'Y P dZ.
+                         (27ri) n RZ=XO>O
+
+This shows that r = 2() has the required properties. Now for y > p
+
+                 Do {2(7)'(A)(det A)P - Z(7 "1A)(det A)-'
+and this allows us to extend to all y > -1.
+(2.11 ) states
+
+          etr (-A)L1H,(A) = A A(AR)(det R) etr (-R) (det R)" dR
+                                     R>
+
+where -y and v are allowed to be any complex numbers for which Re y, Re y +
+v > -1. Here we are going to take or real and restrict v to be a non-negative in-
+teger. We can then generalize (2.11) by defining for each homogeneous symmetric
+polynomial a a function L`)(L`7) corresponds to a(A) = (det A)") such that
+
+(4.2) etr (-A)L(r) (A) = f A (AR) (det R)X etr (-R)oa(R) dR.
+                                       R>
+
+     (4.2) is a Hankel transform so that applying Theorem (3.2) we have
+
+I etr (-AZ) etr (-A)L(W)(A)(det A)' dA
+                                     = (det Z) a-Pa{(E + Z-)-1'} det (E + Z-')-- P
+or
+
+
+(4.3) etr (-AZ)L(W)(A)(det A)7 dA = a(E - Z-')(det Z) YP.
+
+The obvious modification of this argument necessary to prove (2.11) is left
+to the reader-the point being that the L(") occurring in (2.11) has the Laplace
+transform Hm(-y + v) det (E - Z-')-'(det Z)-' and is hence equal to
+                         (H1m&(y + v)/HIm&())iFi(-v; -y + p; A).
+
+In this place a is a polynomial, a fact which has yet to be exploited. Since a is
+a symmetric polynomial of the same degree, d, as a, a(E - W) may be written
+
+
+
+            This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                             All use subject to https://about.jstor.org/terms
+                      BESSEL FUNCTIONS OF MATRIX ARGUMENT 501
+
+as a sum of homogeneous symmetric polynomials r(W) of degree < d. Applying
+the second part of (4.1) we see that L(") is the sum of the r's and thus is a sym-
+metric polynomial of degree d. In addition it is easy to see that conversely every
+symmetric polynomial is a linear combination of L(')'s where we may even restrict
+the a's to be products of powers of elementary symmetric functions.
+  The L(W's are the generalizations of the Laguerre polynomials. The eigen-
+functions of the Hankel transform are given by the associated Laguerre func-
+tions V('W(A) = etr (-A)L(_')(2A). It is a straightforward deduction from (4.3)
+that
+
+
+(4.4) I etr (-AZ)A(") (A) (det A)7 dA = det (E + Z)X7 Pa (Z )
+
+Since L(") is a symmetric polynomial, ?(?) e L2 and is thus an eigenfunction of
+the Hankel transform U. with eigenvalue (_ 1)d. We can go further and show
+that V(") and V(") are orthogonal if degree a1 5 degree a2. To do this, consider
+the family of operators U.(t) defined for 0 < t < 1 by
+
+       [Uy(t)f] (A) = f etr { -t(A + R) }Ay{ (1 - t2)AR } (det R)7f(R) dR.
+                         R>
+
+The U.(t) are bounded Hermitian operators on L 2 (Hilbert-Schmidt kernel if
+t > 0), and we have the analogue of Theorem 3.2 that if g- U(t)f and4( and T
+have the same meaning as in Theorem 3.2 then the transformation U.(t) is char-
+acterized by the equation
+
+(4.5) Sir(Z) = det (tE + Z)-7-P (tE+ tz)
+Looking at (4.4) we see that V") is an eigenfunction of U-(t) with eigenvalue
+(-1)d(l - t)d(l + t)-(d+my+n) where d = degree a. Now for di 1 d2 we can
+certainly pick a t, 0 < t < 1, such that V(f) and V(f) have different eigenvalues
+for U-(t). Since U-(t) is Hermitian, they must be orthogonal.
+  Finally we can show that the ?(?) are complete on as a ranges over the
+products of powers of the elementary symmetric functions for suppose f e L. and
+f A>OVOT) (A)f(A) (det A)7 dA = 0 for all such a. Since every symmetric polynomial
+r is a linear combination of L,'s with the a's chosen as above we should have
+fA>o etr (-A) r(A)f(A) (det A)7 dA = 0 for all symmetric polynomials ir. Now con-
+sider 4(Z) = f A>O etr (-AZ)f(A) (det A)" dA. If r*(O/OZ) is the differential operator
+conjugate to r(A), we have r*(Q/OZ)4(E) = 0 for all r. Since 4 is symmetric,
+this means that all the derivatives of 4D(Z) vanish at Z = E, but on the other
+hand 4D(Z) is complex analytic in the "halfplane" Re Z > 0 which contains E
+as an interior point. Therefore 41 = 0 and f is a null function. The set of a's chosen
+provides a minimally complete set of ?(?)'s, for suppose for a given a of degree d,
+?(8) belongs to the ?2 closure of the others. We know ?(?) is orthogonal to all
+??l7 with d' 5 d; the collection of products of powers of elementary symmetric
+functions having a given total degree d is finite. Therefore V?) must be a finite
+
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+502 CARL S. HERZ
+linear combination (7') = Ecif(T). This says L( - =EnciL), and hence, by
+inverting (4.2), a- Eciai, which is absurd.
+  Our results are summed up in
+  THEOREM 4.6. Given a homogeneous symmetric polynomial a of degree d, L(t)
+defined by (4.2) is a symmetric polynomial of degree d, and 2(, (A) =
+etr (-A)L ' )(2A) is an eigenfunction in L2 of the Hankel transform U. with eigen-
+value (-1)'. In addition, 2(7) and ??` are orthogonal if degree al , degree U2,
+and the set V))} where a ranges over the products of powers of elementary sym-
+metric functions forms a basis for L~,.
+  Next we turn to the consideration of how to generalize the various summation
+formulae for the Laguerre polynomials due to Sonine [Si] in the classical case.
+First we note that for 0 < t < 1, Uy(t) has a Hilbert-Schmidt kernel and hence
+
+etr {-t(A + M)}Ay((1 - t2)AM)
+
+                         (1 + tymy-n E 1_ld (V t) Y Jl27 1-2 V0 (A) V (M)
+
+where t runs through any basis for all the homogeneous polynomials such that
+the corresponding set of 2(')'s is orthogonal. This requires in effect that for each
+degree d we select (n + d - 1)!/d !(n - 1)! homogeneous polynomials t such
+that the corresponding set of 2e7)'s is orthogonal. With a slight change of form,
+writing N(t) = Ny(t) = fR>o etr (-R) I L7) (R) 12(det R)t dR we get
+
+
+        12(1 + t)}ml+n etr{12 (A + M)} Ay{ 4 AM}
+
+                                           t= (-1) (1 +t) ( L() (A)L)(M).
+Multiplying both sides of this formula by exp (-MZ)(det M)7 and integrating
+dM over M > 0, we obtain via (4.3) on substituting W = (t - 1/t + 1) (E -Z),
+
+(4.8) etrf-A E W Wfdet (E -W) = N ) 1
+This is the generating function for the Laguerre polynomials; when m > 1 it
+suffers as far as its usefulness is concerned from the following three difficulties:
+(a) the lack of an effective algorithm for constructing a set of t's for a given
+degree d, (b) the problem of calculating t = Tee) given i, and (c) the problem
+of calculating N7(t) given t. All is not completely hopeless, however, We shall
+proceed to derive some further formulae to shed a little light on the subject.
+If in (4.8) we change W to Z-' and multiply by (det Z)-f-7 on both sides, then
+from (2.5) and (4.1) it follows by uniqueness of Laplace transforms that
+
+
+(4.9) etr (R)A.(AR) = 1 1( L) (A)t(R).
+                           N(s)
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                     BESSEL FUNCTIONS OF MATRIX ARGUMENT 503
+
+Comparing (4.2) with (4.8) we can also arrive at
+
+(4.10) etr (RW) = e (R)(W)
+and this last is clearly equivalent to
+
+(4.11) A,(-AM) = (A)(M)                           NQs)
+
+One may also derive from (4.10),
+
+(4.12) det (E - Z) P 7rm(-y)
+                      1 1 (W)(z)
+                             N(~)
+With this formula everything is reduced to an algebraic problem although, in-
+deed, a non-trivial one. It allows us to determine a set of ('s together with the
+N(Q)'s. Then using (4.10) the i's are determined and thence the Bessel function
+A, via (4.11). Conversely, given the Bessel function we have { and N(t) and can
+readily obtain {. Various conjunctions of (4.10-4.12) with (4.7-4.9) would enable
+us to compute the Laguerre polynomials. The difficulties here are enormous
+even in the simplest non-trivial case, m = 2. Various questions present them-
+selves such as the following: we know we can pick a full set of symmetric i's
+first and then construct the non-symmetric ones, it would be of the greatest im-
+portance to characterize a priori an admissible set of symmetric i's for each
+degree. A negative result in this direction ensues by taking {(R) = (trace R)d,
+putting W = E in (4.10) we see that if degree i' = d and i' 5 t then {'(E) = 0.
+A fortiori i'(R) can not be positive on R > 0, much less be a product of powers
+of elementary symmetric functions. We conclude with some fairly trivial state-
+ments: (a) for all i, L')(0) - (1/(flm(7))t(E); (b) for {(A) 1, L('(Z) =
+L(8)(Z) = 1; (c) for degree =1 onealways has L')(A) = (e + p)t(E) - {(A)
+  Classically, the Hermite polynomials are special cases of the Laguerre poly-
+uomials. When dealing with higher dimensional matrix spaces this is no longer
+true in general. First let us define them before talking further. For T e 9)Pkm let
+71(T) be a homogeneous polynomial in the entries of T. We define the corre-
+sponding Hermite polynomial by
+
+(4.2') H (T) = * f etr (- U'U)q(T + iU) dU.
+From this it is obvious that Ht. is a polynomial of the same degree d as v and even
+that H,(T) = 7(T) + polynomials of lower degree. To see the analogy with
+(4.2), rewrite (4.2') as
+
+      etr (-T'T)H,(T) - (i) fd etr (-2iT'U) etr (-U'U)X,(U) dU. The
+definition of H, has nothing to do with 9JNk,m being considered as a matrix space
+but only uses the fact that we are dealing with an mk-dimensional Euclidean
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+504 CARL S. HERZ
+space. To make the matrix aspect significant we consider the representations of the
+k-dimensional orthogonal group OA, induced on the polynomials 77(T) by T -* OT.
+Although a rather general study of this problem is indicated, we shall single out
+71'S which transform like H-polynomials, i.e. rq(T) = a(T'T)P(T) where a is
+a homogeneous polynomial having m X m symmetric matrices for argument and
+P is an H-polynomial. If a has degree d and P degree v, then tq will have degree
+2d + mv and applying Theorem (3.4) we find
+(4.13) H, (T) = (-1)dL(Y)(T'T)P(T) where Py = v + '(k - m - 1).
+In particular, if k = m and 71(T) = (det T)V we get
+                           H2,(T) = (-l)mPL(-i)(T'T)
+                        H2+l( T)= (-1)mvL(+i)(T/T)(det T).
+  The case m = 1 k > 1 was considered by Hermite himself, cf. the exposition
+and development in Part III of [A3]. In this situation (4.13) is especially sig-
+nificant, for here every homogeneous polynomial is a linear combination of It's
+of the form n(T) = a(T'T)P(T). The simplest example which illustrates the
+general case is k = 2. We write T = (), x = p cos 0, y = p sin G. For each
+d we get one a, ao(r) = rd, and for each v two P's, p' cos vO and p' sin vO, thus
+7q(x, y) has the general form p2d+v cos vO or p2d+v sin vO. The resulting Hermite
+polynomials are H' (x y) = (-1)dLd) (p2) * p cos vO and H' (x, y) =
+(-)d L() (p2) _ pV sin vO. Thus it may be seen that the Laguerre polynomials of
+half-integral order bear the same relationship to the Hermite polynomials as the
+Bessel functions of half-integral order do to the trigonometric functions.
+  To get on, we ought to prove that the generalized Weber functions D,,(T)
+= etr { - 1T'T}H, (T) are eigenfunctions for the Fourier transform and to estab-
+lish the generating function for the Hermite polynomials. These facts have
+nothing to do with matrices so that we shall just state the results, none of which
+is new.
+
+
+          (4.14) w(1 + w)Im/ L}kA etr {-2(i +ji (S'S + T'T)}
+
+                 etr {l iw, S'T} D, (T) dT = (iw)d D,(S) where d = degree -.
+
+For w = ?1, the kernel of (4.14) is just the Fourier kernel, for i w i < 1 we have
+a Hilbert-Schmidt kernel so that duplicating the procedure which led to (4.7)
+one can obtain
+
+          (1 2)-mkl/2 etr{ U+ 2uS+T}
+(4.7')
+                                                                 - Zd ad d1 H,,(S)H,,(T)
+                                                                             N(-q)
+
+
+
+
+          This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                           All use subject to https://about.jstor.org/terms
+                       BESSEL FUNCTIONS OF MATRIX ARGUMENT 505
+
+where N(r7) l/7ri(mk) I9km etr (- T'T) I H(T) 12 dT. As we obtained (4.8) so
+one can derive
+
+
+(4.8') etr {-T'T + 2S'T} = Z, 1 H,(S)7(T).
+  As one might expect, since we really have nothing to do with matrices, Ht
+and N(rq) are rather easy to compute explicitly. To facilitate writing, let 1 = mk
+and treat T as an i-vector. Then if 71(T) is a monomial,
+
+                               R(T) = H -1 tai 2, dq = d
+
+we have H,(T) = Hl'lHdq(tq), N(7q) = 2-dT1(dq!), Hdq(t,) standing for the
+ordinary Hermite polynomial. Since distinct monomials give rise to orthogonal
+Hermite polynomials, the problem of computing H.,, N(rq) for any homogeneous
+-t is solved once the explicit expression of 7(T) in terms of the entries of T is given.
+   In conclusion we shall consider the reduction formula for the Laguerre poly-
+nomials L(7) when the argument has less than maximum rank. The result is
+   THEOREM 4.15. Let kL(') be the Laguerre polynomial defined for k X k sym-
+metric matrices. If A is a k X k symmetric matrix of rank m < k, then, as in Theorem
+(3.10) it makes sense to consider mL (A). The relationship between the two is given by
+
+
+              k~~v(A) lk HkY + V) H1m y + 1 (k - in)) -+ki)2
+                            IlkG() IIm(y + 1(k - m) + v)
+
+the result holding for all complex y and v with Re y, Re (y + v) > -1.
+  PROOF. We use induction on k - m. It will be sufficient to show that the
+theorem is true for m = k - 1. We now apply the Ingham-Siegel method for
+evaluating rm(S). Write
+
+
+                            A = (-), R = x(jlR,
+Then A ((AR) = (Hk-I(Y + 2)/Hk(y)) Ak+-1) (AIR,) by (3.10), and so from (42)
+or (2.11)
+
+
+etr (-A) kL()(A) 11k1(Y + 0 f e- etr (-RI)A-Y+f (A1R1)(det R)'Y+ dR.
+
+Now let p = det (RR711) and replace r by p + xR7lx'. We get
+
+
+                   llk(7) R>0
+ kL (Y)(A) = k-1(7 + 2) etr (Aj) L f(RD) etr (-Rj)A-+,(A1Rj)(detRX)+`dRj
+
+where f(RI) = f >o f. e-P1 I P dp dx = Fry + v + 1). rk-1) (det R1)* =
+Hk(Y + V)/1k-l(Y + V + 2) (det RI)' and the theorem follows.
+
+
+
+
+            This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                             All use subject to https://about.jstor.org/terms
+506 CARL S. HERZ
+                            5. Functions of the second kind
+  We shall adopt, for heuristic purposes, the generic definition of a function of
+the second kind, the Stieltjes transform:
+
+i(al, ... , al ; y; Z) (det Z) -
+
+                   =Im1(0) lAO det (Z + A)F- 'IF(a1, ., a ; y;-A) (det A)7- dA.
+
+This definition has disadvantages in particular cases because of the failure of
+the integral to converge absolutely for Re Z > 0. However, we may observe
+that the Stieltjes transform is basically an iterated Laplace transform. Using
+(2.2) we should then have
+
+        iGA(al, ... , az; 7; Z) (det Z) P
+
+                           ()rm(y) j etr (-AZ)zFo(a*, ... a,; -AJ')(det A)-7 dA
+
+where it is assumed that Re Z > 0. By a change of variables one has the formula
+corresponding- to (2.1')
+
+              I~lst, * , tl TZ)
+
+                       (5)= I'm (7) J etr (-A) zFO(a1l X , a,; -AJ'Z) (det A) 8 dA.
+
+We shall consider only the case 1 = 0. In analogy with the definition of As we
+define Ba(Z) = (1/Hm.(5))AGi(b + p; Z). Combining the formulae (5.1) and (5.1')
+we have
+
+         Ba(WZ)(det W)5 = f etr (-AW) etr (-A 'Z)(det A)-'- dA
+
+which is absolutely convergent for all a provided Re W, Re Z > 0. Indeed, chang-
+ing variables from A to A-1 we observe
+
+(5.2) B-a(Z) = Ba(Z)(det Z)5.
+Thus we may write
+
+                 Bs(Z) = f etr (-AZ) etr (-A-')(det A)'-" dA.
+
+This integral is absolutely convergent for Re Z = 0 if and only if - Re 5 > p -1.
+At any rate the abscissa of absolute convergence is always Re Z = 0. As a direct
+consequence, we see that for real 8, Ba has a singularity at zero since we are then
+dealing with the Laplace transform of a positive function.
+  By duplicating the reasoning which led to (2.3) and (2.4) we get
+
+(5.3) D*t (det W)5Ba(W) I = (- 1)'m(det W)'1Ba-1(W)
+(5.4) D*1Ba(Z)} = (-1)"Ba+1(Z).
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                       BESSEL FUNCTIONS OF MATRIX ARGUMENT 507
+
+These two relations may be combined to yield a hyperbolic differential equation
+for B5.
+     In the classical case, m = 1, the heuristic definition
+
+                              Bs(z)z? f f`(z + X)-'Aa(X)Xa dX,
+which is only convergent for -1 < Re 8 < 3/2, may be used to set up a rigorous
+definition. Suppose that for all 8 we actually had a Stieltjes transform; the inver-
+sion formula then says that for x > 0
+
+
+       Aa(x)x5 = 1 {Bs(-x - Oi)(-x - Oi) -B(-x + Oi)(-x + Oi)51
+
+or
+
+
+
+                 Aa(x) = B-. t e TBs(x - Oi)- e"'Bs(-x + Oi)}.
+
+However, since Ba(z) = B-a(z)z-5 we also have
+
+                   A-a(x)x5- = 1 {Bs(-x - 0) - Ba(-x + Oi)}.
+                                   27ri
+
+
+Solving these two equations for B5 one obtains
+
+                   Bs(-x ? Oi) = - . {As(x) -e Aa(x)x7};
+                                          sin 78
+
+so that except for the cut along the negative real axis
+
+                         Bs(z) - i 7r {Aa(-z) - A_(-z)z5}.
+
+Writing Ka(t) = !Bs (t2)( t)5, Is(t) = Aa(- t2)(1t)5 we get Ka(t) (7/2 sin 78).
+{Isa(t) - Ia(t)} which is Macdonald's definition, cf. Watson 3.7(6). It would
+be of great interest to generalize this formula, but analytic continuations over
+the space of complex symmetric matrices are quite difficult to carry out.
+   Some sense can still be made out of our heuristic Stieltjes transform defini-
+tion of Bs . It is easy to establish that
+
+
+ (5.5) f Ay(AR)B-a(ZR) (det R)7 dR = Jm( + 8)(det Z)5 det (Z + A)-7-- P
+            R>
+
+ as an absolutely convergent integral for Re Z > 0, Re Qy + 8) > -1 and also
+ as a Hankel transform for y > -1, Re 8 > -2(1 + y). Hence by the Hankel
+ inversion formula
+
+ (5.6) Bs(MZ) (det Z)-- llm(, +8) fdet (Z + A)-"-'-PA(AM) (det A)" dA.
+
+ This is to be interpreted as a limit in the mean of L2 . We should like to put
+ 8 = -y, which is permissible for -1 < Sy < 1, so that then B (MZ) (det Z)Y
+
+
+
+             This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                              All use subject to https://about.jstor.org/terms
+508 CARL S. HERZ
+Ilm(O) fA>o det(Z + A)-'A-(AM)(det A)" dA. Since we have convergence in
+the mean for all Z with Re Z > 0 we can assert that for each Z with Re Z > 0
+the integral converges for almost all M > 0. If one of these M's were M = E
+we would have a Stieltjes transform, but a proof is lacking.
+  Theorem (3.4) may be applied to (5.5) to give results analogous to (3.6) and
+(3.6'). First there is
+
+       H1m(5) Lj etr (iS'T) det (E + TT') 6-PP(T) dT
+(5.7) in-,m k
+                           (5.7) - ~mk) B(m)a(1S'S)P(S), y = v + (k -m- 1)
+
+where the integral is absolutely convergent for Re 8 > y + p -1 and a Plancherel
+transform for Re a > I(y - 1). For the special case k = f, P(T) = 1, we have
+Poisson's formula, cf. Watson 6.32,
+
+(5.7') B_(stS'S) = m 2) f2) etr (iS'T) det (E + T'T)-6-m/2 dT.
+
+Here Re 6 > p- 1 is needed for absolute convergence and Re a > - for a
+Plancherel transform.
+   One may, in a systematic fashion, derive a large number of integral formulae
+for Bs similar to those for As given in Section 2. We wish to insert here only a
+pair of transcendental multiplication formulae. They are admittedly somewhat
+out of place, but they illustrate methods not discussed previously. The multi-
+plication formula for the functions of the first kind is simply the Laplace inversion
+of the generalization of Weber's second exponential integral (cf. Watson
+13.31 (1)):
+
+       ( etr (-IRZ)Aa(AR)Aa(MR) (det R)6 dR
+(5.8) R>0
+                                = etr {-(A + M)Z-} As(-AZ-'MZ-1)(det Z)-6 P.
+This integral is absolutely convergent when Re ( > -1 for all values of A and Al
+provided Re Z > 0. The multiplication formula for Bs is
+
+       I etr (-IRZ) etr -(A + M) R-1 } Bs (AR'-MR-') (det R)>-'-P dR
+(5.9) R>0
+                                                                 - Bs(AZ)Bs(MZ) (det Z)s.
+Here it is supposed that A, M > 0 and Re Z > 0. (5.8) is equivalent to the or-
+thogonality of the associated Laguerre functions, compare (4.9) and (4.11).
+In fact it was used in the classical case by Sonine to demonstrate the
+orthogonality property. The formula is also of some interest due to the fact
+that the right-hand side is very close to the non-central Wishart frequency
+function. (5.8) is readily proved by observing that it is sufficient to consider
+
+
+
+          This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                           All use subject to https://about.jstor.org/terms
+                     BESSEL FUNCTIONS OF MATRIX ARGUMENT 509
+
+6 y, a real number greater than -1 and Z = E. We then have a Hankel trans-
+form of order y of the function etr (-R)A,(MR), and the result follows by ap-
+plication of Tricomi's theorem (3.2). (5.9) is due to MacDonald in case m = 1,
+cf. Watson 13.71 (1). We have no particular application for it, but the proof
+may be of interest. Consider the integrals
+
+              Ba(AZ) = (det A)f f etr (-RZ) etr (-AR-')(det R)5- dR
+                                          R>0
+
+
+
+
+    B5(MZ)(det Z)V = L etr (-RZ) etr (-MR-')(det R)-5-P dR.
+                               R>0
+
+
+
+These are both Laplace transforms in Z. The right-hand side of (5.9), being the
+product of the two, will be the Laplace transform of the convolution
+              R
+
+
+ (det A)-' etr { -A(R - Q)V`1 det (R - Q)5-P etr (-MQ-1) det Q5-P dQ.
+
+Now make the change of variables Q (R 1 + X)j1 noting that the measure
+changes by dQ -det (R-1 + X)-2P dX. (Q = (R-' + Xy)-1 is a shorthand nota-
+tion for Q = R'(E + R'XR')y1R'.) We shall obtain
+
+(det A)-5(det R) fP { -AR-'(E + X-l) I etr {-MR-'(E + X)
+                         R>0
+
+
+
+              (det X)+'-P dX = etr {-(A + M)IRW'1 Bs(AR-'MR-') (det R)-'-P.
+
+  Finally, duplicating the reasoning which led to (3.10), we obtain its analogue
+  THEOREM 5.10. As in Theorem (3.10), if A is a k X k matrix of rank m, the
+following formula is meaningful:
+
+  B Ik(A) = rk(a) BL()I( k-m)(A) with -Re a > -l(k - m- 1).
+                  rm(& - 1(k -2n)
+     6. The Gaussian hypergeometric function and generalized Gegenbauer
+                                         polynomials.
+
+   The first fact we shall establish is that 2F(da, 0B; y; Z) = 2F1(,3, a; -y; Z) when-
+ever both are defined. This is a consequence of an integral formula which is of
+interest in its own right
+
+        f Ba-fl(AZ) A 7_ p (A) (det A) P dA
+
+
+                                                (1 Fm(a) Prm() (det Z) -2Fi(a, 1; y; - Z')
+                                                     rm(,y)
+
+with absolute convergence for Re Z > 0, Re a, Re 3, > p - 1.
+  PROOF. We have seen that when Re Z > 0. Bb(AZ)(det A)' is absolutely inte-
+grable for Rey > -1 and Re (y - 6) > -1. Hence if Re 3 - p > -1 and
+Re a > p - 1, Bo-,(AZ) (det A) P is absolutely integrable. On the other hand
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+510 CARL S. HERZ
+A,_(A) is entire and can approach X for A > 0 only as a polynomial while
+Bga(AZ) approaches zero more rapidly than any polynomial. This establishes
+the existence of the left-hand side for Re Z > 0, Re a, Re 3 > p - 1. We shall
+now impose the additional condition Re y > p - 1. Using the integral repre-
+sentation (2.12) we have 2F1(a, j; y; Z) defined for all j, Re y > p - 1, and
+Re (y - a) > p - 1 when Re Z < E but replacing Z by -Z(E - Z)-1 in the
+integral one readily has Euler's formula
+(6.2) 2F1(a, 13; y; Z) = det (E - Z) 2Fa(,y-, 13; y; - Z(E -Z)-1).
+This shows that 2F1(a, 13; y; -Z-1) is defined for Re Z > 0 for all 1 whenever
+Re a, Re y > p - 1. Hence the right-hand side is defined, and both sides of
+(6.1) represent analytic functions of (a, 13, 'y, Z) in the simply-connected region
+Re a, Re fi, Re y > p - 1, Re Z > 0. It is thus sufficient to prove the formula
+for any set of analytic determination there. Let a be real; Bae E L a_p
+for Re (j-p) > 2(a - p - 1), i.e. Re 1 > 2 (ca + p - 1). Similarly Ao eLap
+for Re (y -c) > p- 2. We assume these conditions hold. Then the left-hand
+side of (6.1) in the inner produce of Ba_-(AZ) and Aky,(A) in L.-P. However,
+by (5.6), Ba-#(AZ) is the a - p Hankel transform of
+
+                           rm(13)(det Z)-' det (E + RZ-1)-'
+
+and by (2.6'), A._p(A) is the a - p Hankel transform of the function which is
+1/]P(y - a) det (E - R)Y-a for R < E and zero elsewhere. Since the Hankel
+transform preserves inner products, the left-hand side of (6.1) is equal to
+
+   IWO:) (det Z)-a f det (E + RZ-1)-' det (E - R)"-a"P(det R)aP dR
+
+                                 rm(a)rm(o3) (det Z)-a 2Fi(a, 3; y; -Z-1) by (2.11).
+
+
+  Having (6.1) and noting that Ba_,(AZ) = B#_,a(AZ)(det A)Oa(det Z)O-' we
+see that f A>oBa_,(AZ) det (AZ)aAp(A)(det A)' dA is symmetric in caad 13.
+Hence 2F1 must have the same symmetry. Now as Kummer observed, [K] page
+55, the symmetry of 2F1 in the first two parameters together with (6.2) gives the
+famous Euler formula
+
+(6.3) 2F1(ca, 0; y; Z) = det (E - Z)7 a2F(y - a, y - 13; 'y; Z).
+
+  The function 2F1(y + v + p, 13; y + p; Z) has been defined when Re Z < E
+for Rely > -1, all B, and Re y + 1 > -Re v > p - 1 by the integral (2.12).
+If we assume 0 < Re Z < E and change variables, the integral becomes
+
+2F1( + v + p, -13; -y + p;Z) =
+
+    ll m(y) (det Z)- 1 fZ (det R)7+v det (E - R) det (Z - R)-" dR.
+   llmY + V) Pm(- ) J
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                       BESSEL FUNCTIONS OF MATRIX ARGUMENT 511
+
+By Garding's theory, [G], we have a fractional derivative of order v so that as
+long as Re(y + v) > -1 we do not need the condition - Re v > p - 1 (and by
+analytic continuation in Re y > -1 we can drop the restriction Re y > p - 2)
+in the strip 0 < Re Z < E. The result is
+ (6.4 2F(y + V + p, - g; y + p; Z) H m(y)
+
+                                                    (det Z) 'DV I (det Z) det (E-Z)
+When v is an integer we note that the Laplace transform
+
+
+             A>0 A>0
+            A etr (-AZ) (D`f) (A) dA = (det Z) f etr (-AZ)f(A) dA
+
+so that by (2.9) we have
+  E
+
+J etr (-AZ)Fi(,y + v + p, - 3; y + p; A)(det A)7 dA
+
+                  HII (3) ,. (Y) + Fj('y + v + p;13 + y + v + 2p; - Z)(det Z)
+                Hf3+ ly + V + P)
+
+which holds as an absolutely convergent integral for Re Z > 0, Re ,3, -y > -1,
+v being a non-negative interger.
+  It is convenient to introduce the functions
+
+
+               IV( - (A) HI (y + ) 2F1(- v, y + 6 + v + p; y + p; A)
+
+which are defined in the strip 0 < Re A < E when Re y > -1. By (6.3),
+
+      P(e,6)(/t llm( +) ") det (E - AY52F1(y + v + p, - -v; y + p; A)
+
+
+so that by using (6.4) one obtains the Rodrigues' formula
+
+(6.4') PP ")'(A) = (det A)-7 det (E - A)-'Dv { (det A)7+v det (E - A)5+v}.
+
+The consequences of this formula are manifold. The fundamental observation
+is that for v a non-negative integer, P( ) is a symmetric polynomial of degree
+mv. Moreover, with integration by parts, the standard proof that, for the weight
+function (det A)7 det (E - A)6 on the interval 0 < A < E, P(76) is orthogonal
+to every polynomial of degree less than mv goes through. Indeed, in the classical
+case, m = 1, these polynomials are simply the Jacobi polynomials transferred
+to the interval [0, 1], see the book of Szego, [S3]. However, for m > 1 the set of
+orthogonal polynomials P("') is obviously incomplete. Of particular importance
+are the Gegenbauer polynomials which we now define for non-symmetric tn X m
+
+
+
+
+            This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                             All use subject to https://about.jstor.org/terms
+512 CARL S. HERZ
+matrices T by means of the formulae
+
+                  C(^)(T) = (-1)mM rm(8 + 2) p(-l/2,5-mI2)(TtT)
+                          2,, k A1'm(8+ + 1)
+                 c2 +1(T) = (- 2 mG + 2i) T p(lI2S-mI2)(TT)(det T).
+                                          rm(b + v + 1)2
+
+In view of Lemma 1.4, the polynomials Cal) are orthogonal on T'T < E with
+the weight function det (E - T'T) m/2. (Re 6 > p-3/2 is required for the
+weight function to 'be integrable.) They are normalized by the condition
+C(I?(E) = 1. The Legendre case corresponds to a = m/2, cf. [H1] equation (22),
+page 147.
+  Substituting the P(?'5i's for 2F1's and the Laguerre functions L) for 1F1's,
+we have our Laplace transform formula in the presentation
+            rE
+
+
+          I etr(- AZ)P(, '? (A) (det A)" det (E - A)' dA
+(6.5) ?
+                                               = Hm(a + v) etr (-Z)L I+6+2p +p) (Z) (det Z) v.
+
+This integral is absolutely convergent for Re y, 6 > 1, but in addition the func-
+tion P7 (A) det (E - A)' belongs to L2,y > -1, whenever Re 8 > -1/2.
+Looking at formula (2.11) and applying Theorem (3.2) we obtain an important
+generalization of (2.6'):
+        A-+6+2v+p(M) (det M) P
+
+ (6.6) = ( 1+ fE*l A, (AM) P(-) (A) (det A) 7 det (E - A)5 dA.
+                                    llm(8 + v
+The last formula holds not only as a Hankel transform fory > -1, Re > -1/2,
+but also as an absolutely convergent integral for Re y, 6 > -1. It is an inter-
+esting fact that one can invert (6.6) with a formula which holds without the
+assumption that v is an integer. We have
+
+ (6.7) f A(AR)A,+6+2,+,(R) (det R)+ dR= 1 P05) (A) det (E - A)6
+                            >0 H~~~~~~~~fm(8 + V)
+ holding for 0 < A < E as an absolutely convergent integral when Re y > -1,
+ Re a > p - 1, Re (,y + v), Re (6 + v) > -1. The formula is false unless 0 < A
+ _ E, its proof which is entirely analogous to that of (6.1) will be omitted. (6.6)
+ does not appear in Watson for the classical case; it is, however, equivalent when
+ m = I to an addition formula which is a special case of that of Bateman, cf
+ Watson 11.6(1). (6.7) generalizes the Weber-Sonine-Schafheitlin integral, cf.
+ Watson 13.4-13.41, (it is usually seen with PT'5? replaced by the 2F1 function).
+    In view of Theorem (3.4), Gegenbauer's generalization of Poisson's integral,
+ cf. Watson 3.32(3), may be extended to the Bessel functions of matrix argument.
+ We have only to takey = -4-2. The result will be stated as
+
+
+
+                 This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                                  All use subject to https://about.jstor.org/terms
+                     BESSEL FUNCTIONS OF MATRIX ARGUMENT 513
+
+  THEOREM 6.8. Given 6 and an m X m matrix T, for each non-negative integer
+v there is defined a polynomial C(? (T) of degree mv in the entries of T. These furnish
+a representation of the Bessel functions generalizing (3.6'), to wit
+
+A6 5(,S'S) (det 1S) = ll(m2(a
+                         (_ i)m
+                                + 1)
+
+                                     fT~T> etr (iS'T)C("(T) det (E - T'T)-(mI2) dT,
+                                        T'> E
+                                      Te lm,n
+
+
+the integral being absolutely convergent for Re a > p - 3/2 and a Plancherel
+transform when Re 6 > p - 1. As a consequence, when Re 6 > p - 3/2, the
+function A5+,(R)(det R) '2 is bounded in R > 0 and vanishes at infinity.
+  Now look back at Lemma 3.8. We may deduce one of our principal results:
+  THEOREM 6.9. Let P, be an H-polynomial of degree v, defined for k X m matrices
+with k > 2m, normalized by Pv(Ekm)= 1. Set 6 = I(k - m - 1), and let V be
+
+the k X m matrix (U(E T 12) where T E OYlmn, T'T _ E and U E Vkm,m
+
+Then the Stieffel-manifold harmonic P, gives rise to the orthogonal polynomial
+C($ by averaging over the Stieffel-manifold Vkmn. That is
+
+                         C(')(T)    _, 1 (V) d U.
+                          CP(T = Ck-m7m Vk-m,m
+
+Making use of the explicit construction of P, in Theorem 1.5 we have the generalized
+Laplace integral representations
+
+            C(?(T) = 1j / det {T + iU*(E - T'T)' dU
+                         Ck-m,m Vk-m,tn
+
+
+where U* denotes any m X m submatrix of U.
+  If the formula (2.1') connecting 2F1 with 1Fj is written in terms of the Jacobi
+and Laguerre functions, one has
+
+        Pe V(A) = m( 1 1 + f etr (-R)L ("(AR) (det R) +0+ dR.
+
+From this we can derive the relation
+         C (S ) - rm(b + 24)Him(-A2)
+            rm(5 + ('v))rm(a + 2(V + 1)) m
+
+                                   L*mm etr (-T'T)H,(ST) (det T) det (TMT)6-m dT.
+
+These results suggest obtaining more general Jacobi and Gegenbauer poly-
+nomials from the complete sets of Laguerre and Hermite polynomials given
+earlier. In the classical case, m = 1, the generating function for the Gegenbauer
+polynomials is readily obtainable from the one, (4.8'), for the Hermite poly-
+
+
+
+          This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                           All use subject to https://about.jstor.org/terms
+514 CARL S. HERZ
+nomials; can this procedure be generalized? Unfortunately we have made no
+progress in our attempt to carry out such a program.
+  A great number of the addition formulae for Bessel functions arise from Neu-
+mann expansions. It was first recognized by Hardy and Titchmarsh, [H2], that
+the basis of the Webb-Kapteyn theory of Neumann series, cf. Watson 16.4,
+lies in the pair of Hankel transforms (6.6) and (6.7) with 6 = 0. We can gen-
+eralize the results, although for m > 1 what we have is not entirely satisfactory.
+First we need
+
+                                                                 0 O if p v V
+(6.10) f A+p+2,u(R)A+p+2v(R) (det R)Y+'+ = 1 nm(y + 2v)
+                                                               >0 l1.(O) ilm.(y + 2v + p) f
+
+
+  PROOF. Taking 8 = 0 in (6.6), wve see that by virtue of the orthogonality of
+the Legendre type polynomials P($7O), the Parseval relation for the Henkel trans-
+form furnishes the orthogonality of A,+p+2v(R)(det R)P with A,+,+2,(R)(det R)s
+in L2 whenever the non-negative intergers M and v are distinct. On the other
+hand we can show that
+
+                        1' 1 flmY+2('y + 2v)
+               J>0    171m(0) llm,(-y + 2v + p)
+                JRO A-,+p+2.v(R) }2(det R) t+^dR = 1 H( v
+
+
+for any non-negative real number v. Let a be a real number greater than -1;
+from (2.6')
+
+                         Aa+p(M) - jE A,,(MR) (det R)a dR.
+
+This is a Hankel transform and hence preserves norms. Therefore
+
+
+                f {Aa+p(M)}2(det M)- dM = 2') (det R)a dR
+
+                                                             1 IHm (a) llm (0)
+                                                          2m (0) HIm(a + p)
+
+
+the second equality resulting from the Beta-function formula of Section 1.
+   In the pure Legendre case arising from (6.8) with 6 = m/2 we can do even
+better
+
+              f Airn+Q(4S'S)Aim+,(vS'S) det ('S)My? dS
+
+
+ (6.10') r 0 if ,u # P
+                ffm,m
+
+
+
+
+                                                    -~ Jo(2 llm(> - 2 . (P
+                                                        nllm(O)lm(-2) lim(n + tm)
+
+
+
+              This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                               All use subject to https://about.jstor.org/terms
+                     BESSEL FUNCTIONS OF MATRIX ARGUMENT 515
+
+(6.10) and (6.10') have as corollaries the formulae
+
+E {P(- 0)(R)}2(det R)Y dR = {Him(.)}2 1 Hvm('+2v)
+   Jo Hm(0) HT(-y + 2v + p)
+                                   f tC()(T) }2 dT - 1m2 lIm(0) Hmm(V - 3)
+                                     Jivmm Hm 4)fIn(V + IM)'
+                                   T' T>E
+
+
+  Now for the Neumann series we want f e L2 to have the square-summable
+Fourier series
+
+                          f (A) - E71oCvA-f+V+2,(A) (det A).
+
+Obviously the Fourier coefficients must be given by
+
+                 I=m(O) Hm(^y + 2v + p) f(R)A (R d R)t~' dl
+         cm = I1,Hm(y + 2v) JR>O fR)AT+V+2,(R)(det )
+
+If f has such a Neumann expansion and g = UJ, the Hankel transform, then by
+(6.6) we must have g(M) ' E1=o(C,/[m(v))P(`?)(M) for 0 < M ? E and
+g(M) = 0 otherwise. Conversely, if g vanishes outside 0 < M < E and has the
+Legendre series given above then f has the desired Neumann series. In case
+m = 1 the second assumption about g is superfluous for every function in L2 (0, 1)
+has an expansion of the type given on account of the completeness of the P(,'0)'s.
+For m > 1, additional polynomials are required to complete the P(" ?)'s so that
+we cannot expect to generalize very many of the classical Neumann series in so
+simple a form as suggested here. This is the reason we have no addition formulae
+for the Bessel functions of matrix argument. The preceding remarks may be
+summed up as
+  THEOREM 6.11. Let f e L and g = Uf be its Hankel transform. Then a neces-
+sary and sffcient condition for f to have the Neumann expansion
+
+                           f(A) --E= oC ,A-y+p+2, (A) (det A)P
+
+is that g(M) be a null function outside 0 ? M < E and have the Legendre expansion
+
+
+                 g(M) = E IC( ) P(^'0)(M) for 0 < M ? E.
+
+Moreover the coefficients CG may be obtained from
+
+
+          C- H=m()lm 7y + 2v + p) f f(R)Az+p+2,(R) (det R)7+' dR
+                        llm(y + 2v) J>o0
+
+                   IHm(0)llm(-y + 2v ) j g(R) P(V'0) (I?) (det R) ' dR?.
+
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+516 CARL S. HERZ
+            7. Evaluation of the Bessel functions in the case m = 2
+
+  According to the (2.2) formula for the Bessel functions of the first kind we have
+
+
+        A a(A) -(detAi) fn ZX> etr (AZ) etr (- Z'1) (det ZX6 dZ.
+
+The most straightforward method for calculating the power series representa-
+tions of these functions is to expand etr (- Z'1) and integrate term-by-term,
+making temporary assumptions about 5 to secure the legitimacy of such pro-
+ceedings. Let r(Z) denote the m-lst elementary symmetric function of the
+m X m matrix Z, and let r*(a1/aA) be the differential operator conjugate to it.
+Since trace (Z'1) = r*(Z) (det Z)-' we obtain
+
+    A5(A) = - (1)' (det A)- ' etr (AZ),r(Z) (det Z)6' dZ
+           j=O I! (27ri)~ J
+
+               - ~ (-1)(det A)6~ (_ ) 2ii) etr (AZ) (det Z)6' dZ
+               =00
+
+
+
+                     - ~ (-1)' (det AK-'r*3 {(det A)6'+}.
+               3=oj!rnQ ?1) \ aA/
+  Unfortunately, for m > 2, r*(61/aA) is not of the first order, and the explicit
+calculations become irksome. We list the first few operators:
+
+
+
+
+                     (9A, a911 (9X22
+
+       = 3~ ~ (9A) (9X11 (X22 - 12 (ax2 a3)
+
+
+
+It is immediate that A("'((X) = E0 o(- x)'/jljP(a ? j + 1). Writing al = trace A
+and 0-2 = det A, one may establish the useful formula
+
+
+
+                      aA = i!(j - 2i)! 1 2
+    (det A)6_ r *j (det A)6'}j =Z (6 + i + 1' - '1
+
+Having this, it is an easy exercise in rearrangement of series that
+
+
+(7.1) A (A)ii(~+j 1 A")?~+ ( ji~~
+
+          This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                           All use subject to https://about.jstor.org/terms
+                      BESSEL FUNCTIONS OF MATRIX ARGUMENT 517
+
+The above series is absolutely convergent everywhere and all thinkable re-
+arrangements are justified. In particular, it may be rewritten in integral form as
+                                -i C+iW
+                         a 27ri c-ix
+(7.1') A (2) (A) = j eze-al/zA (l) (- _ z-2)z-5-3I2 dz C > 0.
+
+If the real and imaginary parts of A commute we may diagonalize the matrix;
+let 11 and 12 be the roots so that al = 11 + 12, U2 = 1112 . It is then very easy to
+obtain the formulae
+
+         A (2)(A) = __ 0ii
+         (7.2) VA) = 31)ib2=O j'! r (a + j' + 1)2F( r ?J+2 + 1)
+                                                                          r(a + il + i2 + 1)
+                                                                          r(5 + jl + ?2 +L)
+
+(7.2') A(2 (A) A ! f (11 r)A 12(l 2r)r'(1 - r) dr.
+
+One way to obtain these is to note that (8.2') corresponds to Laplace inversion
+of (8.1') via (7.7) and the convolution theorem. (8.2) may be obtained by ex-
+panding the Bessel functions in (8.2') and integrating term-by-term.
+  If we write Ja(S) = Aa(4S'S) det (QS)6 where S is any real m X m matrix
+and suppose a given 2 X 2 matrix has the form
+
+
+                                        S =/81 ?
+                                               0=@ 82)
+
+then (8.2') may be rewritten as
+
+
+                      J(2J(() = 2 J1) (Sit)J(a)(S2t)A
+If a is half an odd integer Jl) (t) is a rational combination of t4, cos t, and sin t.
+Hence Ja2)(S) will be a rational combination of (si)J, (s2)1 and Bessel functions
+of integral order with arguments s1 + s2 and s1 -S2 . In particular, for the gen-
+eralized cosine and sine we get
+
+                       cos2 S = 12 {J 0)(81 - 82) + Jl) (8s + S2)
+
+                       sin2 S = 12 {J() (s - s2) -J(1) (sj + S2)}.
+
+   For the Bessel functions of the second kind explicit formulae are much more
+difficult to obtain, but with the right "trick" we can carry it off for m = 2. De-
+fining Ka(T) = (1/2m)Bs( T'T) det (QT)6 the (5.1), (5.1') formula yield for posi-
+tive definite Z
+
+               Ka(Z) = 43 f >Oexp -((R + R 1)Z} (det R)6-P dR.
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+518 CARL S. HERZ
+Now we shall take m = 2, p = 3/2, let Z have roots z , Z2, and write R in the
+form
+
+
+                                ( e0 cosh 1 eiO+f) sinh
+                         R=
+                                  e sinh t e' cosh A /
+As 0, P, 4' range over all of Euclidean 3-space R traverses precisely the positive
+definite matrices; dR = e3/2(0+p)cosh 4'e, dOd4p d4d hence
+
+
+          K)Z= 4 fif: exp {-(z1 cosh 0 + Z2 cosh sp) cosh p})e 6(O+) cosh 4' dO dop d4'
+
+
+
+ = f dO f do j d4 exp {-(z1 cosh 0 + Z2 cosh p) cosh 4 } cosh i1 cosh 50 cosh 5p.
+
+
+Writing t = cosh-1t,' we have
+
+
+       - 2]2 dt (t2 1) (f e~loh cosh0 do) ( e cz2tcosh4 osh d)
+
+                                                   - 2 j K(1)(zit)K(1)(z2t) (tO - 1) dt.
+
+Reintroducing the Ba's one obtains the analogue of (8.2')
+
+(7.3) B = B(1) (z r)B(1) (z2r)r6(r-1)- dr.
+Expressing the product B(1) (zir)B(1)(z2r) by means of (7.8) and interchanging
+the order of integration one obtains
+
+
+(7.4) B, a (Z) = 7r* f e-xe-r1IxB~l)('2 2)x6312 dx
+
+where in this analogue of (8.1') we have written Pj for trace Z and t2 for det Z.
+(8.4) is valid so long as Re Z > 0, but actually one can do with lighter restric-
+tions. We must demand that ?2 is not a negative real number; making a cut
+along the negative real axis in the t2 plane, (?2)* is single valued; and the precise
+condition for the absolute convergence of (8.4) is Re (rj + 2(?2)*) > 0.
+   Since B(1) is elementary when a is half an odd integer, B(2) will be then ex-
+pressible in terms of scalar Bessel functions of integral order. In particular, if
+
+                                               /S1 0\
+                                        S= (
+
+we have K(i(S) = ir(81s2f Ko (1S + 82)
+   It would be of great interest to find a satisfactory generalization of the relation
+
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                       BESSEL FUNCTIONS OF MATRIX ARGUMENT 519
+
+4(1)(- A) - A(')(- X)X-6 = -(sin ir6/r)B(1)(X). All we have thus far suc-
+ceeding in obtaining is the following:
+
+(7.5) For A> 0, 1=trace A and 02 = det A one has
+
+A(2)(A) - A-5 (-A)(det A)- = CO 3 asin Ba B(2)(A)
+
+                                  sin i -1 e11Wel/WB l) (02w2)5-i dw, c > 0.
+                                    X31 27ri c-iw x
+  The calculation of 1F1 may be effected in the same way as we calculated the
+Bessel function of the first kind. We use the Laplace inversion formula (2.2)
+
+1F1(a; A; A) = F,, G3) ( A | etr (AZ) det (E - Z)-a(det Z)- dZ.
+                             (2wri) ReZ=X O>E
+
+One simply has to expand det (E -Z-')- which in case m = 2 gives
+                                    Ir(Z) i"K - (a).-
+  det (Ea- Z-)- = {1 - d~t z 1} = ZAX 0 (jo~ ' {T(Z) - 1}'(det Z)f.
+Interchanging summation and integration we get
+
+1F (2 (a; 1; A)
+
+      - E0- (_,)k
+            -)~a,~z    F(3
+                  (a) k+ 2(p(det  A)2r(et
+                             -p+321    P A
+                                         dtA+k+1-3/2
+       k,l=O k! r2(Q+k+l)l! A 9) T (Aet e ) }
+After some rather involved manipulation of series one finally arrives at the sur-
+prisingly simple formula
+
+
+                  1 (0 - DiT( 3
+(7.6) 1F(2)1 (a; A; A) = EZJ= 0 (a) j(3 - a) j 1F(l) (a + j;3 + 2j; a1) (-or2)i.
+
+This is an everywhere absolutely convergent double series provided Re d > 2.
+For the Laguerre functions, (7.6) takes the form
+
+(7.6 L('Y(7.6)
+           (Z) Lv
+               = H(y
+                  (Z) =+ i.(P)
+                          v) Ewj! (0(-P)j (Y + V)2j L(+2i+2) j;
+                                      t + 1),
+
+if v is a non-negative integer the summation extends only up to j = P. The integral
+representations of 1F1 are not very elegant.
+
+                         8. Non-central Wishart distributions
+
+  Suppose we have m random variables Xi, i = 1, ***, m occurring in k + 1
+populations with a joint multivariate normal distribution. The i*1 random vari-
+able in the ath population, a = 1, * , k + 1, will be denoted by X? ; X is to
+stand for the (k + 1) m matrix thus obtained. Let ? denote "expectation" in
+the sense of probability; then the distribution of X is completely specified by
+the population means -( = or briefly A = Y(X), and the common co-
+varianceslij = e (X? - A )(X` -&)}.Thus , = (E (1/k + 1)(X-2)1(X-A)}
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+520 CARL S. HERZ
+is an m X m positive definite matrix. The (non-central) Wishart distribution is
+essentially the distribution of the sample covariance. More previsely, let Xs =
+(1/k + 1)Z'liX? be the sample means. Set A E, = - X)(X -Xi)
+then (1/k)A is the sample covariance matrix; we wish to determine the distribu-
+tion of A. Writing K for the (k + 1) X (k + 1) matrix which has 1/(k + 1) in
+each spot, we may write A in matrix form as A = (X - KX)'(X - KX). Simi-
+larly let il = (S - KS)'(S - KS). It will turn out that the distribution of A
+only on 1, the population covariance, and M.
+  Let f(A) be the frequency function of the non-central Wishart distribution.
+Assuming k > m, A is positive definite, A > 0, with probability one, and hence
+the moment generating function
+
+                   g(Z) = e I etr (-AZ)} = f etr (-AZ)f(A) dA
+
+exists for all complex m X m symmetric matrices Z with Re Z > 0. f(A) will be
+determined by computing g(Z).
+  Since X has the multivariate normal distribution
+
+           det (27rl) >- +1) etr -2(T - S)2-1(T - S)} dT, T f 9Nk+l,m
+the space of all (k + 1) X m matrices, we have that
+g(Z) = Ietr (-AZ) }
+
+            - det (27r)-2(k+1) f etr {-(T - K T)Z( (T- KT)'}
+                                      k + 1 .m
+
+                                                       etr {-4 (T - I-1(Tji T '} diT.
+Changing variables from T~ to Tf + S one has
+
+g(Z) = det (2rZ)-(k+2) etr (-MZ) f etr -(T-KT)Z(T -KT)'
+
+                                               + 2(T - KT)Z(S- KS)'K - TZ7T'} dT.
+K, being symmetric, can be diagonalized. Set O'KO equal to the matrix with
+zero everywhere except for a one in the bottom right-hand corner, where 0 is
+an element of the orthogonal group ?k+1 which will accomplish this purpose.
+Now write 0'T in the form of 0'T = (T), T being a k X m matrix and t an
+
+m-vector; similarly put 0'S = (S): then A = T'T, M = S'S and
+(S - KS)'(T - KT) = S'T. Integrating out the vector t we obtain
+
+g(Z) = det (27rV)-2k etr (-MZ) etr {-TZT' + 2TZS' -T271T'} dT
+                                               k,m
+
+
+   = det (27r) -ketr (-MZ) etr { (2SZ)'TI etr I -T(Z + 2;-1)T'} dT
+                                     ( )Z km
+
+
+
+    =(det 2 r)- etr (-lkZ) 7r'(mk) etr + ZMZ (Z + 12;- 1)- det (Z + 12;-)-I
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                        BESSEL FUNCTIONS OF MATRIX ARGUMENT 521
+
+by (1.3). On the other hand, (2.5) says that this is simply the Laplace trans-
+form of
+
+
+(8.1) f(A) = (det 21) -Ak etr { --'(A + M) IA (m) I -_ I-<A- 'MI} (det A)-7
+
+wNhere oy = 2 - ni - 1).
+ To determine the moments of the generalized variance det ((1/k + 1)A) we
+have to calculate ff(A)(det A)' dA, but by (2.11) this is nothing other than the
+Laguerre polynomial L( '(-2 Y-'M). We may summarize our results in
+  THEOREM 8.2. The non-central Wishart distribution of A, where (1/k)A is the
+sample covariance matrix of m random variables in k + 1 populations, is given in
+terms of the population covariance z and a matrix M, which is the same function
+of the population means as A is of the observed random variables, by f(A) d(A), f(A)
+being zero for matrices A which are not positive definite and otherwise has the ex-
+pression (8.1). A -m) is the Bessel function of matrix a? gurnent of half-integral order
+y = (k - m - 1) and thus possesses the representations: (2.2'), as a complex
+integral; (3.5), as a generalized hyperbolic cosine; (3.5') as a Poisson integral; and
+(5.8), as a Laplace trarmform. The pth moment of the generalized variance
+is (k)`mL(r) (- 27-'M) where mL(') is a generalized Laguerre polynomial of degree
+mP discussed in Sections 2 and 4. The characteristic function of the non-central
+Wishart distribution may be written in the form
+
+
+          e { etr (iA Y)} = det (E - 2i Y) -2k etr {i271Ml2Y(E - 2i2 Y)<1}.
+
+  If we have a distribution wvith t degrees of freedom, i.e. the population mo-
+ments span a t-dimensional subspace of the m-dimensional space, then M will be
+of rank t and a reduction in the order of the Bessel functions and Laguerre poly-
+nomials takes place. Our results (3.10) and (4.15) yield:
+  THEOREM 8.3. If the matrix M in the preceding theorem has rank t, the non-
+central Wishart distribution is
+
+
+rm(Ik) 1km
+r (, k) (det 21) 1k etr {1- 2'(A + M)
+
+                                               *Ai(k2tL1) - _ 'AhlM } (det A)i(km1) dA,
+
+and the vth moment of the generalized variance is
+
+   krnvH(2(k - m - 1) + v) ... H(4(k - t - 1) + v)
+                     (k-m - 1)) ... Hl(1(k- t - 1))
+tL, being the Laguerre polynomial of degree tv.
+  The preceding theorems are for the most part contained in the work of Ander-
+son and Girshick, [Al] and [A2]. They have the Poisson integral for the Bessel
+functions of half-integral order and the reduction formula associated with it.
+The explicit calculation of the Bessel functions of the first kind (and half-integral
+order) for 2 X 2 matrices is given, and James, [J], has extended the result to
+3 X 3 matrices. These formulae correspond to our (7.1). Unfortunately the
+
+
+
+             This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                              All use subject to https://about.jstor.org/terms
+522 CARL S. HERZ
+:-l in the argument of the Bessel functions got lost in Anderson's calculation
+of the non-central Wishart distribution. His formula for the moments is equiva-
+lent to ours via the Kummer relation (2.8); the explicit computations in the cases
+t = 1 and t = 2 are given in the form of an exponential times a non-terminating
+1F, series. Anderson's method for calculating the Bessel functions of 2 X 2
+matrices is different from ours and amounts to a straightforward evaluation of
+the Poisson integral. He calculates 1Fj from the Laplace transform of the Bessel
+function, (2.11), and obtains a triple series expressing the function in terms
+of the eigenvalues of the matrix. James showed that the Bessel functions of
+half-integral order were averages of exponentials over the appropriate Stieffel
+manifolds, i.e. he observed that the Bessel function of order - 2 is a generalized
+cosine. From this he deduced certain differential recurrence formulae from
+which he derived the explicit series expansions. The case m = 3 was quite labori-
+ous, and he reports that for m > 3 the series get rather out of hand.
+
+  CORNELL UNIVERSITY
+
+                                          BIBLIOGRAPHY
+Al. T. W. ANDERSON and M. A. GIRSHICK, Some Extensions of the Wishart Distribution,
+           Ann. Math. Stat., 15, (1944) pp. 345-357.
+A2. T. W. ANDERSON, The Non-Central Wishart Distribution and Certain Problems of Multi-
+           variate Statistics, Ann. Math. Stat., 17, (1946) pp. 409-431.
+A3. PAUL APPELL and J. KAMPP DE FPRIET, Fonctions Hyperg6om6triques et Hyper-
+           sph6riques, Polynomes d'Hermite, Paris, 1926.
+B1. S. BOCHNER, Bessel Functions and Modular Relations of Higher Type and Hyperbolic
+           Differential Equations. Com. Sem. Math. de l'Univ. de Lund, Tome Supple-
+           mentaire dedi6 A Marcel Riesz (1952), pp. 12-20.
+B2. S. BOCHNER, Group Invariance of Cauchy's Formula in Several Variables, Ann. of Math.,
+           45, (1944) pp. 686-722, esp. 686-702.
+B3. S. BOCHNER and W. T. MARTIN, Several Complex Variables, Princeton 1948, esp. pp.
+           90-92, 113-132.
+B4. S. BOCHNER, Vorlesungen uber Fouriersche Integrale, (Leipzig 1932), New York 1948.
+B5. S. BOCHNER, Some Properties of Modular Relations, Ann. of Math. 53, (1951) pp. 332-363.
+B6. S. BOCHNER, Theta Relations with Spherical Harmonics, Proc. Nat. Acad. Sci. U.S.A.,
+           37, (1951) pp. 804-808.
+C. C. CAILLER, Note sur une operation analytique et son application auxfonctions de Bessel,
+        Mem. Soc. de Phys. et d'Hist. Nat. de Geneve 34, (1903) pp. 295-368.
+D. GUSTAV DOETSCH, Theorie und Anwendung der Laplace-Transformation, (Berlin
+        1937), New York 1943.
+G. LARS GARDING, The Solution of Cauchy's Problem for Two Totally Hyperbolic Linear
+          Differential Equations by Means of Riesz Integrals, Ann. of Math. 48, (1947) pp.
+           785-826.
+H1. E. HEINE, Theorie der Kugelfunctionen, Vol. 1, Berlin 1878.
+H2. G. H. HARDY and E. C. TITCHMARSH, Solutions of Some Integral Equations Considered
+            by Bateman, Kapteyn, Littlewood and Milne, Proc. London Math. Soc. 23, (1925)
+            pp. 1-26.
+I. A. E. INGHAM, An Integral which Occurs in Statistics, Proc. Cambridge Philos. Soc. 29,
+            (1933) pp. 271-276.
+J. A. T. JAMES, Group Methods in Normal Multivariate Distribution Theory, Princeton
+            University Dissertation 1952.
+
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+                       BESSEL FUNCTIONS OF MATRIX ARGUMENT 523
+
+K. E. E. KUMMER, Uber die Hypergeometrische Reihe, Crelle's Jour. fur Math. 15 (1836),
+        pp. 39-83, 127-172.
+M. WERA MYLLER-LEBEDEFF, Die Theorie der Integralgleichungen in Anwendung auf
+           einige Reihentwicklungen, Math. Ann. 66, (1907) pp. 388-416, esp. chapter 2.
+P. S. D. POISSON, Sur les integrales definies, J. fcole Polytech., 9, Cahier 16, 1813, pp.
+           215-248, esp. 235-241.
+SI. N. SONINE, Recherches sur les Fonctions Cylindriquies et le Developpement des Fonctions
+            Continues en Series, Math. Ann. 16, (1880) pp. 1-80.
+S2. CARL L. SIEGEL, Uber die analytische Theorie der Quadratischen Forinen, Ann. of Math.
+        36, (1935) pp. 527-606.
+S3. GABOR SZEGO, Orthogonal Polynomials, Amer. Math. Soc. Colloquium Publications
+         XXIII, 1939.
+T. F. TRICOMI, Sulla trasformazione e il teorema di reciprocita di Hankel, Rendiconti Atti
+           Lincei (6) 22, 1935, pp. 564-571.
+V1. GEORGES VORONOI, Sur une fonction transcendante et ses applications a' la sommation
+           de quelques series, Ann. Ecole Norm., (3) 21, (1904) pp. 207-267, 459-515.
+V2. GEORGES VORONOI, Sur le developpement a l'aide des fonctions cylindriques, des sommes
+           doubles If(pm2 + 2qmn + rn2) ou pm2 + 2qmn + rn2 est une forme positive a co-
+           efficients entieres, Verh. des Dritten Int. Math. Kongress in Heidelberg 1904, pp.
+           241-245.
+W1. G. N. WATSON, Theory of Bessel Functions, Cambridge (1922) 1948.
+W2. JOHN WISHART, The Generalized Product Moment Distribution in Samples from a Normal
+           Multivariate Population, Biometrika 20A, 1928, pp. 32-43.
+
+
+
+
+           This content downloaded from 192.16.184.112 on Sat, 05 Dec 2026 13:28:55 UTC
+                            All use subject to https://about.jstor.org/terms
+
