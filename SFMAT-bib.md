@@ -24,18 +24,21 @@
 
 * Robb J. Muirhead, *Aspects of Multivariate Statistical Theory*, Wiley Series in Probability
   and Mathematical Statistics, Wiley, 1982 (Wiley-Interscience paperback, 2005). ISBN
-  978-0-471-76985-9 (paperback). Standard statistical account of the multivariate gamma
-  function, zonal polynomials, and hypergeometric functions of matrix argument (Chapter 7), with
-  their use for noncentral Wishart and latent-root distributions.
+  978-0-471-09442-5 (1982), 978-0-471-76985-9 (paperback). Treats the multivariate gamma
+  function, matrix Laplace transforms and inversion, and convolution on the positive definite
+  cone. Chapter 7 (p. 225 ff.) develops zonal polynomials and hypergeometric functions of
+  matrix argument. Applications include noncentral Wishart and latent-root distributions.
   [Publisher](https://doi.org/10.1002/9780470316559)
 * A. M. Mathai, *Jacobians of Matrix Transformations and Functions of Matrix Argument*, World
   Scientific, 1997. ISBN 978-981-02-3095-1. Develops Jacobians of matrix transformations in the
   real and complex cases and uses them for matrix-variate gamma and beta integrals, Laplace
-  transforms, and hypergeometric functions of matrix argument.
+  transforms and their inverses, Mellin transforms, and hypergeometric functions of matrix
+  argument.
 * A. K. Gupta and D. K. Nagar, *Matrix Variate Distributions*, Monographs and Surveys in Pure
   and Applied Mathematics 104, Chapman & Hall/CRC, 1999. ISBN 978-1-58488-046-2 (hardcover).
-  Treats matrix-variate normal, Wishart, beta, t, and Dirichlet distributions, with the
-  supporting Jacobians, zonal polynomials, and hypergeometric functions of matrix argument.
+  Treats matrix-variate normal, Wishart, inverted Wishart, beta, t, and Dirichlet distributions,
+  their Laplace transforms, and the supporting Jacobians, zonal polynomials, and
+  hypergeometric functions of matrix argument.
   [Publisher](https://www.routledge.com/Matrix-Variate-Distributions/Gupta-Nagar/p/book/9781584880462)
 * A. M. Mathai and Hans J. Haubold, *Special Functions for Applied Scientists*, Springer, 2008.
   ISBN 978-0-387-75893-0. General text on special functions; Chapter 11 gives Jacobians of
@@ -47,18 +50,26 @@
   wedge products and Jacobians, real and complex matrix-variate gamma and beta functions and
   densities, and the Wishart density, in parallel for the real and complex cases.
   [Publisher](https://doi.org/10.1007/978-3-030-95864-0)
+* Akimichi Takemura, *Zonal Polynomials*, IMS Lecture Notes–Monograph Series 4, Institute of
+  Mathematical Statistics, 1984. ISBN 978-0-940600-05-8. Develops the algebraic construction of
+  zonal polynomials, their Laplace transforms, and related integral identities.
+* Yasuko Chikuse, *Statistics on Special Manifolds*, Lecture Notes in Statistics 174, Springer,
+  2003. ISBN 978-0-387-00160-9. Studies distributions on Stiefel and Grassmann manifolds using
+  matrix transforms and invariant polynomials in several matrix arguments.
+  [Publisher](https://doi.org/10.1007/978-0-387-21540-2)
 
 ### Harmonic Analysis on Symmetric Cones and Symmetric Spaces
 
 * Jacques Faraut and Adam Korányi, *Analysis on Symmetric Cones*, Oxford Mathematical
   Monographs, Oxford University Press, 1994. ISBN 978-0-19-853477-8 (hardcover). Develops
-  Jordan algebras, symmetric cones, gamma and beta functions of a symmetric cone, spherical
-  polynomials and functions, and hypergeometric series on symmetric cones and bounded symmetric
-  domains. [Publisher](https://academic.oup.com/book/54470)
+  Euclidean Jordan algebras, Laplace transforms, Riesz distributions, gamma and beta functions
+  on symmetric cones, spherical polynomials and functions, and hypergeometric series on
+  symmetric cones and bounded symmetric domains. [Publisher](https://academic.oup.com/book/54470)
 * Audrey Terras, *Harmonic Analysis on Symmetric Spaces—Higher Rank Spaces, Positive Definite
-  Matrix Space and Generalizations*, 2nd ed., Springer, 2016. Treats harmonic analysis on the
-  space of positive definite matrices, including matrix gamma and K-Bessel functions, spherical
-  functions, the Helgason–Fourier transform, and automorphic forms for GL(n, ℤ).
+  Matrix Space and Generalizations*, 2nd ed., Springer, 2016. ISBN 978-1-4939-3406-5.
+  Treats harmonic analysis on the space of positive definite matrices, including invariant
+  differential operators, matrix gamma and K-Bessel functions, spherical functions, Mellin and
+  Laplace transforms, the Helgason–Fourier transform, and automorphic forms for GL(n, ℤ).
   [Publisher](https://doi.org/10.1007/978-1-4939-3408-9)
 * Jacques Faraut, Soji Kaneyuki, Adam Korányi, Qi-keng Lu, and Guy Roos, *Analysis and Geometry
   on Complex Homogeneous Domains*, Progress in Mathematics 185, Birkhäuser, 2000. ISBN
@@ -67,19 +78,44 @@
   Bergman kernels and weighted Bergman spaces (Korányi), heat kernels of noncompact symmetric
   spaces (Lu), and Jordan triple systems (Roos).
   [Publisher](https://doi.org/10.1007/978-1-4612-1366-6)
+* L.-K. Hua, *Harmonic Analysis of Functions of Several Complex Variables in the Classical
+  Domains*, Translations of Mathematical Monographs 6, American Mathematical Society, 1963.
+  ISBN 978-0-8218-1556-4. Studies tube domains over cones of positive definite matrices,
+  matrix integrals, and the Cauchy–Szegő and Poisson kernels.
+* Sigurdur Helgason, *Groups and Geometric Analysis: Integral Geometry, Invariant Differential
+  Operators, and Spherical Functions*, Academic Press, 1984 (Mathematical Surveys and
+  Monographs 83, American Mathematical Society, 2000). ISBN 978-0-8218-2673-7 (AMS edition).
+  Develops the theory of spherical functions and invariant differential operators on symmetric
+  spaces, including the reduction to eigenvalue variables on spaces of positive definite
+  matrices.
+* Margit Rösler, “Bessel Convolutions on Matrix Cones,” *Compositio Mathematica* 143, no. 3
+  (2007), 749–779. Constructs a continuous family of convolutions on cones of positive
+  semidefinite real, complex, and quaternionic matrices. The characters are matrix Bessel
+  functions, which give rise to Dunkl-type Bessel functions on passing to eigenvalues.
+  [Publisher](https://doi.org/10.1112/S0010437X06002594)
 
 ### Foundational Articles
 
 * Carl S. Herz, “Bessel Functions of Matrix Argument,” *Annals of Mathematics* 61, no. 3 (1955),
   474–523. Defines hypergeometric functions of a symmetric matrix argument through Laplace
-  transforms, introduces the matrix Bessel functions and Laguerre polynomials, and develops the
-  Hankel transform on positive definite matrices.
+  transforms. Develops Laplace inversion and convolution on the positive definite cone, matrix
+  Bessel functions and Laguerre polynomials, and the Hankel transform.
   [Publisher](https://doi.org/10.2307/1969810)
+* A. G. Constantine, “Some Non-Central Distribution Problems in Multivariate Analysis,”
+  *Annals of Mathematical Statistics* 34, no. 4 (1963), 1270–1285. Derives the Laplace
+  transform of zonal polynomials and uses termwise Laplace inversion to obtain
+  hypergeometric series of matrix argument.
+  [JSTOR](https://www.jstor.org/stable/2238338)
 * Alan T. James, “Distributions of Matrix Variates and Latent Roots Derived from Normal
   Samples,” *Annals of Mathematical Statistics* 35, no. 2 (1964), 475–501. Defines
-  hypergeometric functions of matrix argument by zonal-polynomial expansions and classifies the
-  noncentral multivariate distributions by the function type that occurs in them.
+  hypergeometric functions of one and two matrix arguments by zonal-polynomial expansions,
+  treats their Laplace transforms in the real and complex cases, and classifies noncentral
+  multivariate distributions by the function type that occurs in them.
   [Publisher](https://doi.org/10.1214/aoms/1177703550)
+* S. G. Gindikin, “Analysis in Homogeneous Domains,” *Russian Mathematical Surveys* 19, no. 4
+  (1964), 1–89. Develops generalized powers, Riesz distributions, and hypergeometric functions
+  on homogeneous cones and factors the cone gamma function into a product of shifted
+  ordinary gamma functions.
 * Kenneth I. Gross and Donald St. P. Richards, “Special Functions of Matrix Argument. I:
   Algebraic Induction, Zonal Polynomials, and Hypergeometric Functions,” *Transactions of the
   American Mathematical Society* 301, no. 2 (1987), 781–811. Representation-theoretic
@@ -91,6 +127,22 @@
   differential operators to evaluate gamma-type integrals on positive matrices and studies
   K-Bessel functions of matrix argument, with applications to Eisenstein series and automorphic
   forms. [Publisher](https://doi.org/10.1137/0516046)
+
+### Random Matrices and Unitary Group Integrals
+
+* Peter J. Forrester, *Log-Gases and Random Matrices*, London Mathematical Society Monographs
+  34, Princeton University Press, 2010. ISBN 978-0-691-12829-0. Treats the
+  Harish-Chandra–Itzykson–Zuber integral, Andréief’s determinant identity, Jack and Schur
+  polynomials, and matrix Laplace and Mellin transforms in random matrix theory.
+* M. L. Mehta, *Random Matrices*, 3rd ed., Academic Press, 2004. ISBN 978-0-12-088409-4.
+  Develops Jacobians for the passage to eigenvalue coordinates, determinantal kernels, and
+  unitary group integrals, including the Itzykson–Zuber formula.
+* P. Zinn-Justin and J.-B. Zuber, “On Some Integrals over the U(N) Unitary Group and Their
+  Large N Limit,” *Journal of Physics A: Mathematical and General* 36, no. 12 (2003),
+  3173–3193. Studies the Harish-Chandra–Itzykson–Zuber integral, its expansion in Schur
+  characters, and its large N limit.
+  [Publisher](https://doi.org/10.1088/0305-4470/36/12/318)
+  · [Authors’ preprint](https://arxiv.org/abs/math-ph/0209019)
 
 ### Computation, Approximation, and Matrix-Variate Integrals
 
