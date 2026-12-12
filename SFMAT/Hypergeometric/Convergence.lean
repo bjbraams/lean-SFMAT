@@ -1,14 +1,23 @@
 module
 
-public import SFMAT.Basic.Series
-import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
-import Mathlib.Algebra.BigOperators.Ring.List
+public import SFMAT.Hypergeometric.Basic
 
 /-!
-# One and two matrix arguments
+# Convergence, termination and orthogonal averages
 
-Convergence in the entire case, termination and orthogonal averaging
-for hypergeometric series (DLMF §35.7).
+## Main results
+
+* `SFMAT.summable_pfqTerm_norm`: with at most as many upper as lower parameters the series
+  converges absolutely at every symmetric argument.
+* `SFMAT.pfqTerm_eq_zero_of_neg_nat`: an upper parameter `-N` terminates the series after weight
+  `m N`.
+* `SFMAT.hasSum_pfqTerm_etr`: `₀F₀(X) = etr X`.
+* `SFMAT.hasIntegral_pfq_sqrtConj`: in the entire case the two-argument series is the orthogonal
+  average of the one-argument series.
+
+## References
+
+* DLMF §35.8.
 -/
 
 public noncomputable section
@@ -17,51 +26,46 @@ namespace SFMAT
 
 open Finset
 
-variable {m : ℕ} [NeZero m] {A B : List ℂ} {X Y : Mat m}
+variable {m : ℕ} {A B : List ℂ} {X Y : Mat m}
 
-/-- For at most as many upper as lower parameters the series converges absolutely
-on every symmetric argument, with the norm taken before grouping by weight. -/
-theorem pfq_summable (hb : Regular m (1 / 2) B) (hp : A.length ≤ B.length)
+/-- With at most as many upper as lower parameters the series converges absolutely at every
+symmetric argument, with the norm taken before grouping by weight. -/
+theorem summable_pfqTerm_norm (hb : LowerAdmissible m (1 / 2) B) (hp : A.length ≤ B.length)
     (hx : X.IsHermitian) :
     Summable fun k : ℕ =>
-      ∑ κ ∈ shapes m k, ‖weight (1 / 2) A B κ * zonal κ X / k.factorial‖ := by
+      ∑ κ ∈ partitions m k, ‖hypergeometricCoeff (1 / 2) A B κ * zonal κ X / k.factorial‖ := by
   sorry
 
-/-- A nonpositive integral upper parameter cuts off the series after weight mN. -/
-theorem term_eq_zero_of_neg_nat (N k : ℕ) (hn : -(N : ℂ) ∈ A) (hk : m * N < k)
-    (B : List ℂ) (X : Mat m) : term A B X k = 0 := by
-  rw [term_def]
+/-- An upper parameter `-N` makes every homogeneous term of weight above `m N` vanish. -/
+theorem pfqTerm_eq_zero_of_neg_nat [NeZero m] (N k : ℕ) (hn : -(N : ℂ) ∈ A) (hk : m * N < k)
+    (B : List ℂ) (X : Mat m) : pfqTerm A B X k = 0 := by
+  rw [pfqTerm_def]
   refine sum_eq_zero fun κ hκ => ?_
-  rw [shapes_def, mem_filter] at hκ
-  rcases hκ with ⟨-, hmono, hsum⟩
+  obtain ⟨hmono, hsum⟩ := mem_partitions.mp hκ
   have hhead : N < κ 0 := by
     by_contra h
-    have h0 : κ 0 ≤ N := Nat.not_lt.mp h
-    have hall (i : Fin m) : κ i ≤ N := (hmono 0 i (Fin.zero_le i)).trans h0
-    have hconst : ∑ i : Fin m, N = m * N := by
-      rw [sum_const, card_univ, Fintype.card_fin]
-      rfl
-    have hle : ∑ i, κ i ≤ m * N := (sum_le_sum fun i _ => hall i).trans_eq hconst
+    have hle : ∑ i, κ i ≤ ∑ _i : Fin m, N :=
+      sum_le_sum fun i _ => (hmono (Fin.zero_le i)).trans (Nat.not_lt.mp h)
+    rw [sum_const, card_univ, Fintype.card_fin, smul_eq_mul] at hle
     omega
-  have hshift : shifted (1 / 2) (-(N : ℂ)) κ = 0 := by
-    rw [shifted_def]
-    refine prod_eq_zero (mem_univ (0 : Fin m)) ?_
-    refine prod_eq_zero (mem_range.mpr hhead) ?_
-    simp only [Fin.val_zero, Nat.cast_zero, mul_zero, sub_zero]
-    exact neg_add_cancel (N : ℂ)
-  have hnum : (A.map fun a => shifted (1 / 2) a κ).prod = 0 :=
+  have hshift : partitionPochhammer (1 / 2) (-(N : ℂ)) κ = 0 := by
+    rw [partitionPochhammer_def]
+    refine prod_eq_zero (mem_univ (0 : Fin m)) (prod_eq_zero (mem_range.mpr hhead) ?_)
+    simp
+  have hnum : (A.map fun a => partitionPochhammer (1 / 2) a κ).prod = 0 :=
     List.prod_eq_zero (List.mem_map.mpr ⟨-(N : ℂ), hn, hshift⟩)
-  rw [weight_def, hnum, zero_div, zero_mul, zero_div]
+  rw [hypergeometricCoeff_def, hnum, zero_div, zero_mul, zero_div]
 
-/-- An empty pair of parameter lists gives the trace exponential. -/
-theorem hasSum_etr (hx : X.IsHermitian) : HasSum (term [] [] X) (etr X) := by
+/-- With no parameters the series sums to the trace exponential. -/
+theorem hasSum_pfqTerm_etr (hx : X.IsHermitian) : HasSum (pfqTerm [] [] X) (etr X) := by
   sorry
 
-/-- In the entire case the two-argument series is an orthogonal average. -/
-theorem pfq₂_average (hb : Regular m (1 / 2) B) (hp : A.length ≤ B.length)
+/-- In the entire case the two-argument series is the orthogonal average of the one-argument
+series. -/
+theorem hasIntegral_pfq_sqrtConj (hb : LowerAdmissible m (1 / 2) B) (hp : A.length ≤ B.length)
     (hx : X.PosSemidef) (hy : Y.IsHermitian) :
-    Eval (orthogonalHaar m)
-      (fun U => pfq A B (sand X ((U : Mat m) * Y * Matrix.transpose (U : Mat m))))
+    HasIntegral (orthogonalHaar m)
+      (fun U => pfq A B (sqrtConj X ((U : Mat m) * Y * Matrix.transpose (U : Mat m))))
       (pfq₂ A B X Y) := by
   sorry
 

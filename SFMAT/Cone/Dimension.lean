@@ -16,7 +16,20 @@ import Mathlib.RingTheory.Finiteness.Prod
 A quaternionic Hermitian matrix has real diagonal entries and an arbitrary
 quaternion above the diagonal, with the lower entry equal to its conjugate.
 These real parameters number `m * (2 * m - 1)`, including the zero space at
-`m = 0` (Faraut and Korányi, Chapter V).
+`m = 0`.
+
+## Main definitions
+
+* `SFMAT.QuaternionHermitian m`: quaternionic Hermitian `m × m` matrices as a real vector space.
+* `SFMAT.quaternionHermitianOfParamₗ m`: the linear map from real coordinates to matrices.
+
+## Main results
+
+* `SFMAT.finrank_quaternionHermitian`: the real dimension is `m (2m - 1)`.
+
+## References
+
+* Faraut and Korányi, *Analysis on Symmetric Cones*, Chapter V.
 -/
 
 public noncomputable section
@@ -37,7 +50,7 @@ abbrev QuaternionHermitianParam (m : ℕ) :=
   (Fin m → ℝ) × (QuaternionStrictUpper m → Fin 4 → ℝ)
 
 /-- Quaternionic Hermitian matrices of size `m`, as a real vector space. -/
-abbrev quaternionHermitian (m : ℕ) :=
+abbrev QuaternionHermitian (m : ℕ) :=
   selfAdjoint.submodule ℝ (Matrix (Fin m) (Fin m) (Quaternion ℝ))
 
 /-- The four real coordinates of a quaternion, in the order `re`, `i`, `j`, `k`. -/
@@ -88,7 +101,7 @@ lemma quaternionHermitianMatrix_isSelfAdjoint (p : QuaternionHermitianParam m) :
   · rw [quaternionHermitianMatrix_apply_lt m p hij, quaternionHermitianMatrix_apply_gt m p hij]
 
 /-- Conjugate symmetry of the entries of a quaternionic Hermitian matrix. -/
-lemma star_apply_quaternionHermitian (A : quaternionHermitian m) (i j : Fin m) :
+lemma star_apply_quaternionHermitian (A : QuaternionHermitian m) (i j : Fin m) :
     star (A.1 j i) = A.1 i j := by
   simpa [Matrix.star_apply] using congr_fun (congr_fun A.2.star_eq i) j
 
@@ -124,7 +137,7 @@ lemma quaternionHermitianMatrix_smul (r : ℝ) (p : QuaternionHermitianParam m) 
 
 /-- The coordinate construction lands in the Hermitian subspace. -/
 lemma quaternionHermitianMatrix_mem (p : QuaternionHermitianParam m) :
-    quaternionHermitianMatrix m p ∈ quaternionHermitian m := by
+    quaternionHermitianMatrix m p ∈ QuaternionHermitian m := by
   rw [← Submodule.mem_toAddSubgroup, selfAdjoint.toAddSubgroup_submodule, selfAdjoint.mem_iff,
     ← isSelfAdjoint_iff]
   exact quaternionHermitianMatrix_isSelfAdjoint m p
@@ -132,7 +145,7 @@ lemma quaternionHermitianMatrix_mem (p : QuaternionHermitianParam m) :
 /-- Coordinates determine a quaternionic Hermitian matrix, as a real-linear map.
 Both spaces are the zero space when `m = 0`. -/
 def quaternionHermitianOfParamₗ :
-    QuaternionHermitianParam m →ₗ[ℝ] quaternionHermitian m where
+    QuaternionHermitianParam m →ₗ[ℝ] QuaternionHermitian m where
   toFun p := ⟨quaternionHermitianMatrix m p, quaternionHermitianMatrix_mem m p⟩
   map_add' p q := Subtype.ext (quaternionHermitianMatrix_add m p q)
   map_smul' r p := Subtype.ext (quaternionHermitianMatrix_smul m r p)
@@ -146,7 +159,7 @@ lemma quaternionHermitianOfParamₗ_apply (p : QuaternionHermitianParam m) :
 
 /-- Real diagonal entries and upper-triangular quaternion coordinates of a
 Hermitian matrix. -/
-def quaternionHermitianToParamₗ : quaternionHermitian m →ₗ[ℝ] QuaternionHermitianParam m where
+def quaternionHermitianToParamₗ : QuaternionHermitian m →ₗ[ℝ] QuaternionHermitianParam m where
   toFun A := (fun i => (A.1 i i).re, fun q => quaternionToTuple (A.1 q.1.1 q.1.2))
   map_add' A B := by
     refine Prod.ext ?_ ?_
@@ -162,18 +175,18 @@ def quaternionHermitianToParamₗ : quaternionHermitian m →ₗ[ℝ] Quaternion
       simp
 
 /-- The diagonal coordinate is the real part of the diagonal entry. -/
-lemma quaternionHermitianToParamₗ_apply_fst (A : quaternionHermitian m) (i : Fin m) :
+lemma quaternionHermitianToParamₗ_apply_fst (A : QuaternionHermitian m) (i : Fin m) :
     (quaternionHermitianToParamₗ m A).1 i = (A.1 i i).re := by
   simp [quaternionHermitianToParamₗ]
 
 /-- An upper-triangular coordinate is the four real components of that entry. -/
-lemma quaternionHermitianToParamₗ_apply_snd (A : quaternionHermitian m)
+lemma quaternionHermitianToParamₗ_apply_snd (A : QuaternionHermitian m)
     (q : QuaternionStrictUpper m) :
     (quaternionHermitianToParamₗ m A).2 q = quaternionToTuple (A.1 q.1.1 q.1.2) := by
   simp [quaternionHermitianToParamₗ]
 
 /-- Reassembling coordinates recovers the Hermitian matrix. -/
-lemma quaternionHermitian_ofParam_toParam (A : quaternionHermitian m) :
+lemma quaternionHermitian_ofParam_toParam (A : QuaternionHermitian m) :
     quaternionHermitianOfParamₗ m (quaternionHermitianToParamₗ m A) = A := by
   refine Subtype.ext (Matrix.ext fun i j => ?_)
   rcases lt_trichotomy i j with hij | rfl | hij
@@ -200,7 +213,7 @@ lemma quaternionHermitian_toParam_ofParam (p : QuaternionHermitianParam m) :
 /-- Quaternionic Hermitian matrices are the real diagonal together with an
 arbitrary quaternion on each strict upper-triangular position. -/
 def quaternionHermitianLinearEquiv :
-    quaternionHermitian m ≃ₗ[ℝ] QuaternionHermitianParam m :=
+    QuaternionHermitian m ≃ₗ[ℝ] QuaternionHermitianParam m :=
   LinearEquiv.ofLinearMap (quaternionHermitianToParamₗ m) (quaternionHermitianOfParamₗ m)
     (LinearMap.ext fun p => quaternionHermitian_toParam_ofParam m p)
     (LinearMap.ext fun A => quaternionHermitian_ofParam_toParam m A)
@@ -219,7 +232,7 @@ lemma finrank_quaternionStrictUpper_arrow :
 
 /-- One real diagonal parameter and four real parameters on each of the
 `m.choose 2` strict upper-triangular entries. Both sides are zero at `m = 0`. -/
-lemma quaternionHermitian_paramCount : m + 4 * m.choose 2 = m * (2 * m - 1) := by
+lemma add_four_mul_choose_two : m + 4 * m.choose 2 = m * (2 * m - 1) := by
   have htwo : 2 * m.choose 2 = m * (m - 1) := by
     rw [Nat.choose_two_right, Nat.mul_div_cancel' (Nat.even_mul_pred_self m).two_dvd]
   have hfour : 4 * m.choose 2 = 2 * (m * (m - 1)) := by
@@ -246,10 +259,10 @@ lemma finrank_quaternionHermitianParam :
 The count `m * (2 * m - 1)` is the number of real diagonal entries plus four
 real components for each conjugate pair off the diagonal. Both sides are zero
 when `m = 0`. -/
-theorem finrank_hermitian_quaternion (m : ℕ) :
+theorem finrank_quaternionHermitian (m : ℕ) :
     Module.finrank ℝ (selfAdjoint.submodule ℝ (Matrix (Fin m) (Fin m) (Quaternion ℝ))) =
       m * (2 * m - 1) := by
   rw [LinearEquiv.finrank_eq (quaternionHermitianLinearEquiv m), finrank_quaternionHermitianParam,
-    quaternionHermitian_paramCount]
+    add_four_mul_choose_two]
 
 end SFMAT

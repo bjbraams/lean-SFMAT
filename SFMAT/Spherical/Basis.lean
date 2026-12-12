@@ -1,35 +1,48 @@
 module
 
-public import SFMAT.Basic.Zonal
+public import SFMAT.Zonal.Basic
+public import Mathlib.RingTheory.MvPolynomial.Symmetric.Defs
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
-# Spherical basis on diagonal matrices
+# The spherical basis on diagonal matrices
 
-Orthogonal invariance reduces the homogeneous basis theorem to symmetric
-polynomials on a diagonal section (Faraut and Korányi, Chapter XI).
+Orthogonal invariance reduces the basis theorem for invariant homogeneous polynomials to
+symmetric polynomials of the diagonal entries.
+
+## Main results
+
+* `SFMAT.exists_isSymmetric_spherical_diagonal`: on diagonal matrices a spherical polynomial of
+  weight `k` is a symmetric homogeneous polynomial of degree `k`.
+* `SFMAT.existsUnique_spherical_coeffs`: the spherical polynomials of weight `k` form a basis of
+  the symmetric homogeneous polynomials of degree `k`.
+
+## References
+
+* Faraut and Korányi, *Analysis on Symmetric Cones*, Chapter XI.
 -/
 
 public noncomputable section
 
 namespace SFMAT
 
-variable {m : ℕ} [NeZero m]
+variable {m : ℕ}
 
-/-- Every spherical polynomial restricts to a symmetric homogeneous polynomial
-of degree equal to the weight. -/
-theorem spherical_polynomial {k : ℕ} {κ : Fin m → ℕ} (hk : κ ∈ shapes m k) :
+/-- On diagonal matrices every spherical polynomial is a symmetric homogeneous polynomial of
+degree equal to the weight. -/
+theorem exists_isSymmetric_spherical_diagonal {k : ℕ} {κ : Fin m → ℕ} (hk : κ ∈ partitions m k) :
     ∃ p : MvPolynomial (Fin m) ℂ, p.IsSymmetric ∧ p.IsHomogeneous k ∧
       ∀ x : Fin m → ℝ, spherical κ (Matrix.diagonal x) =
         MvPolynomial.eval (fun i => (x i : ℂ)) p := by
   sorry
 
-/-- Symmetric homogeneous polynomials have unique spherical coordinates. -/
-theorem spherical_basis (k : ℕ) (p : MvPolynomial (Fin m) ℂ)
+/-- A symmetric homogeneous polynomial of degree `k` has unique coordinates in the spherical
+polynomials of weight `k`. -/
+theorem existsUnique_spherical_coeffs (k : ℕ) (p : MvPolynomial (Fin m) ℂ)
     (hs : p.IsSymmetric) (hh : p.IsHomogeneous k) :
-    ∃! c : ↥(shapes m k) → ℂ, ∀ x : Fin m → ℝ,
+    ∃! c : ↥(partitions m k) → ℂ, ∀ x : Fin m → ℝ,
       MvPolynomial.eval (fun i => (x i : ℂ)) p =
-        ∑ κ : ↥(shapes m k), c κ * spherical κ.val (Matrix.diagonal x) := by
+        ∑ κ : ↥(partitions m k), c κ * spherical κ.val (Matrix.diagonal x) := by
   sorry
 
 end SFMAT

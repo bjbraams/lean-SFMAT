@@ -1,12 +1,30 @@
 module
 
-public import SFMAT.Basic.SecondKind
+public import SFMAT.Laplace.Basic
+public import SFMAT.GammaBeta.Basic
+public import Mathlib.Analysis.Analytic.Basic
 
 /-!
-# Laplace slices, inversion and convolution
+# Holomorphy, inversion and convolution of the Laplace transform
 
-The Fourier normalization accounts for both copies of each off-diagonal entry
-in the trace pairing (DLMF §35.2).
+## Main results
+
+* `SFMAT.analyticAt_laplace`: convergence at every positive definite real matrix makes the
+  transform holomorphic on the tube `S + i T`.
+* `SFMAT.laplace_inversion`: the inverse Fourier integral over an integrable slice recovers the
+  function at its continuity points in the cone.
+* `SFMAT.ae_integrableOn_coneConvolution`, `SFMAT.LaplaceIntegrable.coneConvolution` and
+  `SFMAT.laplaceSlice_coneConvolution`: the convolution theorem.
+* `SFMAT.coneConvolution_riesz_add`: the Riemann–Liouville semigroup law.
+
+## Conventions
+
+The trace pairing counts each off-diagonal entry twice. With `n = (m + 1).choose 2` coordinates,
+the inversion constant is `2 ^ (m.choose 2) / (2π) ^ n`.
+
+## References
+
+* DLMF §35.2.
 -/
 
 public noncomputable section
@@ -15,87 +33,52 @@ namespace SFMAT
 
 open MeasureTheory
 
-variable {m : ℕ}
+variable {m : ℕ} {f g : Mat m → ℂ} {S T : Mat m}
 
-/-- Absolute convergence at a real damping matrix. -/
-def Damp (f : Mat m → ℂ) (S : Mat m) : Prop :=
-  IntegrableOn (fun X : SymMatrix m => etr (-(S * (X : Mat m))) * f X)
-    (cone m) (TauCeti.symmetricLebesgue m)
-
-/-- Only the values on the positive cone enter the absolute convergence test. -/
-theorem Damp_iff (f : Mat m → ℂ) (S : Mat m) :
-    Damp f S ↔
-      IntegrableOn (fun X : SymMatrix m => etr (-(S * (X : Mat m))) * f X)
-        (cone m) (TauCeti.symmetricLebesgue m) := Iff.rfl
-
-/-- Laplace transform in complex matrix coordinates. -/
-def laplace (f : Mat m → ℂ) (Z : Fin m → Fin m → ℂ) : ℂ :=
-  coneIntegral fun X => Complex.exp (-(Matrix.of Z * X.map Complex.ofReal).trace) * f X
-
-/-- The complex phase uses the bilinear trace pairing. -/
-theorem laplace_def (f : Mat m → ℂ) (Z : Fin m → Fin m → ℂ) :
-    laplace f Z =
-      coneIntegral fun X => Complex.exp (-(Matrix.of Z * X.map Complex.ofReal).trace) * f X := by
-  unfold laplace
-  rfl
-
-/-- Fourier slice of the Laplace transform at a real damping matrix. -/
-def slice (f : Mat m → ℂ) (S T : Mat m) : ℂ :=
-  laplace f (fun i j => S i j + Complex.I * T i j)
-
-/-- The imaginary coordinate is the Fourier variable. -/
-theorem slice_def (f : Mat m → ℂ) (S T : Mat m) :
-    slice f S T =
-      laplace f (fun i j => S i j + Complex.I * T i j) := by
-  unfold slice
-  rfl
-
-/-- Additive convolution of two functions extended by zero off the cone. -/
-def convolution (f g : Mat m → ℂ) (X : Mat m) : ℂ :=
-  ∫ Y in interval X, f (X - (Y : Mat m)) * g Y ∂TauCeti.symmetricLebesgue m
-
-/-- At a positive argument the integration domain is the open matrix interval. -/
-theorem convolution_def (f g : Mat m → ℂ) (X : Mat m) :
-    convolution f g X =
-      ∫ Y in interval X, f (X - (Y : Mat m)) * g Y ∂TauCeti.symmetricLebesgue m := by
-  unfold convolution
-  rfl
-
-variable [NeZero m] {f g : Mat m → ℂ} {S T : Mat m}
-
-/-- Convergence at every positive damping matrix gives holomorphy on the tube. -/
-theorem analyticAt_laplace (hf : ∀ S : Mat m, S.PosDef → Damp f S) (hs : S.PosDef)
+/-- Convergence at every positive definite real matrix makes the Laplace transform holomorphic
+on the tube over the cone. -/
+theorem analyticAt_laplace (hf : ∀ S : Mat m, S.PosDef → LaplaceIntegrable f S) (hs : S.PosDef)
     (ht : T.IsHermitian) :
     AnalyticAt ℂ (laplace f) (fun i j => S i j + Complex.I * T i j) := by
   sorry
 
-/-- The inverse Fourier integral on an integrable slice recovers the original
-function at interior continuity points. -/
-theorem laplace_inversion (hs : S.PosDef) (hf : Damp f S)
-    (hg : Integrable (fun T : SymMatrix m => slice f S T) (TauCeti.symmetricLebesgue m))
+/-- The inverse Fourier integral over an integrable slice recovers the function at each point of
+the cone where it is continuous. -/
+theorem laplace_inversion (hs : S.PosDef) (hf : LaplaceIntegrable f S)
+    (hg : Integrable (fun T : SymMatrix m => laplaceSlice f S T) (TauCeti.symmetricLebesgue m))
     (X : SymMatrix m) (hx : X ∈ cone m) (hc : ContinuousAt (fun Y : SymMatrix m => f Y) X) :
-    let n := m * (m + 1) / 2
-    EvalOn Set.univ (fun T => (2 : ℂ) ^ (n - m) / (2 * Real.pi : ℂ) ^ n *
+    HasIntegralOn Set.univ (fun T => (2 : ℂ) ^ m.choose 2 / (2 * Real.pi : ℂ) ^ (m + 1).choose 2 *
       Complex.exp ((S * (X : Mat m)).trace + Complex.I * (T * (X : Mat m)).trace) *
-        slice f S T) (f X) := by
+        laplaceSlice f S T) (f X) := by
   sorry
 
-/-- Absolute damping gives almost everywhere existence of the convolution
-and multiplicativity on the whole vertical slice. -/
-theorem laplace_convolution (hs : S.PosDef) (hf : Damp f S) (hg : Damp g S) :
-    (∀ᵐ (X : SymMatrix m) ∂(TauCeti.symmetricLebesgue m).restrict (cone m),
+/-- If two functions are Laplace integrable at the same real matrix, their convolution integral
+converges absolutely at almost every point of the cone. -/
+theorem ae_integrableOn_coneConvolution (hf : LaplaceIntegrable f S)
+    (hg : LaplaceIntegrable g S) :
+    ∀ᵐ (X : SymMatrix m) ∂(TauCeti.symmetricLebesgue m).restrict (cone m),
       IntegrableOn (fun Y : SymMatrix m => f ((X : Mat m) - (Y : Mat m)) * g Y)
-        (interval (X : Mat m)) (TauCeti.symmetricLebesgue m)) ∧
-    Damp (convolution f g) S ∧ ∀ T : Mat m, T.IsHermitian →
-      slice (convolution f g) S T = slice f S T * slice g S T := by
+        (interval (X : Mat m)) (TauCeti.symmetricLebesgue m) := by
+  sorry
+
+/-- The convolution of two functions Laplace integrable at `S` is Laplace integrable at `S`. -/
+theorem LaplaceIntegrable.coneConvolution (hf : LaplaceIntegrable f S)
+    (hg : LaplaceIntegrable g S) : LaplaceIntegrable (coneConvolution f g) S := by
+  sorry
+
+/-- The convolution theorem: on the slice through a common point of absolute convergence the
+transform of the convolution is the product of the transforms. -/
+theorem laplaceSlice_coneConvolution (hf : LaplaceIntegrable f S) (hg : LaplaceIntegrable g S)
+    (T : Mat m) :
+    laplaceSlice (coneConvolution f g) S T = laplaceSlice f S T * laplaceSlice g S T := by
   sorry
 
 /-- The Riemann–Liouville semigroup law for a continuous compactly supported input. -/
-theorem fractional_add {a b : ℂ} (ha : Good m a) (hb : Good m b)
+theorem coneConvolution_riesz_add {a b : ℂ} (ha : GammaConvergent m a) (hb : GammaConvergent m b)
     (hf : Continuous (fun X : SymMatrix m => f X))
     (hk : HasCompactSupport (fun X : SymMatrix m => f X)) {X : Mat m} (hx : X.PosDef) :
-    EvalOn (interval X) (fun Y => riesz a (X - Y) * convolution (riesz b) f Y)
-      (convolution (riesz (a + b)) f X) := by
+    HasIntegralOn (interval X) (fun Y => riesz a (X - Y) * coneConvolution (riesz b) f Y)
+      (coneConvolution (riesz (a + b)) f X) := by
   sorry
 
 end SFMAT

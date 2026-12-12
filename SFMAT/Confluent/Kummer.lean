@@ -1,30 +1,43 @@
 module
 
-public import SFMAT.Basic.Series
-public import SFMAT.Basic.Kernels
+public import SFMAT.Recurrences.Integrals
+public import SFMAT.Hypergeometric.Convergence
 
 /-!
-# Kummer transformation and beta integral
+# Kummer's transformation and beta integral
 
-Kummer's function of the first kind has a compact integral in the beta range
-(DLMF §35.6).
+## Main results
+
+* `SFMAT.kummer_transform`: `₁F₁(a; c; X) = etr X ₁F₁(c - a; c; -X)`.
+* `SFMAT.kummer_integral`: `₁F₁(a; c; X)` is the beta average of `etr (U X)`. It is the case
+  `A = B = []` of `SFMAT.beta_pfq`.
+
+## References
+
+* DLMF §35.6.
 -/
 
 public noncomputable section
 
 namespace SFMAT
 
-variable {m : ℕ} [NeZero m] {a c : ℂ} {X : Mat m}
+variable {m : ℕ} {a c : ℂ} {X : Mat m}
 
-/-- The transformation exchanges the upper parameter with its complement. -/
-theorem kummer_transform (hc : Regular m (1 / 2) [c]) (a : ℂ) (hx : X.IsHermitian) :
+/-- Kummer's transformation exchanges the upper parameter with its complement. -/
+theorem kummer_transform (hc : LowerAdmissible m (1 / 2) [c]) (a : ℂ) (hx : X.IsHermitian) :
     kummer a c X = etr X * kummer (c - a) c (-X) := by
   sorry
 
-/-- The beta average of a trace exponential gives Kummer's function. -/
-theorem kummer_integral (ha : Good m a) (hb : Good m (c - a)) (hx : X.IsHermitian) :
-    EvalOn (interval (1 : Mat m)) (fun U => betaKernel a (c - a) U * etr (U * X))
+/-- Kummer's function is the beta average of a trace exponential. -/
+theorem kummer_integral (ha : GammaConvergent m a) (hb : GammaConvergent m (c - a))
+    (hx : X.IsHermitian) :
+    HasIntegralOn (interval (1 : Mat m)) (fun U => betaKernel a (c - a) U * etr (U * X))
       (kummer a c X) := by
-  sorry
+  have h := beta_pfq (A := []) ha hb (lowerAdmissible_nil m _) hx le_rfl
+  rw [add_sub_cancel, ← kummer_def] at h
+  refine h.congr_on (measurableSet_interval 1) fun U hU => ?_
+  have hU : (U : Mat m).PosSemidef := ((mem_interval 1 U).mp hU).1.posSemidef
+  rw [pfq_def, (hasSum_pfqTerm_etr (isHermitian_sqrtConj _ hx)).tsum_eq, etr_def, etr_def,
+    trace_sqrtConj hU]
 
 end SFMAT

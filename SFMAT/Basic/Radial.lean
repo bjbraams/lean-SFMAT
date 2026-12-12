@@ -4,10 +4,21 @@ public import Mathlib.Analysis.Calculus.Deriv.Basic
 public import Mathlib.Analysis.Complex.Basic
 
 /-!
-# Radial differential operators
+# Differential operators in the eigenvalues
 
-Partial derivatives in the eigenvalues and the pair interaction in the
-Muirhead systems (DLMF §§35.5–35.7).
+The systems of partial differential equations of Muirhead act on functions of the eigenvalues
+`x : Fin m → ℝ`.
+
+## Main definitions
+
+* `SFMAT.radialDeriv f i x`: the partial derivative of `f` in the coordinate `xᵢ`.
+* `SFMAT.interaction p f i x = (1 / 2) ∑_{j ≠ i} (p(xᵢ) ∂ᵢf - p(xⱼ) ∂ⱼf) / (xᵢ - xⱼ)`: the
+  interaction term of the real case, meaningful on a simple spectrum.
+
+## References
+
+* DLMF §§35.5–35.7.
+* Muirhead, *Aspects of Multivariate Statistical Theory*, Chapter 7.
 -/
 
 public noncomputable section
@@ -16,28 +27,24 @@ namespace SFMAT
 
 variable {m : ℕ}
 
-/-- Partial derivative in one real spectral coordinate. -/
-def radialD (f : (Fin m → ℝ) → ℂ) (i : Fin m) (x : Fin m → ℝ) : ℂ :=
+/-- The partial derivative of `f` in the spectral coordinate `xᵢ`. -/
+def radialDeriv (f : (Fin m → ℝ) → ℂ) (i : Fin m) (x : Fin m → ℝ) : ℂ :=
   deriv (fun t : ℝ => f (Function.update x i t)) (x i)
 
-/-- Vary only the selected coordinate in the derivative. -/
-theorem radialD_def (f : (Fin m → ℝ) → ℂ) (i : Fin m) (x : Fin m → ℝ) :
-    radialD f i x =
-      deriv (fun t : ℝ => f (Function.update x i t)) (x i) := by
-  unfold radialD
-  rfl
+/-- The defining formula of `radialDeriv`. -/
+theorem radialDeriv_def (f : (Fin m → ℝ) → ℂ) (i : Fin m) (x : Fin m → ℝ) :
+    radialDeriv f i x = deriv (fun t : ℝ => f (Function.update x i t)) (x i) := (rfl)
 
-/-- The interaction at a simple spectrum for the real cone, with multiplicity one. -/
+/-- The interaction term `(1 / 2) ∑_{j ≠ i} (p(xᵢ) ∂ᵢf - p(xⱼ) ∂ⱼf) / (xᵢ - xⱼ)` of the real
+case, with Jordan multiplicity one. -/
 def interaction (p : ℂ → ℂ) (f : (Fin m → ℝ) → ℂ) (i : Fin m) (x : Fin m → ℝ) : ℂ :=
   (1 / 2 : ℂ) * ∑ j ∈ Finset.univ.erase i,
-    (p (x i) * radialD f i x - p (x j) * radialD f j x) / ((x i : ℂ) - x j)
+    (p (x i) * radialDeriv f i x - p (x j) * radialDeriv f j x) / ((x i : ℂ) - x j)
 
-/-- The divided differences omit the diagonal index. -/
+/-- The defining formula of `interaction`. -/
 theorem interaction_def (p : ℂ → ℂ) (f : (Fin m → ℝ) → ℂ) (i : Fin m) (x : Fin m → ℝ) :
     interaction p f i x =
       (1 / 2 : ℂ) * ∑ j ∈ Finset.univ.erase i,
-        (p (x i) * radialD f i x - p (x j) * radialD f j x) / ((x i : ℂ) - x j) := by
-  unfold interaction
-  rfl
+        (p (x i) * radialDeriv f i x - p (x j) * radialDeriv f j x) / ((x i : ℂ) - x j) := (rfl)
 
 end SFMAT

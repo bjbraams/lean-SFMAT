@@ -1,45 +1,82 @@
 module
 
-public import SFMAT.Basic.Series
+public import SFMAT.Confluent.Basic
+public import SFMAT.Hypergeometric.Basic
 public import SFMAT.Basic.Radial
-public import SFMAT.Basic.SecondKind
 
 /-!
-# Confluent differential equations and Tricomi integrals
+# The confluent differential system and Tricomi's function
 
-The two solutions of the confluent system on the real cone (DLMF §35.6).
+## Main results
+
+* `SFMAT.kummer_system`: on a simple spectrum Kummer's function solves the confluent system of
+  partial differential equations in the eigenvalues.
+* `SFMAT.integrableOn_psi` and `SFMAT.hasIntegralOn_psi`: Tricomi's integral converges absolutely
+  at positive definite arguments.
+* `SFMAT.hasIntegralOn_psi_zero` and `SFMAT.psi_zero`: the value at the zero matrix is a quotient
+  of gamma functions.
+* `SFMAT.psi_transform`: Tricomi's transformation
+  `Ψ(a, c; X) = (det X) ^ (p - c) Ψ(a + p - c, 2p - c; X)` with `p = (m + 1) / 2`.
+
+## References
+
+* DLMF §35.6.
 -/
 
 public noncomputable section
 
 namespace SFMAT
 
-variable {m : ℕ} [NeZero m] {a c : ℂ} {X : Mat m}
+open MeasureTheory
 
-/-- Kummer's differential system at a simple real spectrum. -/
-theorem kummer_system (a : ℂ) (hc : Regular m (1 / 2) [c]) (x : Fin m → ℝ)
+variable {m : ℕ} {a c : ℂ} {X : Mat m}
+
+/-- Kummer's confluent system of partial differential equations at a simple real spectrum. -/
+theorem kummer_system (a : ℂ) (hc : LowerAdmissible m (1 / 2) [c]) (x : Fin m → ℝ)
     (hd : Function.Injective x) (i : Fin m) :
-    let f := fun y : Fin m → ℝ => kummer a c (Matrix.diagonal y)
-    (x i : ℂ) * radialD (radialD f i) i x +
-      (c - (halfDim m - 1) - x i) * radialD f i x + interaction id f i x = a * f x := by
+    (x i : ℂ) * radialDeriv (radialDeriv (fun y => kummer a c (Matrix.diagonal y)) i) i x +
+      (c - (dimDivRank m - 1) - x i) * radialDeriv (fun y => kummer a c (Matrix.diagonal y)) i x +
+      interaction id (fun y => kummer a c (Matrix.diagonal y)) i x =
+        a * kummer a c (Matrix.diagonal x) := by
   sorry
 
-/-- Absolute convergence of Tricomi's integral at positive definite arguments. -/
-theorem psi_integral (ha : Good m a) (c : ℂ) (hx : X.PosDef) :
-    EvalOn (cone m) (fun T => etr (-(X * T)) * riesz a T * detPow (1 + T) (c - a - halfDim m))
+/-- Tricomi's integral converges absolutely at every positive definite argument. -/
+theorem integrableOn_psi (ha : GammaConvergent m a) (c : ℂ) (hx : X.PosDef) :
+    IntegrableOn (fun T : SymMatrix m =>
+      etr (-(X * (T : Mat m))) * riesz a (T : Mat m) *
+        detPow (1 + (T : Mat m)) (c - a - dimDivRank m))
+      (cone m) (TauCeti.symmetricLebesgue m) := by
+  sorry
+
+/-- At every positive definite argument Tricomi's function is the value of an absolutely
+convergent integral. -/
+theorem hasIntegralOn_psi (ha : GammaConvergent m a) (c : ℂ) (hx : X.PosDef) :
+    HasIntegralOn (cone m)
+      (fun T => etr (-(X * T)) * riesz a T * detPow (1 + T) (c - a - dimDivRank m))
       (psi a c X) := by
+  rw [psi_def]
+  exact hasIntegralOn_coneIntegral (integrableOn_psi ha c hx)
+
+/-- At the zero matrix Tricomi's integral converges under the extra decay condition and equals a
+quotient of gamma functions. -/
+theorem hasIntegralOn_psi_zero (ha : GammaConvergent m a)
+    (hc : GammaConvergent m (dimDivRank m - c)) :
+    HasIntegralOn (cone m) (fun T => riesz a T * detPow (1 + T) (c - a - dimDivRank m))
+      (coneGamma m (dimDivRank m - c) / coneGamma m (a + dimDivRank m - c)) := by
   sorry
 
-/-- At the origin the extra decay condition gives a quotient of gamma products. -/
-theorem psi_zero (ha : Good m a) (hc : Good m (halfDim m - c)) :
-    EvalOn (cone m) (fun T => riesz a T * detPow (1 + T) (c - a - halfDim m))
-      (gamma m (halfDim m - c) / gamma m (a + halfDim m - c)) ∧
-    psi a c (0 : Mat m) = gamma m (halfDim m - c) / gamma m (a + halfDim m - c) := by
-  sorry
+/-- The value of Tricomi's function at the zero matrix. -/
+theorem psi_zero (ha : GammaConvergent m a) (hc : GammaConvergent m (dimDivRank m - c)) :
+    psi a c (0 : Mat m) = coneGamma m (dimDivRank m - c) / coneGamma m (a + dimDivRank m - c) := by
+  rw [psi_def]
+  refine HasIntegralOn.coneIntegral_eq ((hasIntegralOn_psi_zero ha hc).congr_symm fun T => ?_)
+  rw [zero_mul, neg_zero, etr_zero, one_mul]
 
-/-- Tricomi's transformation where both defining integrals converge. -/
-theorem psi_transform (ha : Good m a) (hb : Good m (a + halfDim m - c)) (hx : X.PosDef) :
-    psi a c X = detPow X (halfDim m - c) * psi (a + halfDim m - c) (2 * halfDim m - c) X := by
+/-- Tricomi's transformation, where both defining integrals converge. -/
+theorem psi_transform (ha : GammaConvergent m a) (hb : GammaConvergent m (a + dimDivRank m - c))
+    (hx : X.PosDef) :
+    psi a c X =
+      detPow X (dimDivRank m - c) * psi (a + dimDivRank m - c) (2 * dimDivRank m - c) X := by
   sorry
 
 end SFMAT
