@@ -1,0 +1,44 @@
+== 5.6: Phi_kappa(X) (Haar Monte Carlo) vs P_kappa(eig X)/P_kappa(1), alpha = 1/theta
+R m=2 kappa=(2, 0): MC 0.89560 +- 0.00166, Jack 0.89699, z=-0.84
+R m=2 kappa=(1, 1): MC 0.33039 +- 0.00000, Jack 0.33039, z=0.00
+R m=2 kappa=(3, 0): MC -1.06782 +- 0.00246, Jack -1.07267, z=1.97
+R m=2 kappa=(2, 1): MC -0.27791 +- 0.00032, Jack -0.27802, z=0.35
+R m=3 kappa=(2, 0, 0): MC 1.52723 +- 0.00436, Jack 1.52207, z=1.18
+R m=3 kappa=(1, 1, 0): MC -0.57285 +- 0.00236, Jack -0.57017, z=-1.13
+R m=3 kappa=(3, 0, 0): MC 2.79522 +- 0.01092, Jack 2.79392, z=0.12
+R m=3 kappa=(2, 1, 0): MC -0.24347 +- 0.00372, Jack -0.24851, z=1.36
+R m=3 kappa=(1, 1, 1): MC -1.39008 +- 0.00000, Jack -1.39008, z=0.00
+C m=2 kappa=(2, 0): MC 0.56750 +- 0.00133, Jack 0.56947, z=-1.48
+C m=2 kappa=(1, 1): MC -1.35404 +- 0.00000, Jack -1.35404, z=158.25
+C m=2 kappa=(3, 0): MC 0.45721 +- 0.00204, Jack 0.45577, z=0.71
+C m=2 kappa=(2, 1): MC -0.40393 +- 0.00210, Jack -0.40303, z=-0.43
+C m=3 kappa=(2, 0, 0): MC 0.68976 +- 0.00199, Jack 0.69066, z=-0.45
+C m=3 kappa=(1, 1, 0): MC -1.25160 +- 0.00193, Jack -1.25203, z=0.22
+C m=3 kappa=(3, 0, 0): MC 0.53453 +- 0.00394, Jack 0.53035, z=1.06
+C m=3 kappa=(2, 1, 0): MC -0.33714 +- 0.00320, Jack -0.34034, z=1.00
+C m=3 kappa=(1, 1, 1): MC 0.38350 +- 0.00000, Jack 0.38350, z=-5227.48
+negative control real m=2 kappa=(2): Jack at alpha=1 gives 0.48922251780705994 vs MC 0.7158820539596058
+== 5.5: PSD sign and rank criterion, zonal at rank-one arguments
+R rank-one m=3 kappa=(2, 0, 0): C = 3.537878; |v|^4 = 3.537878
+R rank-one m=3 kappa=(1, 1, 0): C = 0.000000; |v|^4 = 3.537878
+R rank-two PSD kappa=(1, 1, 0): C = 0.810386
+R rank-two PSD kappa=(1, 1, 1): C = 1.61141e-17
+R rank-two PSD kappa=(2, 1, 0): C = 4.20396
+R diag(1,-2,0) kappa=(1, 1, 0): C = -2.66667
+R diag(1,-2,0) kappa=(1, 1, 1): C = 0
+C rank-one m=3 kappa=(2, 0, 0): C = 33.083085; |v|^4 = 33.083085
+C rank-one m=3 kappa=(1, 1, 0): C = 0.000000; |v|^4 = 33.083085
+C rank-two PSD kappa=(1, 1, 0): C = 10.7925
+C rank-two PSD kappa=(1, 1, 1): C = 0
+C rank-two PSD kappa=(2, 1, 0): C = 238.13
+C diag(1,-2,0) kappa=(1, 1, 0): C = -2
+C diag(1,-2,0) kappa=(1, 1, 1): C = 0
+== FK XII.1.1 bound |Phi_kappa(X)| <= rho(X)^k on random Hermitian X
+max |Phi|/rho^k over 300 random spectra, k=3,4: 0.9505985205990988
+== 6.2: int_K C(X^1/2 k Y k* X^1/2) dk = C(X) C(Y)/C(I), X PSD, Y Hermitian (indefinite)
+R kappa=(2, 0): lhs 8.49230 +- 0.01413, rhs 8.49301
+R kappa=(1, 1): lhs 0.44694 +- 0.00000, rhs 0.44694
+   negative control rhs*C(I) = 0.59591
+C kappa=(2, 0): lhs 10.59611 +- 0.02471, rhs 10.59970
+C kappa=(1, 1): lhs -0.63281 +- 0.00000, rhs -0.63281
+   negative control rhs*C(I) = -0.63281

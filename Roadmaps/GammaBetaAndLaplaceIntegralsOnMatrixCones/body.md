@@ -39,10 +39,10 @@ argument, and matrix-variate distributions and latent roots.
 `coneGamma_add_one`) are proved in the file. It compiles against Lean 4.37.0-rc1, Mathlib 9a422c5
 and Tau Ceti f98bd9c.
 
-**Prior formalization.** lean-SFMAT (commit 56546ba) proves the matrix determinant law and the real
+**Prior formalization.** lean-SFMAT (commit 2e824fb) proves the matrix determinant law and the real
 triangular decomposition (`SFMAT/Cone/Geometry.lean`), the spectral interchange of symmetrized
 products (`SFMAT/Cone/Products.lean`) and the pointwise identity behind logarithmic coordinates
-(`SFMAT/Integration/Spectral.lean`). lean-DLMF (commit 7c949a24) proves in `DLMF/MatrixArgument/`
+(`SFMAT/Integration/Spectral.lean`). lean-DLMF (commit a598bd8b) proves in `DLMF/MatrixArgument/`
 the real symmetric gamma integrals (scalar and vector), scalar beta integrals of both kinds,
 inversion on the cone, Laplace transforms of powers at real points and holomorphy, inversion and
 convolution of the Laplace transform under an exponential envelope. Neither treats the complex

@@ -1,0 +1,17 @@
+KE (3.8)-(3.9) branching verified for 54 cases (alpha in {2,1,3/2}, n in {2,3}, k<=4)
+beta_{(2,0),(1)} = 2 ; beta_{(1,1),(1)} = 2 ; beta_{(2,0),(2)} =  1 ; beta_{(2,0),(0)} = alpha + 1
+negative control (hooks swapped) beta_{(2,0),(1)} at alpha=2: 6 vs 2
+== 6.3 generalized binomial coefficients (alpha = 2), against Muirhead Table 2
+(3, 1, 0, 0) {(): 1, (1,): 4, (2,): 11/3, (1, 1): 7/3, (3,): 6/5, (2, 1): 14/5, (3, 1): 1}
+(2, 2, 0, 0) {(): 1, (1,): 4, (2,): 8/3, (1, 1): 10/3, (2, 1): 4, (2, 2): 1}
+(2, 1, 1, 0) {(): 1, (1,): 4, (2,): 5/3, (1, 1): 13/3, (2, 1): 5/2, (1, 1, 1): 3/2, (2, 1, 1): 1}
+sum over |sigma| = j of binom(kappa, sigma) = C(k, j), binom(kappa,0)=binom(kappa,kappa)=1: OK (alpha 2,1; m<=3; k<=3)
+m=2 alpha=2 kappa=(2): {(0, 0): 1, (1, 0): 2, (2, 0): 1, (1, 1): 0}
+m=2 alpha=1 kappa=(1,1): {(0, 0): 1, (1, 0): 2, (2, 0): 0, (1, 1): 1}
+== 6.4 binomial series sum_k sum_kappa (a)_kappa C_kappa(x)/k! = prod (1-x_i)^(-a)
+alpha=2: partial sum k<=12 = 0.86020519, det(I-X)^-a = 0.86020041
+alpha=2: finite form a=-2 matches (1-x0)^2(1-x1)^2 for all x: True
+   negative control (a + i theta): 0.77823852
+alpha=1: partial sum k<=12 = 0.86020519, det(I-X)^-a = 0.86020041
+alpha=1: finite form a=-2 matches (1-x0)^2(1-x1)^2 for all x: True
+   negative control (a + i theta): 0.73980751

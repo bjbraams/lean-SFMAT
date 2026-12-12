@@ -12,8 +12,9 @@ directory.
   - Also `notes.md`: decisions, the ownership check, the locator audit with printed pages,
     numerical checks, doubts.
   - Also `body.md`: draft PR description; see below.
-  - Do not commit anything. Never put extracted source text in a submission file. Keep `pdftotext`
-    output under `<Name>/notes/`.
+  - Do not commit anything. Never put extracted source text anywhere in `~/lean-SFMAT` (the repository is
+    public): keep `pdftotext` output in `/export/scratch1/braams/sfmat-pdftext/` (shared, reuse
+    existing extractions there).
 - **Mathematical input.** Read these; do not edit them.
   - `~/lean-SFMAT/SYNOPSIS.md`: statements and the reference guide with locators.
   - `GAPS.md`: Statement, Present, Lean shape, Route and Size per family.

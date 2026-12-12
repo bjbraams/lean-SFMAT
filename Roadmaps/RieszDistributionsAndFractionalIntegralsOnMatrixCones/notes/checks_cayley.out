@@ -1,0 +1,13 @@
+symbolic m=1 R: lhs - rhs simplifies to 0
+symbolic m=2 R: lhs - rhs simplifies to 0
+symbolic m=1 C: lhs - rhs simplifies to 0
+symbolic m=2 C: lhs - rhs simplifies to 0
+m=3 R detPow: ((0.27570065746809685+0.9769803895360276j), (0.2757006574680967+0.9769803895360276j))
+m=3 C detPow: ((0.9183845215265285+2.057325587095064j), (0.9183845215265285+2.057325587095064j))
+symbol m=2 R: ((-2.8862276292437956+0j), (-2.8862276292437956+0j))
+symbol m=2 C: ((-3.6219181051459133+6.018531076210112e-36j), (-3.621918105145913+0j))
+symbol m=3 C: ((2.5952394258621854-2.688821387764051e-17j), (2.595239425862184+0j))
+negative control (full off-diagonal derivative), ratio to Delta^(s-1): s*(-4*s*u01**2 + s*x00*x11 + u01**2 + 2*x00*x11)
+m=2 R value at s=1 (Delta(d) Delta): 3/2
+m=2 C value at s=1 (Delta(d) Delta): 2
+m=2 C value at s=2 (Delta(d) Delta^2)/Delta: 6

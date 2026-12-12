@@ -881,14 +881,14 @@ holomorphy, uniqueness, inversion, transforms of powers and convolution (Layer 4
 ## Prior formalization
 
 The Lean project [lean-SFMAT](https://github.com/bjbraams/lean-SFMAT) (Apache 2.0), commit
-`56546ba`, works with real symmetric matrices for these topics. It proves four of the targets
+`2e824fb`, works with real symmetric matrices for these topics. It proves four of the targets
 without `sorry`: the matrix determinant law `det(X Y X) = det(X)² det(Y)`
 (`SFMAT/Cone/Geometry.lean`, the matrix instance of 1.1), the real triangular decomposition
 (`SFMAT/Cone/Geometry.lean`, the real case of 1.3), the spectral interchange of symmetrized
 products (`SFMAT/Cone/Products.lean`, 1.2) and the pointwise identity behind the logarithmic
 coordinates (`SFMAT/Integration/Spectral.lean`, 2.5).
 
-The project [lean-DLMF](https://github.com/bjbraams/lean-DLMF) (Apache 2.0), commit `7c949a24`,
+The project [lean-DLMF](https://github.com/bjbraams/lean-DLMF) (Apache 2.0), commit `a598bd8b`,
 proves in `DLMF/MatrixArgument/`, for real symmetric matrices and without `sorry`:
 
 - Layer 1: `GammaBeta/CholeskyCoordinates.lean` (leading minors of `T Tᵀ`) and
